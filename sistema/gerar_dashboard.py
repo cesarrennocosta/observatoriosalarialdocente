@@ -251,9 +251,10 @@ def main():
       document.getElementById('tabMag').innerHTML = h1;
 
       // Outras Carreiras Federais
-      let ho = '<table><thead><tr><th>Carreira</th><th>Poder</th><th>2015</th><th>2019</th><th>2023</th><th>2025</th><th>2026</th><th>Base Normativa</th></tr></thead><tbody>';
+      let ho = '<table><thead><tr><th>Carreira</th><th>Poder</th><th>1995</th><th>2006</th><th>2010</th><th>2013</th><th>2015</th><th>2019</th><th>2023</th><th>2026</th><th>Base Normativa</th></tr></thead><tbody>';
       DATA.outras_carreiras.forEach(c => {{
-        ho += `<tr><td>${{c.carreira}}</td><td>${{c.poder}}</td><td>${{fmtBRL(c.ano_2015)}}</td><td>${{fmtBRL(c.ano_2019)}}</td><td>${{fmtBRL(c.ano_2023)}}</td><td>${{fmtBRL(c.ano_2025)}}</td><td>${{fmtBRL(c.ano_2026)}}</td><td>${{c.norma}}</td></tr>`;
+        const f = v => v ? fmtBRL(v) : '—';
+        ho += `<tr><td>${{c.carreira}}</td><td>${{c.poder}}</td><td>${{f(c.ano_1995)}}</td><td>${{f(c.ano_2006)}}</td><td>${{f(c.ano_2010)}}</td><td>${{f(c.ano_2013)}}</td><td>${{f(c.ano_2015)}}</td><td>${{f(c.ano_2019)}}</td><td>${{f(c.ano_2023)}}</td><td>${{f(c.ano_2026)}}</td><td>${{c.norma}}</td></tr>`;
       }});
       ho += '</tbody></table>';
       document.getElementById('tabOutras').innerHTML = ho;
