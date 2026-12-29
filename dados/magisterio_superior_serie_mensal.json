@@ -1311,7 +1311,16 @@
     "bolsa_mestrado_real": 4573.98,
     "bolsa_doutorado_real": 6773.28,
     "bolsa_posdoc_real": 11363.62,
-    "fapesp": null,
+    "fapesp": {
+      "ic": null,
+      "mestrado": 850.0,
+      "doutorado": 1250.0,
+      "posdoc": 2250.0,
+      "ic_real": null,
+      "mestrado_real": 5366.15,
+      "doutorado_real": 7891.4,
+      "posdoc_real": 14204.52
+    },
     "norma_magisterio": "MP nº 1.151/1995 (reajuste geral de 22,07%)",
     "iniciante_grad": {
       "vb": 346.32,
@@ -1392,7 +1401,16 @@
     "bolsa_mestrado_real": 4503.73,
     "bolsa_doutorado_real": 6669.25,
     "bolsa_posdoc_real": 11189.08,
-    "fapesp": null,
+    "fapesp": {
+      "ic": null,
+      "mestrado": 850.0,
+      "doutorado": 1250.0,
+      "posdoc": 2250.0,
+      "ic_real": null,
+      "mestrado_real": 5283.73,
+      "doutorado_real": 7770.2,
+      "posdoc_real": 13986.36
+    },
     "norma_magisterio": "MP nº 1.151/1995 (reajuste geral de 22,07%)",
     "iniciante_grad": {
       "vb": 346.32,
@@ -1473,7 +1491,16 @@
     "bolsa_mestrado_real": 4444.19,
     "bolsa_doutorado_real": 6581.08,
     "bolsa_posdoc_real": 11041.16,
-    "fapesp": null,
+    "fapesp": {
+      "ic": null,
+      "mestrado": 850.0,
+      "doutorado": 1250.0,
+      "posdoc": 2250.0,
+      "ic_real": null,
+      "mestrado_real": 5213.88,
+      "doutorado_real": 7667.47,
+      "posdoc_real": 13801.45
+    },
     "norma_magisterio": "MP nº 1.151/1995 (reajuste geral de 22,07%)",
     "iniciante_grad": {
       "vb": 346.32,
@@ -1554,7 +1581,16 @@
     "bolsa_mestrado_real": 4398.87,
     "bolsa_doutorado_real": 6513.97,
     "bolsa_posdoc_real": 10928.57,
-    "fapesp": null,
+    "fapesp": {
+      "ic": null,
+      "mestrado": 850.0,
+      "doutorado": 1250.0,
+      "posdoc": 2250.0,
+      "ic_real": null,
+      "mestrado_real": 5160.71,
+      "doutorado_real": 7589.28,
+      "posdoc_real": 13660.71
+    },
     "norma_magisterio": "MP nº 1.151/1995 (reajuste geral de 22,07%)",
     "iniciante_grad": {
       "vb": 346.32,
@@ -1635,7 +1671,16 @@
     "bolsa_mestrado_real": 4383.52,
     "bolsa_doutorado_real": 6491.25,
     "bolsa_posdoc_real": 10890.44,
-    "fapesp": null,
+    "fapesp": {
+      "ic": null,
+      "mestrado": 850.0,
+      "doutorado": 1250.0,
+      "posdoc": 2250.0,
+      "ic_real": null,
+      "mestrado_real": 5142.71,
+      "doutorado_real": 7562.81,
+      "posdoc_real": 13613.05
+    },
     "norma_magisterio": "MP nº 1.151/1995 (reajuste geral de 22,07%)",
     "iniciante_grad": {
       "vb": 346.32,
@@ -1716,7 +1761,16 @@
     "bolsa_mestrado_real": 4328.97,
     "bolsa_doutorado_real": 6410.46,
     "bolsa_posdoc_real": 10754.9,
-    "fapesp": null,
+    "fapesp": {
+      "ic": null,
+      "mestrado": 850.0,
+      "doutorado": 1250.0,
+      "posdoc": 2250.0,
+      "ic_real": null,
+      "mestrado_real": 5078.71,
+      "doutorado_real": 7468.68,
+      "posdoc_real": 13443.63
+    },
     "norma_magisterio": "MP nº 1.151/1995 (reajuste geral de 22,07%)",
     "iniciante_grad": {
       "vb": 346.32,
@@ -1797,7 +1851,16 @@
     "bolsa_mestrado_real": 4276.8,
     "bolsa_doutorado_real": 6333.21,
     "bolsa_posdoc_real": 10625.3,
-    "fapesp": null,
+    "fapesp": {
+      "ic": null,
+      "mestrado": 850.0,
+      "doutorado": 1250.0,
+      "posdoc": 2250.0,
+      "ic_real": null,
+      "mestrado_real": 5017.5,
+      "doutorado_real": 7378.68,
+      "posdoc_real": 13281.62
+    },
     "norma_magisterio": "MP nº 1.151/1995 (reajuste geral de 22,07%)",
     "iniciante_grad": {
       "vb": 346.32,
@@ -1878,7 +1941,16 @@
     "bolsa_mestrado_real": 4226.51,
     "bolsa_doutorado_real": 6258.74,
     "bolsa_posdoc_real": 10500.36,
-    "fapesp": null,
+    "fapesp": {
+      "ic": null,
+      "mestrado": 850.0,
+      "doutorado": 1250.0,
+      "posdoc": 2250.0,
+      "ic_real": null,
+      "mestrado_real": 4958.5,
+      "doutorado_real": 7291.91,
+      "posdoc_real": 13125.45
+    },
     "norma_magisterio": "MP nº 1.151/1995 (reajuste geral de 22,07%)",
     "iniciante_grad": {
       "vb": 346.32,
@@ -1959,7 +2031,16 @@
     "bolsa_mestrado_real": 4180.1,
     "bolsa_doutorado_real": 6190.01,
     "bolsa_posdoc_real": 10385.06,
-    "fapesp": null,
+    "fapesp": {
+      "ic": null,
+      "mestrado": 850.0,
+      "doutorado": 1250.0,
+      "posdoc": 2250.0,
+      "ic_real": null,
+      "mestrado_real": 4904.06,
+      "doutorado_real": 7211.85,
+      "posdoc_real": 12981.32
+    },
     "norma_magisterio": "MP nº 1.151/1995 (reajuste geral de 22,07%)",
     "iniciante_grad": {
       "vb": 346.32,
@@ -2040,7 +2121,16 @@
     "bolsa_mestrado_real": 4161.78,
     "bolsa_doutorado_real": 6162.89,
     "bolsa_posdoc_real": 10339.55,
-    "fapesp": null,
+    "fapesp": {
+      "ic": null,
+      "mestrado": 850.0,
+      "doutorado": 1250.0,
+      "posdoc": 2250.0,
+      "ic_real": null,
+      "mestrado_real": 4882.57,
+      "doutorado_real": 7180.24,
+      "posdoc_real": 12924.44
+    },
     "norma_magisterio": "MP nº 1.151/1995 (reajuste geral de 22,07%)",
     "iniciante_grad": {
       "vb": 346.32,
@@ -2121,7 +2211,16 @@
     "bolsa_mestrado_real": 4155.55,
     "bolsa_doutorado_real": 6153.66,
     "bolsa_posdoc_real": 10324.06,
-    "fapesp": null,
+    "fapesp": {
+      "ic": null,
+      "mestrado": 850.0,
+      "doutorado": 1250.0,
+      "posdoc": 2250.0,
+      "ic_real": null,
+      "mestrado_real": 4875.25,
+      "doutorado_real": 7169.49,
+      "posdoc_real": 12905.08
+    },
     "norma_magisterio": "MP nº 1.151/1995 (reajuste geral de 22,07%)",
     "iniciante_grad": {
       "vb": 346.32,
@@ -2202,7 +2301,16 @@
     "bolsa_mestrado_real": 4143.11,
     "bolsa_doutorado_real": 6135.23,
     "bolsa_posdoc_real": 10293.15,
-    "fapesp": null,
+    "fapesp": {
+      "ic": null,
+      "mestrado": 850.0,
+      "doutorado": 1250.0,
+      "posdoc": 2250.0,
+      "ic_real": null,
+      "mestrado_real": 4860.65,
+      "doutorado_real": 7148.02,
+      "posdoc_real": 12866.44
+    },
     "norma_magisterio": "MP nº 1.151/1995 (reajuste geral de 22,07%)",
     "iniciante_grad": {
       "vb": 346.32,
@@ -2283,7 +2391,16 @@
     "bolsa_mestrado_real": 4129.89,
     "bolsa_doutorado_real": 6115.65,
     "bolsa_posdoc_real": 10260.3,
-    "fapesp": null,
+    "fapesp": {
+      "ic": null,
+      "mestrado": 970.0,
+      "doutorado": 1430.0,
+      "posdoc": 2570.0,
+      "ic_real": null,
+      "mestrado_real": 5529.16,
+      "doutorado_real": 8151.24,
+      "posdoc_real": 14649.43
+    },
     "norma_magisterio": "MP nº 1.151/1995 (reajuste geral de 22,07%)",
     "iniciante_grad": {
       "vb": 346.32,
@@ -2364,7 +2481,16 @@
     "bolsa_mestrado_real": 4110.56,
     "bolsa_doutorado_real": 6087.03,
     "bolsa_posdoc_real": 10212.28,
-    "fapesp": null,
+    "fapesp": {
+      "ic": null,
+      "mestrado": 970.0,
+      "doutorado": 1430.0,
+      "posdoc": 2570.0,
+      "ic_real": null,
+      "mestrado_real": 5503.29,
+      "doutorado_real": 8113.09,
+      "posdoc_real": 14580.87
+    },
     "norma_magisterio": "MP nº 1.151/1995 (reajuste geral de 22,07%)",
     "iniciante_grad": {
       "vb": 346.32,
@@ -2445,7 +2571,16 @@
     "bolsa_mestrado_real": 4062.61,
     "bolsa_doutorado_real": 6016.03,
     "bolsa_posdoc_real": 10093.16,
-    "fapesp": null,
+    "fapesp": {
+      "ic": null,
+      "mestrado": 970.0,
+      "doutorado": 1430.0,
+      "posdoc": 2570.0,
+      "ic_real": null,
+      "mestrado_real": 5439.09,
+      "doutorado_real": 8018.45,
+      "posdoc_real": 14410.79
+    },
     "norma_magisterio": "MP nº 1.151/1995 (reajuste geral de 22,07%)",
     "iniciante_grad": {
       "vb": 346.32,
@@ -2526,7 +2661,16 @@
     "bolsa_mestrado_real": 4042.39,
     "bolsa_doutorado_real": 5986.08,
     "bolsa_posdoc_real": 10042.92,
-    "fapesp": null,
+    "fapesp": {
+      "ic": null,
+      "mestrado": 970.0,
+      "doutorado": 1430.0,
+      "posdoc": 2570.0,
+      "ic_real": null,
+      "mestrado_real": 5412.02,
+      "doutorado_real": 7978.54,
+      "posdoc_real": 14339.05
+    },
     "norma_magisterio": "MP nº 1.151/1995 (reajuste geral de 22,07%)",
     "iniciante_grad": {
       "vb": 346.32,
@@ -2607,7 +2751,16 @@
     "bolsa_mestrado_real": 4021.87,
     "bolsa_doutorado_real": 5955.71,
     "bolsa_posdoc_real": 9991.96,
-    "fapesp": null,
+    "fapesp": {
+      "ic": null,
+      "mestrado": 970.0,
+      "doutorado": 1430.0,
+      "posdoc": 2570.0,
+      "ic_real": null,
+      "mestrado_real": 5384.55,
+      "doutorado_real": 7938.05,
+      "posdoc_real": 14266.29
+    },
     "norma_magisterio": "MP nº 1.151/1995 (reajuste geral de 22,07%)",
     "iniciante_grad": {
       "vb": 346.32,
@@ -2688,7 +2841,16 @@
     "bolsa_mestrado_real": 3986.79,
     "bolsa_doutorado_real": 5903.76,
     "bolsa_posdoc_real": 9904.8,
-    "fapesp": null,
+    "fapesp": {
+      "ic": null,
+      "mestrado": 970.0,
+      "doutorado": 1430.0,
+      "posdoc": 2570.0,
+      "ic_real": null,
+      "mestrado_real": 5337.59,
+      "doutorado_real": 7868.82,
+      "posdoc_real": 14141.86
+    },
     "norma_magisterio": "MP nº 1.151/1995 (reajuste geral de 22,07%)",
     "iniciante_grad": {
       "vb": 346.32,
@@ -2769,7 +2931,16 @@
     "bolsa_mestrado_real": 3970.52,
     "bolsa_doutorado_real": 5879.66,
     "bolsa_posdoc_real": 9864.38,
-    "fapesp": null,
+    "fapesp": {
+      "ic": null,
+      "mestrado": 970.0,
+      "doutorado": 1430.0,
+      "posdoc": 2570.0,
+      "ic_real": null,
+      "mestrado_real": 5315.8,
+      "doutorado_real": 7836.7,
+      "posdoc_real": 14084.14
+    },
     "norma_magisterio": "MP nº 1.151/1995 (reajuste geral de 22,07%)",
     "iniciante_grad": {
       "vb": 346.32,
@@ -2850,7 +3021,16 @@
     "bolsa_mestrado_real": 3949.2,
     "bolsa_doutorado_real": 5848.09,
     "bolsa_posdoc_real": 9811.4,
-    "fapesp": null,
+    "fapesp": {
+      "ic": null,
+      "mestrado": 970.0,
+      "doutorado": 1430.0,
+      "posdoc": 2570.0,
+      "ic_real": null,
+      "mestrado_real": 5287.26,
+      "doutorado_real": 7794.62,
+      "posdoc_real": 14008.51
+    },
     "norma_magisterio": "MP nº 1.151/1995 (reajuste geral de 22,07%)",
     "iniciante_grad": {
       "vb": 346.32,
@@ -2931,7 +3111,16 @@
     "bolsa_mestrado_real": 3940.53,
     "bolsa_doutorado_real": 5835.26,
     "bolsa_posdoc_real": 9789.88,
-    "fapesp": null,
+    "fapesp": {
+      "ic": null,
+      "mestrado": 970.0,
+      "doutorado": 1430.0,
+      "posdoc": 2570.0,
+      "ic_real": null,
+      "mestrado_real": 5275.66,
+      "doutorado_real": 7777.51,
+      "posdoc_real": 13977.77
+    },
     "norma_magisterio": "MP nº 1.151/1995 (reajuste geral de 22,07%)",
     "iniciante_grad": {
       "vb": 346.32,
@@ -3012,7 +3201,16 @@
     "bolsa_mestrado_real": 3941.31,
     "bolsa_doutorado_real": 5836.41,
     "bolsa_posdoc_real": 9791.81,
-    "fapesp": null,
+    "fapesp": {
+      "ic": null,
+      "mestrado": 970.0,
+      "doutorado": 1430.0,
+      "posdoc": 2570.0,
+      "ic_real": null,
+      "mestrado_real": 5276.7,
+      "doutorado_real": 7779.05,
+      "posdoc_real": 13980.52
+    },
     "norma_magisterio": "MP nº 1.151/1995 (reajuste geral de 22,07%)",
     "iniciante_grad": {
       "vb": 346.32,
@@ -3093,7 +3291,16 @@
     "bolsa_mestrado_real": 3938.96,
     "bolsa_doutorado_real": 5832.92,
     "bolsa_posdoc_real": 9785.96,
-    "fapesp": null,
+    "fapesp": {
+      "ic": null,
+      "mestrado": 970.0,
+      "doutorado": 1430.0,
+      "posdoc": 2570.0,
+      "ic_real": null,
+      "mestrado_real": 5273.54,
+      "doutorado_real": 7774.4,
+      "posdoc_real": 13972.17
+    },
     "norma_magisterio": "MP nº 1.151/1995 (reajuste geral de 22,07%)",
     "iniciante_grad": {
       "vb": 346.32,
@@ -3174,7 +3381,16 @@
     "bolsa_mestrado_real": 3929.92,
     "bolsa_doutorado_real": 5819.54,
     "bolsa_posdoc_real": 9763.51,
-    "fapesp": null,
+    "fapesp": {
+      "ic": null,
+      "mestrado": 970.0,
+      "doutorado": 1430.0,
+      "posdoc": 2570.0,
+      "ic_real": null,
+      "mestrado_real": 5261.45,
+      "doutorado_real": 7756.57,
+      "posdoc_real": 13940.13
+    },
     "norma_magisterio": "MP nº 1.151/1995 (reajuste geral de 22,07%)",
     "iniciante_grad": {
       "vb": 346.32,
@@ -3255,7 +3471,16 @@
     "bolsa_mestrado_real": 3923.26,
     "bolsa_doutorado_real": 5809.68,
     "bolsa_posdoc_real": 9746.97,
-    "fapesp": null,
+    "fapesp": {
+      "ic": null,
+      "mestrado": 970.0,
+      "doutorado": 1430.0,
+      "posdoc": 2570.0,
+      "ic_real": null,
+      "mestrado_real": 5252.53,
+      "doutorado_real": 7743.43,
+      "posdoc_real": 13916.51
+    },
     "norma_magisterio": "MP nº 1.151/1995 (reajuste geral de 22,07%)",
     "iniciante_grad": {
       "vb": 346.32,
@@ -3336,7 +3561,16 @@
     "bolsa_mestrado_real": 3906.47,
     "bolsa_doutorado_real": 5784.81,
     "bolsa_posdoc_real": 9705.25,
-    "fapesp": null,
+    "fapesp": {
+      "ic": null,
+      "mestrado": 970.0,
+      "doutorado": 1430.0,
+      "posdoc": 2570.0,
+      "ic_real": null,
+      "mestrado_real": 5230.05,
+      "doutorado_real": 7710.28,
+      "posdoc_real": 13856.94
+    },
     "norma_magisterio": "MP nº 1.151/1995 (reajuste geral de 22,07%)",
     "iniciante_grad": {
       "vb": 346.32,
@@ -3417,7 +3651,16 @@
     "bolsa_mestrado_real": 3878.94,
     "bolsa_doutorado_real": 5744.05,
     "bolsa_posdoc_real": 9636.86,
-    "fapesp": null,
+    "fapesp": {
+      "ic": null,
+      "mestrado": 970.0,
+      "doutorado": 1430.0,
+      "posdoc": 2570.0,
+      "ic_real": null,
+      "mestrado_real": 5193.2,
+      "doutorado_real": 7655.95,
+      "posdoc_real": 13759.3
+    },
     "norma_magisterio": "MP nº 1.151/1995 (reajuste geral de 22,07%)",
     "iniciante_grad": {
       "vb": 346.32,
@@ -3498,7 +3741,16 @@
     "bolsa_mestrado_real": 3861.17,
     "bolsa_doutorado_real": 5717.73,
     "bolsa_posdoc_real": 9592.7,
-    "fapesp": null,
+    "fapesp": {
+      "ic": null,
+      "mestrado": 970.0,
+      "doutorado": 1430.0,
+      "posdoc": 2570.0,
+      "ic_real": null,
+      "mestrado_real": 5169.4,
+      "doutorado_real": 7620.87,
+      "posdoc_real": 13696.25
+    },
     "norma_magisterio": "MP nº 1.151/1995 (reajuste geral de 22,07%)",
     "iniciante_grad": {
       "vb": 346.32,
@@ -3579,7 +3831,16 @@
     "bolsa_mestrado_real": 3848.1,
     "bolsa_doutorado_real": 5698.37,
     "bolsa_posdoc_real": 9560.23,
-    "fapesp": null,
+    "fapesp": {
+      "ic": null,
+      "mestrado": 970.0,
+      "doutorado": 1430.0,
+      "posdoc": 2570.0,
+      "ic_real": null,
+      "mestrado_real": 5151.9,
+      "doutorado_real": 7595.07,
+      "posdoc_real": 13649.88
+    },
     "norma_magisterio": "MP nº 1.151/1995 (reajuste geral de 22,07%)",
     "iniciante_grad": {
       "vb": 346.32,
@@ -3660,7 +3921,16 @@
     "bolsa_mestrado_real": 3838.9,
     "bolsa_doutorado_real": 5684.75,
     "bolsa_posdoc_real": 9537.37,
-    "fapesp": null,
+    "fapesp": {
+      "ic": null,
+      "mestrado": 970.0,
+      "doutorado": 1430.0,
+      "posdoc": 2570.0,
+      "ic_real": null,
+      "mestrado_real": 5139.58,
+      "doutorado_real": 7576.91,
+      "posdoc_real": 13617.24
+    },
     "norma_magisterio": "MP nº 1.151/1995 (reajuste geral de 22,07%)",
     "iniciante_grad": {
       "vb": 346.32,
@@ -3741,7 +4011,16 @@
     "bolsa_mestrado_real": 3819.79,
     "bolsa_doutorado_real": 5656.46,
     "bolsa_posdoc_real": 9489.91,
-    "fapesp": null,
+    "fapesp": {
+      "ic": null,
+      "mestrado": 970.0,
+      "doutorado": 1430.0,
+      "posdoc": 2570.0,
+      "ic_real": null,
+      "mestrado_real": 5114.01,
+      "doutorado_real": 7539.21,
+      "posdoc_real": 13549.48
+    },
     "norma_magisterio": "MP nº 1.151/1995 (reajuste geral de 22,07%)",
     "iniciante_grad": {
       "vb": 346.32,
@@ -3822,7 +4101,16 @@
     "bolsa_mestrado_real": 3819.04,
     "bolsa_doutorado_real": 5655.34,
     "bolsa_posdoc_real": 9488.04,
-    "fapesp": null,
+    "fapesp": {
+      "ic": null,
+      "mestrado": 970.0,
+      "doutorado": 1430.0,
+      "posdoc": 2570.0,
+      "ic_real": null,
+      "mestrado_real": 5113.0,
+      "doutorado_real": 7537.72,
+      "posdoc_real": 13546.81
+    },
     "norma_magisterio": "MP nº 1.151/1995 (reajuste geral de 22,07%)",
     "iniciante_grad": {
       "vb": 346.32,
@@ -3903,7 +4191,16 @@
     "bolsa_mestrado_real": 3823.63,
     "bolsa_doutorado_real": 5662.13,
     "bolsa_posdoc_real": 9499.43,
-    "fapesp": null,
+    "fapesp": {
+      "ic": null,
+      "mestrado": 970.0,
+      "doutorado": 1430.0,
+      "posdoc": 2570.0,
+      "ic_real": null,
+      "mestrado_real": 5119.14,
+      "doutorado_real": 7546.77,
+      "posdoc_real": 13563.07
+    },
     "norma_magisterio": "Lei nº 9.678/1998 (substitui GAE pela GED - 140 pontos ref.)",
     "iniciante_grad": {
       "vb": 346.32,
@@ -3984,7 +4281,16 @@
     "bolsa_mestrado_real": 3843.22,
     "bolsa_doutorado_real": 5691.14,
     "bolsa_posdoc_real": 9548.1,
-    "fapesp": null,
+    "fapesp": {
+      "ic": null,
+      "mestrado": 970.0,
+      "doutorado": 1430.0,
+      "posdoc": 2570.0,
+      "ic_real": null,
+      "mestrado_real": 5145.36,
+      "doutorado_real": 7585.43,
+      "posdoc_real": 13632.56
+    },
     "norma_magisterio": "Lei nº 9.678/1998 (substitui GAE pela GED - 140 pontos ref.)",
     "iniciante_grad": {
       "vb": 346.32,
@@ -4065,7 +4371,16 @@
     "bolsa_mestrado_real": 3851.69,
     "bolsa_doutorado_real": 5703.7,
     "bolsa_posdoc_real": 9569.16,
-    "fapesp": null,
+    "fapesp": {
+      "ic": null,
+      "mestrado": 970.0,
+      "doutorado": 1430.0,
+      "posdoc": 2570.0,
+      "ic_real": null,
+      "mestrado_real": 5156.72,
+      "doutorado_real": 7602.17,
+      "posdoc_real": 13662.64
+    },
     "norma_magisterio": "Lei nº 9.678/1998 (substitui GAE pela GED - 140 pontos ref.)",
     "iniciante_grad": {
       "vb": 346.32,
@@ -4146,7 +4461,16 @@
     "bolsa_mestrado_real": 3850.93,
     "bolsa_doutorado_real": 5702.56,
     "bolsa_posdoc_real": 9567.26,
-    "fapesp": null,
+    "fapesp": {
+      "ic": null,
+      "mestrado": 970.0,
+      "doutorado": 1430.0,
+      "posdoc": 2570.0,
+      "ic_real": null,
+      "mestrado_real": 5155.69,
+      "doutorado_real": 7600.65,
+      "posdoc_real": 13659.92
+    },
     "norma_magisterio": "Lei nº 9.678/1998 (substitui GAE pela GED - 140 pontos ref.)",
     "iniciante_grad": {
       "vb": 346.32,
@@ -4227,7 +4551,16 @@
     "bolsa_mestrado_real": 3855.56,
     "bolsa_doutorado_real": 5709.43,
     "bolsa_posdoc_real": 9578.78,
-    "fapesp": null,
+    "fapesp": {
+      "ic": null,
+      "mestrado": 970.0,
+      "doutorado": 1430.0,
+      "posdoc": 2570.0,
+      "ic_real": null,
+      "mestrado_real": 5161.9,
+      "doutorado_real": 7609.81,
+      "posdoc_real": 13676.36
+    },
     "norma_magisterio": "Lei nº 9.678/1998 (substitui GAE pela GED - 140 pontos ref.)",
     "iniciante_grad": {
       "vb": 346.32,
@@ -4308,7 +4641,16 @@
     "bolsa_mestrado_real": 3842.87,
     "bolsa_doutorado_real": 5690.64,
     "bolsa_posdoc_real": 9547.25,
-    "fapesp": null,
+    "fapesp": {
+      "ic": null,
+      "mestrado": 970.0,
+      "doutorado": 1430.0,
+      "posdoc": 2570.0,
+      "ic_real": null,
+      "mestrado_real": 5144.9,
+      "doutorado_real": 7584.76,
+      "posdoc_real": 13631.35
+    },
     "norma_magisterio": "Lei nº 9.678/1998 (substitui GAE pela GED - 140 pontos ref.)",
     "iniciante_grad": {
       "vb": 346.32,
@@ -4389,7 +4731,16 @@
     "bolsa_mestrado_real": 3816.15,
     "bolsa_doutorado_real": 5651.07,
     "bolsa_posdoc_real": 9480.86,
-    "fapesp": null,
+    "fapesp": {
+      "ic": null,
+      "mestrado": 970.0,
+      "doutorado": 1430.0,
+      "posdoc": 2570.0,
+      "ic_real": null,
+      "mestrado_real": 5109.13,
+      "doutorado_real": 7532.02,
+      "posdoc_real": 13536.57
+    },
     "norma_magisterio": "Lei nº 9.678/1998 (substitui GAE pela GED - 140 pontos ref.)",
     "iniciante_grad": {
       "vb": 346.32,
@@ -4470,7 +4821,16 @@
     "bolsa_mestrado_real": 3776.5,
     "bolsa_doutorado_real": 5592.34,
     "bolsa_posdoc_real": 9382.34,
-    "fapesp": null,
+    "fapesp": {
+      "ic": null,
+      "mestrado": 970.0,
+      "doutorado": 1430.0,
+      "posdoc": 2570.0,
+      "ic_real": null,
+      "mestrado_real": 5056.04,
+      "doutorado_real": 7453.75,
+      "posdoc_real": 13395.89
+    },
     "norma_magisterio": "Lei nº 9.678/1998 (substitui GAE pela GED - 140 pontos ref.)",
     "iniciante_grad": {
       "vb": 346.32,
@@ -4551,7 +4911,16 @@
     "bolsa_mestrado_real": 3735.41,
     "bolsa_doutorado_real": 5531.5,
     "bolsa_posdoc_real": 9280.27,
-    "fapesp": null,
+    "fapesp": {
+      "ic": null,
+      "mestrado": 970.0,
+      "doutorado": 1430.0,
+      "posdoc": 2570.0,
+      "ic_real": null,
+      "mestrado_real": 5001.03,
+      "doutorado_real": 7372.66,
+      "posdoc_real": 13250.16
+    },
     "norma_magisterio": "Lei nº 9.678/1998 (substitui GAE pela GED - 140 pontos ref.)",
     "iniciante_grad": {
       "vb": 346.32,
@@ -4632,7 +5001,16 @@
     "bolsa_mestrado_real": 3714.61,
     "bolsa_doutorado_real": 5500.7,
     "bolsa_posdoc_real": 9228.59,
-    "fapesp": null,
+    "fapesp": {
+      "ic": null,
+      "mestrado": 970.0,
+      "doutorado": 1430.0,
+      "posdoc": 2570.0,
+      "ic_real": null,
+      "mestrado_real": 4973.19,
+      "doutorado_real": 7331.6,
+      "posdoc_real": 13176.38
+    },
     "norma_magisterio": "Lei nº 9.678/1998 (substitui GAE pela GED - 140 pontos ref.)",
     "iniciante_grad": {
       "vb": 346.32,
@@ -4713,7 +5091,16 @@
     "bolsa_mestrado_real": 3703.49,
     "bolsa_doutorado_real": 5484.23,
     "bolsa_posdoc_real": 9200.96,
-    "fapesp": null,
+    "fapesp": {
+      "ic": null,
+      "mestrado": 970.0,
+      "doutorado": 1430.0,
+      "posdoc": 2570.0,
+      "ic_real": null,
+      "mestrado_real": 4958.3,
+      "doutorado_real": 7309.65,
+      "posdoc_real": 13136.93
+    },
     "norma_magisterio": "Lei nº 9.678/1998 (substitui GAE pela GED - 140 pontos ref.)",
     "iniciante_grad": {
       "vb": 346.32,
@@ -4794,7 +5181,16 @@
     "bolsa_mestrado_real": 3696.48,
     "bolsa_doutorado_real": 5473.85,
     "bolsa_posdoc_real": 9183.54,
-    "fapesp": null,
+    "fapesp": {
+      "ic": null,
+      "mestrado": 970.0,
+      "doutorado": 1430.0,
+      "posdoc": 2570.0,
+      "ic_real": null,
+      "mestrado_real": 4948.91,
+      "doutorado_real": 7295.82,
+      "posdoc_real": 13112.06
+    },
     "norma_magisterio": "Lei nº 9.678/1998 (substitui GAE pela GED - 140 pontos ref.)",
     "iniciante_grad": {
       "vb": 346.32,
@@ -4875,7 +5271,16 @@
     "bolsa_mestrado_real": 3656.63,
     "bolsa_doutorado_real": 5414.84,
     "bolsa_posdoc_real": 9084.55,
-    "fapesp": null,
+    "fapesp": {
+      "ic": null,
+      "mestrado": 970.0,
+      "doutorado": 1430.0,
+      "posdoc": 2570.0,
+      "ic_real": null,
+      "mestrado_real": 4895.56,
+      "doutorado_real": 7217.17,
+      "posdoc_real": 12970.71
+    },
     "norma_magisterio": "Lei nº 9.678/1998 (substitui GAE pela GED - 140 pontos ref.)",
     "iniciante_grad": {
       "vb": 346.32,
@@ -4956,7 +5361,16 @@
     "bolsa_mestrado_real": 3636.27,
     "bolsa_doutorado_real": 5384.7,
     "bolsa_posdoc_real": 9033.97,
-    "fapesp": null,
+    "fapesp": {
+      "ic": null,
+      "mestrado": 970.0,
+      "doutorado": 1430.0,
+      "posdoc": 2570.0,
+      "ic_real": null,
+      "mestrado_real": 4868.3,
+      "doutorado_real": 7176.98,
+      "posdoc_real": 12898.5
+    },
     "norma_magisterio": "Lei nº 9.678/1998 (substitui GAE pela GED - 140 pontos ref.)",
     "iniciante_grad": {
       "vb": 346.32,
@@ -5037,7 +5451,16 @@
     "bolsa_mestrado_real": 3625.03,
     "bolsa_doutorado_real": 5368.05,
     "bolsa_posdoc_real": 9006.03,
-    "fapesp": null,
+    "fapesp": {
+      "ic": null,
+      "mestrado": 970.0,
+      "doutorado": 1430.0,
+      "posdoc": 2570.0,
+      "ic_real": null,
+      "mestrado_real": 4853.25,
+      "doutorado_real": 7154.79,
+      "posdoc_real": 12858.61
+    },
     "norma_magisterio": "Lei nº 9.678/1998 (substitui GAE pela GED - 140 pontos ref.)",
     "iniciante_grad": {
       "vb": 346.32,
@@ -5118,7 +5541,16 @@
     "bolsa_mestrado_real": 3582.39,
     "bolsa_doutorado_real": 5304.9,
     "bolsa_posdoc_real": 8900.09,
-    "fapesp": null,
+    "fapesp": {
+      "ic": null,
+      "mestrado": 970.0,
+      "doutorado": 1430.0,
+      "posdoc": 2570.0,
+      "ic_real": null,
+      "mestrado_real": 4796.16,
+      "doutorado_real": 7070.63,
+      "posdoc_real": 12707.36
+    },
     "norma_magisterio": "Lei nº 9.678/1998 (substitui GAE pela GED - 140 pontos ref.)",
     "iniciante_grad": {
       "vb": 346.32,
@@ -5199,7 +5631,16 @@
     "bolsa_mestrado_real": 3548.67,
     "bolsa_doutorado_real": 5254.98,
     "bolsa_posdoc_real": 8816.34,
-    "fapesp": null,
+    "fapesp": {
+      "ic": null,
+      "mestrado": 970.0,
+      "doutorado": 1430.0,
+      "posdoc": 2570.0,
+      "ic_real": null,
+      "mestrado_real": 4751.03,
+      "doutorado_real": 7004.09,
+      "posdoc_real": 12587.77
+    },
     "norma_magisterio": "Lei nº 9.678/1998 (substitui GAE pela GED - 140 pontos ref.)",
     "iniciante_grad": {
       "vb": 346.32,
@@ -5280,7 +5721,16 @@
     "bolsa_mestrado_real": 3527.52,
     "bolsa_doutorado_real": 5223.65,
     "bolsa_posdoc_real": 8763.78,
-    "fapesp": null,
+    "fapesp": {
+      "ic": null,
+      "mestrado": 970.0,
+      "doutorado": 1430.0,
+      "posdoc": 2570.0,
+      "ic_real": null,
+      "mestrado_real": 4722.7,
+      "doutorado_real": 6962.34,
+      "posdoc_real": 12512.73
+    },
     "norma_magisterio": "Lei nº 9.678/1998 (substitui GAE pela GED - 140 pontos ref.)",
     "iniciante_grad": {
       "vb": 346.32,
@@ -5361,7 +5811,16 @@
     "bolsa_mestrado_real": 3505.78,
     "bolsa_doutorado_real": 5191.46,
     "bolsa_posdoc_real": 8709.78,
-    "fapesp": null,
+    "fapesp": {
+      "ic": null,
+      "mestrado": 970.0,
+      "doutorado": 1430.0,
+      "posdoc": 2570.0,
+      "ic_real": null,
+      "mestrado_real": 4693.6,
+      "doutorado_real": 6919.43,
+      "posdoc_real": 12435.63
+    },
     "norma_magisterio": "Lei nº 9.678/1998 (substitui GAE pela GED - 140 pontos ref.)",
     "iniciante_grad": {
       "vb": 346.32,
@@ -5442,7 +5901,16 @@
     "bolsa_mestrado_real": 3501.23,
     "bolsa_doutorado_real": 5184.72,
     "bolsa_posdoc_real": 8698.46,
-    "fapesp": null,
+    "fapesp": {
+      "ic": null,
+      "mestrado": 970.0,
+      "doutorado": 1430.0,
+      "posdoc": 2570.0,
+      "ic_real": null,
+      "mestrado_real": 4687.5,
+      "doutorado_real": 6910.44,
+      "posdoc_real": 12419.46
+    },
     "norma_magisterio": "Lei nº 9.678/1998 (substitui GAE pela GED - 140 pontos ref.)",
     "iniciante_grad": {
       "vb": 346.32,
@@ -5523,7 +5991,16 @@
     "bolsa_mestrado_real": 3493.54,
     "bolsa_doutorado_real": 5173.34,
     "bolsa_posdoc_real": 8679.37,
-    "fapesp": null,
+    "fapesp": {
+      "ic": null,
+      "mestrado": 970.0,
+      "doutorado": 1430.0,
+      "posdoc": 2570.0,
+      "ic_real": null,
+      "mestrado_real": 4677.22,
+      "doutorado_real": 6895.28,
+      "posdoc_real": 12392.21
+    },
     "norma_magisterio": "Lei nº 9.678/1998 (substitui GAE pela GED - 140 pontos ref.)",
     "iniciante_grad": {
       "vb": 346.32,
@@ -5604,7 +6081,16 @@
     "bolsa_mestrado_real": 3478.92,
     "bolsa_doutorado_real": 5151.69,
     "bolsa_posdoc_real": 8643.05,
-    "fapesp": null,
+    "fapesp": {
+      "ic": null,
+      "mestrado": 970.0,
+      "doutorado": 1430.0,
+      "posdoc": 2570.0,
+      "ic_real": null,
+      "mestrado_real": 4657.64,
+      "doutorado_real": 6866.42,
+      "posdoc_real": 12340.36
+    },
     "norma_magisterio": "Lei nº 9.678/1998 (substitui GAE pela GED - 140 pontos ref.)",
     "iniciante_grad": {
       "vb": 346.32,
@@ -5685,7 +6171,16 @@
     "bolsa_mestrado_real": 3478.58,
     "bolsa_doutorado_real": 5151.18,
     "bolsa_posdoc_real": 8642.19,
-    "fapesp": null,
+    "fapesp": {
+      "ic": null,
+      "mestrado": 970.0,
+      "doutorado": 1430.0,
+      "posdoc": 2570.0,
+      "ic_real": null,
+      "mestrado_real": 4657.18,
+      "doutorado_real": 6865.74,
+      "posdoc_real": 12339.13
+    },
     "norma_magisterio": "Lei nº 9.678/1998 (substitui GAE pela GED - 140 pontos ref.)",
     "iniciante_grad": {
       "vb": 346.32,
@@ -5766,7 +6261,16 @@
     "bolsa_mestrado_real": 3470.59,
     "bolsa_doutorado_real": 5139.34,
     "bolsa_posdoc_real": 8622.33,
-    "fapesp": null,
+    "fapesp": {
+      "ic": null,
+      "mestrado": 970.0,
+      "doutorado": 1430.0,
+      "posdoc": 2570.0,
+      "ic_real": null,
+      "mestrado_real": 4646.48,
+      "doutorado_real": 6849.97,
+      "posdoc_real": 12310.78
+    },
     "norma_magisterio": "Lei nº 9.678/1998 (substitui GAE pela GED - 140 pontos ref.)",
     "iniciante_grad": {
       "vb": 346.32,
@@ -5847,7 +6351,16 @@
     "bolsa_mestrado_real": 3415.58,
     "bolsa_doutorado_real": 5057.9,
     "bolsa_posdoc_real": 8485.69,
-    "fapesp": null,
+    "fapesp": {
+      "ic": null,
+      "mestrado": 970.0,
+      "doutorado": 1430.0,
+      "posdoc": 2570.0,
+      "ic_real": null,
+      "mestrado_real": 4572.84,
+      "doutorado_real": 6741.41,
+      "posdoc_real": 12115.68
+    },
     "norma_magisterio": "Lei nº 9.678/1998 (substitui GAE pela GED - 140 pontos ref.)",
     "iniciante_grad": {
       "vb": 346.32,
@@ -5928,7 +6441,16 @@
     "bolsa_mestrado_real": 3371.42,
     "bolsa_doutorado_real": 4992.5,
     "bolsa_posdoc_real": 8375.98,
-    "fapesp": null,
+    "fapesp": {
+      "ic": null,
+      "mestrado": 970.0,
+      "doutorado": 1430.0,
+      "posdoc": 2570.0,
+      "ic_real": null,
+      "mestrado_real": 4513.72,
+      "doutorado_real": 6654.25,
+      "posdoc_real": 11959.03
+    },
     "norma_magisterio": "Lei nº 9.678/1998 (substitui GAE pela GED - 140 pontos ref.)",
     "iniciante_grad": {
       "vb": 346.32,
@@ -6009,7 +6531,16 @@
     "bolsa_mestrado_real": 3363.69,
     "bolsa_doutorado_real": 4981.05,
     "bolsa_posdoc_real": 8356.77,
-    "fapesp": null,
+    "fapesp": {
+      "ic": null,
+      "mestrado": 970.0,
+      "doutorado": 1430.0,
+      "posdoc": 2570.0,
+      "ic_real": null,
+      "mestrado_real": 4503.37,
+      "doutorado_real": 6638.99,
+      "posdoc_real": 11931.61
+    },
     "norma_magisterio": "Lei nº 9.678/1998 (substitui GAE pela GED - 140 pontos ref.)",
     "iniciante_grad": {
       "vb": 346.32,
@@ -6090,7 +6621,16 @@
     "bolsa_mestrado_real": 3358.99,
     "bolsa_doutorado_real": 4974.1,
     "bolsa_posdoc_real": 8345.1,
-    "fapesp": null,
+    "fapesp": {
+      "ic": null,
+      "mestrado": 970.0,
+      "doutorado": 1430.0,
+      "posdoc": 2570.0,
+      "ic_real": null,
+      "mestrado_real": 4497.08,
+      "doutorado_real": 6629.72,
+      "posdoc_real": 11914.95
+    },
     "norma_magisterio": "Lei nº 9.678/1998 (substitui GAE pela GED - 140 pontos ref.)",
     "iniciante_grad": {
       "vb": 346.32,
@@ -6171,7 +6711,16 @@
     "bolsa_mestrado_real": 3348.28,
     "bolsa_doutorado_real": 4958.22,
     "bolsa_posdoc_real": 8318.47,
-    "fapesp": null,
+    "fapesp": {
+      "ic": null,
+      "mestrado": 970.0,
+      "doutorado": 1430.0,
+      "posdoc": 2570.0,
+      "ic_real": null,
+      "mestrado_real": 4482.73,
+      "doutorado_real": 6608.56,
+      "posdoc_real": 11876.93
+    },
     "norma_magisterio": "Lei nº 9.678/1998 (substitui GAE pela GED - 140 pontos ref.)",
     "iniciante_grad": {
       "vb": 346.32,
@@ -6252,7 +6801,16 @@
     "bolsa_mestrado_real": 3328.65,
     "bolsa_doutorado_real": 4929.16,
     "bolsa_posdoc_real": 8269.7,
-    "fapesp": null,
+    "fapesp": {
+      "ic": null,
+      "mestrado": 970.0,
+      "doutorado": 1430.0,
+      "posdoc": 2570.0,
+      "ic_real": null,
+      "mestrado_real": 4456.45,
+      "doutorado_real": 6569.82,
+      "posdoc_real": 11807.3
+    },
     "norma_magisterio": "Lei nº 9.678/1998 (substitui GAE pela GED - 140 pontos ref.)",
     "iniciante_grad": {
       "vb": 346.32,
@@ -6333,7 +6891,16 @@
     "bolsa_mestrado_real": 3309.77,
     "bolsa_doutorado_real": 4901.21,
     "bolsa_posdoc_real": 8222.81,
-    "fapesp": null,
+    "fapesp": {
+      "ic": null,
+      "mestrado": 970.0,
+      "doutorado": 1430.0,
+      "posdoc": 2570.0,
+      "ic_real": null,
+      "mestrado_real": 4431.18,
+      "doutorado_real": 6532.57,
+      "posdoc_real": 11740.35
+    },
     "norma_magisterio": "Lei nº 9.678/1998 (substitui GAE pela GED - 140 pontos ref.)",
     "iniciante_grad": {
       "vb": 346.32,
@@ -6414,7 +6981,16 @@
     "bolsa_mestrado_real": 3294.61,
     "bolsa_doutorado_real": 4878.76,
     "bolsa_posdoc_real": 8185.15,
-    "fapesp": null,
+    "fapesp": {
+      "ic": null,
+      "mestrado": 970.0,
+      "doutorado": 1430.0,
+      "posdoc": 2570.0,
+      "ic_real": null,
+      "mestrado_real": 4410.89,
+      "doutorado_real": 6502.65,
+      "posdoc_real": 11686.58
+    },
     "norma_magisterio": "Lei nº 9.678/1998 (substitui GAE pela GED - 140 pontos ref.)",
     "iniciante_grad": {
       "vb": 346.32,
@@ -6495,7 +7071,16 @@
     "bolsa_mestrado_real": 3282.15,
     "bolsa_doutorado_real": 4860.3,
     "bolsa_posdoc_real": 8154.18,
-    "fapesp": null,
+    "fapesp": {
+      "ic": null,
+      "mestrado": 970.0,
+      "doutorado": 1430.0,
+      "posdoc": 2570.0,
+      "ic_real": null,
+      "mestrado_real": 4394.2,
+      "doutorado_real": 6478.04,
+      "posdoc_real": 11642.36
+    },
     "norma_magisterio": "Lei nº 9.678/1998 (substitui GAE pela GED - 140 pontos ref.)",
     "iniciante_grad": {
       "vb": 346.32,
@@ -6576,7 +7161,16 @@
     "bolsa_mestrado_real": 3263.23,
     "bolsa_doutorado_real": 4832.28,
     "bolsa_posdoc_real": 8107.17,
-    "fapesp": null,
+    "fapesp": {
+      "ic": null,
+      "mestrado": 970.0,
+      "doutorado": 1430.0,
+      "posdoc": 2570.0,
+      "ic_real": null,
+      "mestrado_real": 4368.86,
+      "doutorado_real": 6440.7,
+      "posdoc_real": 11575.24
+    },
     "norma_magisterio": "Lei nº 9.678/1998 (substitui GAE pela GED - 140 pontos ref.)",
     "iniciante_grad": {
       "vb": 346.32,
@@ -6657,7 +7251,16 @@
     "bolsa_mestrado_real": 3249.9,
     "bolsa_doutorado_real": 4812.55,
     "bolsa_posdoc_real": 8074.07,
-    "fapesp": null,
+    "fapesp": {
+      "ic": null,
+      "mestrado": 970.0,
+      "doutorado": 1430.0,
+      "posdoc": 2570.0,
+      "ic_real": null,
+      "mestrado_real": 4351.03,
+      "doutorado_real": 6414.4,
+      "posdoc_real": 11527.98
+    },
     "norma_magisterio": "Lei nº 9.678/1998 (substitui GAE pela GED - 140 pontos ref.)",
     "iniciante_grad": {
       "vb": 346.32,
@@ -6738,7 +7341,16 @@
     "bolsa_mestrado_real": 3233.08,
     "bolsa_doutorado_real": 4787.64,
     "bolsa_posdoc_real": 8032.28,
-    "fapesp": null,
+    "fapesp": {
+      "ic": null,
+      "mestrado": 970.0,
+      "doutorado": 1430.0,
+      "posdoc": 2570.0,
+      "ic_real": null,
+      "mestrado_real": 4328.51,
+      "doutorado_real": 6381.2,
+      "posdoc_real": 11468.32
+    },
     "norma_magisterio": "Lei nº 9.678/1998 (substitui GAE pela GED - 140 pontos ref.)",
     "iniciante_grad": {
       "vb": 346.32,
@@ -6819,7 +7431,16 @@
     "bolsa_mestrado_real": 3190.65,
     "bolsa_doutorado_real": 4724.81,
     "bolsa_posdoc_real": 7926.86,
-    "fapesp": null,
+    "fapesp": {
+      "ic": null,
+      "mestrado": 970.0,
+      "doutorado": 1430.0,
+      "posdoc": 2570.0,
+      "ic_real": null,
+      "mestrado_real": 4271.7,
+      "doutorado_real": 6297.45,
+      "posdoc_real": 11317.8
+    },
     "norma_magisterio": "Lei nº 9.678/1998 (substitui GAE pela GED - 140 pontos ref.)",
     "iniciante_grad": {
       "vb": 346.32,
@@ -6900,7 +7521,16 @@
     "bolsa_mestrado_real": 3168.48,
     "bolsa_doutorado_real": 4691.97,
     "bolsa_posdoc_real": 7871.78,
-    "fapesp": null,
+    "fapesp": {
+      "ic": null,
+      "mestrado": 970.0,
+      "doutorado": 1430.0,
+      "posdoc": 2570.0,
+      "ic_real": null,
+      "mestrado_real": 4242.01,
+      "doutorado_real": 6253.69,
+      "posdoc_real": 11239.15
+    },
     "norma_magisterio": "Lei nº 9.678/1998 (substitui GAE pela GED - 140 pontos ref.)",
     "iniciante_grad": {
       "vb": 346.32,
@@ -6981,7 +7611,16 @@
     "bolsa_mestrado_real": 3159.64,
     "bolsa_doutorado_real": 4678.88,
     "bolsa_posdoc_real": 7849.81,
-    "fapesp": null,
+    "fapesp": {
+      "ic": null,
+      "mestrado": 970.0,
+      "doutorado": 1430.0,
+      "posdoc": 2570.0,
+      "ic_real": null,
+      "mestrado_real": 4230.18,
+      "doutorado_real": 6236.24,
+      "posdoc_real": 11207.78
+    },
     "norma_magisterio": "Lei nº 9.678/1998 (substitui GAE pela GED - 140 pontos ref.)",
     "iniciante_grad": {
       "vb": 346.32,
@@ -7062,7 +7701,16 @@
     "bolsa_mestrado_real": 3133.63,
     "bolsa_doutorado_real": 4640.36,
     "bolsa_posdoc_real": 7785.19,
-    "fapesp": null,
+    "fapesp": {
+      "ic": null,
+      "mestrado": 970.0,
+      "doutorado": 1430.0,
+      "posdoc": 2570.0,
+      "ic_real": null,
+      "mestrado_real": 4195.35,
+      "doutorado_real": 6184.9,
+      "posdoc_real": 11115.53
+    },
     "norma_magisterio": "Lei nº 9.678/1998 (substitui GAE pela GED - 140 pontos ref.)",
     "iniciante_grad": {
       "vb": 346.32,
@@ -7143,7 +7791,16 @@
     "bolsa_mestrado_real": 3111.53,
     "bolsa_doutorado_real": 4607.64,
     "bolsa_posdoc_real": 7730.29,
-    "fapesp": null,
+    "fapesp": {
+      "ic": null,
+      "mestrado": 970.0,
+      "doutorado": 1430.0,
+      "posdoc": 2570.0,
+      "ic_real": null,
+      "mestrado_real": 4165.77,
+      "doutorado_real": 6141.29,
+      "posdoc_real": 11037.14
+    },
     "norma_magisterio": "Lei nº 9.678/1998 (substitui GAE pela GED - 140 pontos ref.)",
     "iniciante_grad": {
       "vb": 346.32,
@@ -7224,7 +7881,16 @@
     "bolsa_mestrado_real": 3091.43,
     "bolsa_doutorado_real": 4577.88,
     "bolsa_posdoc_real": 7680.35,
-    "fapesp": null,
+    "fapesp": {
+      "ic": null,
+      "mestrado": 970.0,
+      "doutorado": 1430.0,
+      "posdoc": 2570.0,
+      "ic_real": null,
+      "mestrado_real": 4138.86,
+      "doutorado_real": 6101.61,
+      "posdoc_real": 10965.84
+    },
     "norma_magisterio": "Lei nº 9.678/1998 (substitui GAE pela GED - 140 pontos ref.)",
     "iniciante_grad": {
       "vb": 346.32,
@@ -7305,7 +7971,16 @@
     "bolsa_mestrado_real": 3075.43,
     "bolsa_doutorado_real": 4554.18,
     "bolsa_posdoc_real": 7640.61,
-    "fapesp": null,
+    "fapesp": {
+      "ic": null,
+      "mestrado": 970.0,
+      "doutorado": 1430.0,
+      "posdoc": 2570.0,
+      "ic_real": null,
+      "mestrado_real": 4117.44,
+      "doutorado_real": 6070.04,
+      "posdoc_real": 10909.09
+    },
     "norma_magisterio": "Lei nº 10.405/2002 (nova tabela de VB + GED)",
     "iniciante_grad": {
       "vb": 437.1,
@@ -7386,7 +8061,16 @@
     "bolsa_mestrado_real": 3064.4,
     "bolsa_doutorado_real": 4537.85,
     "bolsa_posdoc_real": 7613.2,
-    "fapesp": null,
+    "fapesp": {
+      "ic": null,
+      "mestrado": 970.0,
+      "doutorado": 1430.0,
+      "posdoc": 2570.0,
+      "ic_real": null,
+      "mestrado_real": 4102.67,
+      "doutorado_real": 6048.26,
+      "posdoc_real": 10869.95
+    },
     "norma_magisterio": "Lei nº 10.405/2002 (nova tabela de VB + GED)",
     "iniciante_grad": {
       "vb": 437.1,
@@ -7467,7 +8151,16 @@
     "bolsa_mestrado_real": 3046.12,
     "bolsa_doutorado_real": 4510.79,
     "bolsa_posdoc_real": 7567.8,
-    "fapesp": null,
+    "fapesp": {
+      "ic": null,
+      "mestrado": 970.0,
+      "doutorado": 1430.0,
+      "posdoc": 2570.0,
+      "ic_real": null,
+      "mestrado_real": 4078.2,
+      "doutorado_real": 6012.19,
+      "posdoc_real": 10805.13
+    },
     "norma_magisterio": "Lei nº 10.405/2002 (nova tabela de VB + GED)",
     "iniciante_grad": {
       "vb": 437.1,
@@ -7548,7 +8241,16 @@
     "bolsa_mestrado_real": 3021.94,
     "bolsa_doutorado_real": 4474.98,
     "bolsa_posdoc_real": 7507.72,
-    "fapesp": null,
+    "fapesp": {
+      "ic": null,
+      "mestrado": 970.0,
+      "doutorado": 1430.0,
+      "posdoc": 2570.0,
+      "ic_real": null,
+      "mestrado_real": 4045.83,
+      "doutorado_real": 5964.47,
+      "posdoc_real": 10719.36
+    },
     "norma_magisterio": "Lei nº 10.405/2002 (nova tabela de VB + GED)",
     "iniciante_grad": {
       "vb": 437.1,
@@ -7629,7 +8331,16 @@
     "bolsa_mestrado_real": 3015.62,
     "bolsa_doutorado_real": 4465.61,
     "bolsa_posdoc_real": 7492.01,
-    "fapesp": null,
+    "fapesp": {
+      "ic": null,
+      "mestrado": 970.0,
+      "doutorado": 1430.0,
+      "posdoc": 2570.0,
+      "ic_real": null,
+      "mestrado_real": 4037.36,
+      "doutorado_real": 5951.98,
+      "posdoc_real": 10696.92
+    },
     "norma_magisterio": "Lei nº 10.405/2002 (nova tabela de VB + GED)",
     "iniciante_grad": {
       "vb": 437.1,
@@ -7710,7 +8421,16 @@
     "bolsa_mestrado_real": 3003.01,
     "bolsa_doutorado_real": 4446.94,
     "bolsa_posdoc_real": 7460.69,
-    "fapesp": null,
+    "fapesp": {
+      "ic": null,
+      "mestrado": 970.0,
+      "doutorado": 1430.0,
+      "posdoc": 2570.0,
+      "ic_real": null,
+      "mestrado_real": 4020.48,
+      "doutorado_real": 5927.1,
+      "posdoc_real": 10652.21
+    },
     "norma_magisterio": "Lei nº 10.405/2002 (nova tabela de VB + GED)",
     "iniciante_grad": {
       "vb": 437.1,
@@ -7791,7 +8511,16 @@
     "bolsa_mestrado_real": 2967.69,
     "bolsa_doutorado_real": 4394.64,
     "bolsa_posdoc_real": 7372.93,
-    "fapesp": null,
+    "fapesp": {
+      "ic": null,
+      "mestrado": 970.0,
+      "doutorado": 1430.0,
+      "posdoc": 2570.0,
+      "ic_real": null,
+      "mestrado_real": 3973.19,
+      "doutorado_real": 5857.39,
+      "posdoc_real": 10526.91
+    },
     "norma_magisterio": "Lei nº 10.405/2002 (nova tabela de VB + GED)",
     "iniciante_grad": {
       "vb": 437.1,
@@ -7872,7 +8601,16 @@
     "bolsa_mestrado_real": 2948.53,
     "bolsa_doutorado_real": 4366.26,
     "bolsa_posdoc_real": 7325.33,
-    "fapesp": null,
+    "fapesp": {
+      "ic": null,
+      "mestrado": 970.0,
+      "doutorado": 1430.0,
+      "posdoc": 2570.0,
+      "ic_real": null,
+      "mestrado_real": 3947.54,
+      "doutorado_real": 5819.57,
+      "posdoc_real": 10458.95
+    },
     "norma_magisterio": "Lei nº 10.405/2002 (nova tabela de VB + GED)",
     "iniciante_grad": {
       "vb": 437.1,
@@ -7953,7 +8691,16 @@
     "bolsa_mestrado_real": 2927.46,
     "bolsa_doutorado_real": 4335.06,
     "bolsa_posdoc_real": 7272.98,
-    "fapesp": null,
+    "fapesp": {
+      "ic": null,
+      "mestrado": 970.0,
+      "doutorado": 1430.0,
+      "posdoc": 2570.0,
+      "ic_real": null,
+      "mestrado_real": 3919.33,
+      "doutorado_real": 5777.98,
+      "posdoc_real": 10384.2
+    },
     "norma_magisterio": "Lei nº 10.405/2002 (nova tabela de VB + GED)",
     "iniciante_grad": {
       "vb": 437.1,
@@ -8034,7 +8781,16 @@
     "bolsa_mestrado_real": 2889.6,
     "bolsa_doutorado_real": 4279.0,
     "bolsa_posdoc_real": 7178.92,
-    "fapesp": null,
+    "fapesp": {
+      "ic": null,
+      "mestrado": 970.0,
+      "doutorado": 1430.0,
+      "posdoc": 2570.0,
+      "ic_real": null,
+      "mestrado_real": 3868.64,
+      "doutorado_real": 5703.25,
+      "posdoc_real": 10249.9
+    },
     "norma_magisterio": "Lei nº 10.405/2002 (nova tabela de VB + GED)",
     "iniciante_grad": {
       "vb": 437.1,
@@ -8115,7 +8871,16 @@
     "bolsa_mestrado_real": 2804.88,
     "bolsa_doutorado_real": 4153.55,
     "bolsa_posdoc_real": 6968.46,
-    "fapesp": null,
+    "fapesp": {
+      "ic": null,
+      "mestrado": 970.0,
+      "doutorado": 1430.0,
+      "posdoc": 2570.0,
+      "ic_real": null,
+      "mestrado_real": 3755.22,
+      "doutorado_real": 5536.05,
+      "posdoc_real": 9949.41
+    },
     "norma_magisterio": "Lei nº 10.405/2002 (nova tabela de VB + GED)",
     "iniciante_grad": {
       "vb": 437.1,
@@ -8196,7 +8961,16 @@
     "bolsa_mestrado_real": 2747.2,
     "bolsa_doutorado_real": 4068.13,
     "bolsa_posdoc_real": 6825.14,
-    "fapesp": null,
+    "fapesp": {
+      "ic": null,
+      "mestrado": 970.0,
+      "doutorado": 1430.0,
+      "posdoc": 2570.0,
+      "ic_real": null,
+      "mestrado_real": 3677.99,
+      "doutorado_real": 5422.2,
+      "posdoc_real": 9744.79
+    },
     "norma_magisterio": "Lei nº 10.405/2002 (nova tabela de VB + GED)",
     "iniciante_grad": {
       "vb": 437.1,
@@ -8277,7 +9051,16 @@
     "bolsa_mestrado_real": 2686.74,
     "bolsa_doutorado_real": 3978.6,
     "bolsa_posdoc_real": 6674.94,
-    "fapesp": null,
+    "fapesp": {
+      "ic": null,
+      "mestrado": 970.0,
+      "doutorado": 1430.0,
+      "posdoc": 2570.0,
+      "ic_real": null,
+      "mestrado_real": 3597.05,
+      "doutorado_real": 5302.87,
+      "posdoc_real": 9530.33
+    },
     "norma_magisterio": "Lei nº 10.405/2002 (nova tabela de VB + GED)",
     "iniciante_grad": {
       "vb": 437.1,
@@ -8358,7 +9141,16 @@
     "bolsa_mestrado_real": 2645.2,
     "bolsa_doutorado_real": 3917.09,
     "bolsa_posdoc_real": 6571.75,
-    "fapesp": null,
+    "fapesp": {
+      "ic": null,
+      "mestrado": 970.0,
+      "doutorado": 1430.0,
+      "posdoc": 2570.0,
+      "ic_real": null,
+      "mestrado_real": 3541.44,
+      "doutorado_real": 5220.89,
+      "posdoc_real": 9383.0
+    },
     "norma_magisterio": "Lei nº 10.405/2002 (nova tabela de VB + GED)",
     "iniciante_grad": {
       "vb": 437.1,
@@ -8439,7 +9231,16 @@
     "bolsa_mestrado_real": 2613.06,
     "bolsa_doutorado_real": 3869.49,
     "bolsa_posdoc_real": 6491.89,
-    "fapesp": null,
+    "fapesp": {
+      "ic": null,
+      "mestrado": 970.0,
+      "doutorado": 1430.0,
+      "posdoc": 2570.0,
+      "ic_real": null,
+      "mestrado_real": 3498.41,
+      "doutorado_real": 5157.45,
+      "posdoc_real": 9268.98
+    },
     "norma_magisterio": "Lei nº 10.405/2002 (nova tabela de VB + GED)",
     "iniciante_grad": {
       "vb": 437.1,
@@ -8520,7 +9321,16 @@
     "bolsa_mestrado_real": 2587.96,
     "bolsa_doutorado_real": 3832.32,
     "bolsa_posdoc_real": 6429.53,
-    "fapesp": null,
+    "fapesp": {
+      "ic": null,
+      "mestrado": 970.0,
+      "doutorado": 1430.0,
+      "posdoc": 2570.0,
+      "ic_real": null,
+      "mestrado_real": 3464.8,
+      "doutorado_real": 5107.9,
+      "posdoc_real": 9179.94
+    },
     "norma_magisterio": "Lei nº 10.405/2002 (nova tabela de VB + GED)",
     "iniciante_grad": {
       "vb": 437.1,
@@ -8601,7 +9411,16 @@
     "bolsa_mestrado_real": 2572.26,
     "bolsa_doutorado_real": 3809.08,
     "bolsa_posdoc_real": 6390.54,
-    "fapesp": null,
+    "fapesp": {
+      "ic": null,
+      "mestrado": 970.0,
+      "doutorado": 1430.0,
+      "posdoc": 2570.0,
+      "ic_real": null,
+      "mestrado_real": 3443.79,
+      "doutorado_real": 5076.93,
+      "posdoc_real": 9124.27
+    },
     "norma_magisterio": "Lei nº 10.405/2002 (nova tabela de VB + GED)",
     "iniciante_grad": {
       "vb": 437.1,
@@ -8682,7 +9501,16 @@
     "bolsa_mestrado_real": 2576.13,
     "bolsa_doutorado_real": 3814.81,
     "bolsa_posdoc_real": 6400.15,
-    "fapesp": null,
+    "fapesp": {
+      "ic": null,
+      "mestrado": 970.0,
+      "doutorado": 1430.0,
+      "posdoc": 2570.0,
+      "ic_real": null,
+      "mestrado_real": 3448.97,
+      "doutorado_real": 5084.56,
+      "posdoc_real": 9137.99
+    },
     "norma_magisterio": "Lei nº 10.405/2002 (nova tabela de VB + GED)",
     "iniciante_grad": {
       "vb": 437.1,
@@ -8763,7 +9591,16 @@
     "bolsa_mestrado_real": 2570.99,
     "bolsa_doutorado_real": 3807.19,
     "bolsa_posdoc_real": 6387.37,
-    "fapesp": null,
+    "fapesp": {
+      "ic": null,
+      "mestrado": 970.0,
+      "doutorado": 1430.0,
+      "posdoc": 2570.0,
+      "ic_real": null,
+      "mestrado_real": 3442.09,
+      "doutorado_real": 5074.41,
+      "posdoc_real": 9119.75
+    },
     "norma_magisterio": "Lei nº 10.405/2002 (nova tabela de VB + GED)",
     "iniciante_grad": {
       "vb": 437.1,
@@ -8844,7 +9681,16 @@
     "bolsa_mestrado_real": 2562.28,
     "bolsa_doutorado_real": 3794.3,
     "bolsa_posdoc_real": 6365.73,
-    "fapesp": null,
+    "fapesp": {
+      "ic": null,
+      "mestrado": 970.0,
+      "doutorado": 1430.0,
+      "posdoc": 2570.0,
+      "ic_real": null,
+      "mestrado_real": 3430.42,
+      "doutorado_real": 5057.22,
+      "posdoc_real": 9088.85
+    },
     "norma_magisterio": "Lei nº 10.405/2002 (nova tabela de VB + GED)",
     "iniciante_grad": {
       "vb": 437.1,
@@ -8925,7 +9771,16 @@
     "bolsa_mestrado_real": 2542.45,
     "bolsa_doutorado_real": 3764.93,
     "bolsa_posdoc_real": 6316.46,
-    "fapesp": null,
+    "fapesp": {
+      "ic": null,
+      "mestrado": 970.0,
+      "doutorado": 1430.0,
+      "posdoc": 2570.0,
+      "ic_real": null,
+      "mestrado_real": 3403.87,
+      "doutorado_real": 5018.08,
+      "posdoc_real": 9018.5
+    },
     "norma_magisterio": "Lei nº 10.405/2002 (nova tabela de VB + GED)",
     "iniciante_grad": {
       "vb": 437.1,
@@ -9006,7 +9861,16 @@
     "bolsa_mestrado_real": 2535.1,
     "bolsa_doutorado_real": 3754.04,
     "bolsa_posdoc_real": 6298.2,
-    "fapesp": null,
+    "fapesp": {
+      "ic": null,
+      "mestrado": 970.0,
+      "doutorado": 1430.0,
+      "posdoc": 2570.0,
+      "ic_real": null,
+      "mestrado_real": 3394.03,
+      "doutorado_real": 5003.57,
+      "posdoc_real": 8992.43
+    },
     "norma_magisterio": "Lei nº 10.405/2002 (nova tabela de VB + GED)",
     "iniciante_grad": {
       "vb": 437.1,
@@ -9087,7 +9951,16 @@
     "bolsa_mestrado_real": 2526.5,
     "bolsa_doutorado_real": 3741.31,
     "bolsa_posdoc_real": 6276.85,
-    "fapesp": null,
+    "fapesp": {
+      "ic": null,
+      "mestrado": 970.0,
+      "doutorado": 1430.0,
+      "posdoc": 2570.0,
+      "ic_real": null,
+      "mestrado_real": 3382.52,
+      "doutorado_real": 4986.61,
+      "posdoc_real": 8961.94
+    },
     "norma_magisterio": "Lei nº 10.405/2002 (nova tabela de VB + GED)",
     "iniciante_grad": {
       "vb": 437.1,
@@ -9168,7 +10041,16 @@
     "bolsa_mestrado_real": 2513.43,
     "bolsa_doutorado_real": 3721.97,
     "bolsa_posdoc_real": 6244.39,
-    "fapesp": null,
+    "fapesp": {
+      "ic": null,
+      "mestrado": 970.0,
+      "doutorado": 1430.0,
+      "posdoc": 2570.0,
+      "ic_real": null,
+      "mestrado_real": 3365.03,
+      "doutorado_real": 4960.82,
+      "posdoc_real": 8915.59
+    },
     "norma_magisterio": "Lei nº 10.405/2002 (nova tabela de VB + GED)",
     "iniciante_grad": {
       "vb": 437.1,
@@ -9249,7 +10131,16 @@
     "bolsa_mestrado_real": 2494.48,
     "bolsa_doutorado_real": 3693.9,
     "bolsa_posdoc_real": 6197.3,
-    "fapesp": null,
+    "fapesp": {
+      "ic": null,
+      "mestrado": 970.0,
+      "doutorado": 1430.0,
+      "posdoc": 2570.0,
+      "ic_real": null,
+      "mestrado_real": 3339.65,
+      "doutorado_real": 4923.41,
+      "posdoc_real": 8848.36
+    },
     "norma_magisterio": "Lei nº 10.405/2002 (nova tabela de VB + GED)",
     "iniciante_grad": {
       "vb": 437.1,
@@ -9330,7 +10221,16 @@
     "bolsa_mestrado_real": 2479.36,
     "bolsa_doutorado_real": 3671.51,
     "bolsa_posdoc_real": 6159.73,
-    "fapesp": null,
+    "fapesp": {
+      "ic": null,
+      "mestrado": 970.0,
+      "doutorado": 1430.0,
+      "posdoc": 2570.0,
+      "ic_real": null,
+      "mestrado_real": 3319.41,
+      "doutorado_real": 4893.56,
+      "posdoc_real": 8794.73
+    },
     "norma_magisterio": "Lei nº 10.405/2002 (nova tabela de VB + GED)",
     "iniciante_grad": {
       "vb": 437.1,

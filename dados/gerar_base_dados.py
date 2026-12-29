@@ -97,6 +97,8 @@ MARCOS_BOLSAS = [
 
 # Marcos das Bolsas FAPESP no País (R$ nominais - ref. Nível I: MS-I, DR-I, PD)
 MARCOS_BOLSAS_FAPESP = [
+    {"vigencia": "1995-11", "ic": None,    "mestrado": 850.00,  "doutorado": 1250.00, "posdoc": 2250.00,  "norma": "Tabela FAPESP out/nov 1995 (MS-I, DR-I, PD)"},
+    {"vigencia": "1996-11", "ic": None,    "mestrado": 970.00,  "doutorado": 1430.00, "posdoc": 2570.00,  "norma": "Tabela FAPESP nov 1996 (MS-I, DR-I, PD)"},
     {"vigencia": "2004-03", "ic": None,    "mestrado": 1150.00, "doutorado": 1550.00, "posdoc": 3800.00,  "norma": "Tabela FAPESP 2004 (referência histórica)"},
     {"vigencia": "2008-03", "ic": None,    "mestrado": 1450.00, "doutorado": 2124.00, "posdoc": 4800.00,  "norma": "Reajuste FAPESP mar/2008"},
     {"vigencia": "2012-03", "ic": None,    "mestrado": 1832.00, "doutorado": 2650.00, "posdoc": 5500.00,  "norma": "Reajuste FAPESP mar/2012"},
@@ -621,7 +623,7 @@ def main():
                     "doutorado_real": round(lookup_marco(MARCOS_BOLSAS_FAPESP, mes)["doutorado"] * fator, 2),
                     "posdoc_real": round(lookup_marco(MARCOS_BOLSAS_FAPESP, mes)["posdoc"] * fator, 2),
                 }
-                if mes >= "2004-03"
+                if mes >= "1995-11"
                 else None
             ),
             "norma_magisterio": mag["norma"],

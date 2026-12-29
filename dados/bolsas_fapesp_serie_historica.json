@@ -1,5 +1,21 @@
 [
   {
+    "vigencia": "1995-11",
+    "ic": null,
+    "mestrado": 850.0,
+    "doutorado": 1250.0,
+    "posdoc": 2250.0,
+    "norma": "Tabela FAPESP out/nov 1995 (MS-I, DR-I, PD)"
+  },
+  {
+    "vigencia": "1996-11",
+    "ic": null,
+    "mestrado": 970.0,
+    "doutorado": 1430.0,
+    "posdoc": 2570.0,
+    "norma": "Tabela FAPESP nov 1996 (MS-I, DR-I, PD)"
+  },
+  {
     "vigencia": "2004-03",
     "ic": null,
     "mestrado": 1150.0,
