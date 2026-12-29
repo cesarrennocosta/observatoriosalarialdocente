@@ -462,22 +462,22 @@ def main():
         data: {{
           labels,
           datasets: [
-            {{ label: 'Teto Constitucional (STF)', data: rows.map(r => modoReal ? r.outras.teto_stf_real : r.outras.teto_stf_nom), borderColor: '#f87171', borderDash: [6, 4], borderWidth: 2, pointRadius: 0 }},
-            {{ label: 'Deputados Fed. / Senadores', data: rows.map(r => modoReal ? r.outras.parlamentares_real : r.outras.parlamentares_nom), borderColor: '#fb923c', borderDash: [3, 3], borderWidth: 1.8, pointRadius: 0 }},
+            {{ label: 'Teto Constitucional (STF)', data: rows.map(r => modoReal ? r.outras.teto_stf_real : r.outras.teto_stf_nom), borderColor: 'rgba(248, 113, 113, 0.72)', borderDash: [6, 4], borderWidth: 1.5, pointRadius: 0, order: 2 }},
+            {{ label: 'Deputados Fed. / Senadores', data: rows.map(r => modoReal ? r.outras.parlamentares_real : r.outras.parlamentares_nom), borderColor: 'rgba(251, 146, 60, 0.68)', borderDash: [3, 3], borderWidth: 1.4, pointRadius: 0, order: 2 }},
             {{ label: `Juiz Fed. Titular (+${{Math.round(pctQuinq*100)}}% ATS, até teto) / Proc. MPF`, data: rows.map(r => {{
               const base = modoReal ? r.outras.juiz_proc_real : r.outras.juiz_proc_nom;
               const teto = modoReal ? r.outras.teto_stf_real : r.outras.teto_stf_nom;
               if (base == null) return null;
               const comAts = base * (1 + pctQuinq);
               return teto ? Math.min(comAts, teto) : comAts;
-            }}), borderColor: '#ec4899', borderWidth: 2.2, pointRadius: 0 }},
-            {{ label: 'Juiz Fed. Substituto (Ingresso)', data: rows.map(r => modoReal ? r.outras.juiz_subst_real : r.outras.juiz_subst_nom), borderColor: '#14b8a6', borderDash: [5, 3], borderWidth: 2, pointRadius: 0 }},
-            {{ label: 'Auditor-Fiscal RFB (Inicial)', data: rows.map(r => modoReal ? r.outras.auditor_inic_real : r.outras.auditor_inic_nom), borderColor: '#c084fc', borderWidth: 1.8, pointRadius: 0 }},
-            {{ label: 'Docente Federal Titular (DE, c/ ATS até 1999)', data: rows.map(r => r.titular_doutor[k]), borderColor: '#38bdf8', borderWidth: 3, pointRadius: 0 }},
-            {{ label: 'USP/CRUESP MS-6 Titular (RDIDP +35% quinquênio)', data: rows.map(r => r.paulistas_rdidp ? (modoReal ? r.paulistas_rdidp.ms6_real : r.paulistas_rdidp.ms6) : null), borderColor: '#818cf8', borderWidth: 2, pointRadius: 0 }},
-            {{ label: 'Docente Federal Iniciante Doutor (DE)', data: rows.map(r => r.iniciante_doutor[k]), borderColor: '#fbbf24', borderWidth: 3, pointRadius: 0 }},
-            {{ label: 'USP/CRUESP MS-3.1 Doutor I (RDIDP)', data: rows.map(r => r.paulistas_rdidp ? (modoReal ? r.paulistas_rdidp.ms3_1_real : r.paulistas_rdidp.ms3_1) : null), borderColor: '#34d399', borderWidth: 2, pointRadius: 0 }},
-            {{ label: 'Salário Mínimo Nacional', data: rows.map(r => modoReal ? r.outras.sm_real : r.salario_minimo), borderColor: '#94a3b8', borderWidth: 1.8, pointRadius: 0 }}
+            }}), borderColor: 'rgba(236, 72, 153, 0.72)', borderWidth: 1.6, pointRadius: 0, order: 2 }},
+            {{ label: 'Juiz Fed. Substituto (Ingresso)', data: rows.map(r => modoReal ? r.outras.juiz_subst_real : r.outras.juiz_subst_nom), borderColor: 'rgba(20, 184, 166, 0.72)', borderDash: [5, 3], borderWidth: 1.5, pointRadius: 0, order: 2 }},
+            {{ label: 'Auditor-Fiscal RFB (Inicial)', data: rows.map(r => modoReal ? r.outras.auditor_inic_real : r.outras.auditor_inic_nom), borderColor: 'rgba(192, 132, 252, 0.72)', borderWidth: 1.5, pointRadius: 0, order: 2 }},
+            {{ label: '★ Docente Federal Titular (DE, c/ ATS até 1999)', data: rows.map(r => r.titular_doutor[k]), borderColor: '#38bdf8', backgroundColor: 'rgba(56, 189, 248, 0.10)', borderWidth: 4.5, pointRadius: 0, pointHoverRadius: 6, order: 0 }},
+            {{ label: 'USP/CRUESP MS-6 Titular (RDIDP +35% quinquênio)', data: rows.map(r => r.paulistas_rdidp ? (modoReal ? r.paulistas_rdidp.ms6_real : r.paulistas_rdidp.ms6) : null), borderColor: 'rgba(129, 140, 248, 0.78)', borderWidth: 1.7, pointRadius: 0, order: 2 }},
+            {{ label: '★ Docente Federal Iniciante Doutor (DE)', data: rows.map(r => r.iniciante_doutor[k]), borderColor: '#fbbf24', backgroundColor: 'rgba(251, 191, 36, 0.10)', borderWidth: 4.5, pointRadius: 0, pointHoverRadius: 6, order: 0 }},
+            {{ label: 'USP/CRUESP MS-3.1 Doutor I (RDIDP)', data: rows.map(r => r.paulistas_rdidp ? (modoReal ? r.paulistas_rdidp.ms3_1_real : r.paulistas_rdidp.ms3_1) : null), borderColor: 'rgba(52, 211, 153, 0.78)', borderWidth: 1.7, pointRadius: 0, order: 2 }},
+            {{ label: 'Salário Mínimo Nacional', data: rows.map(r => modoReal ? r.outras.sm_real : r.salario_minimo), borderColor: 'rgba(148, 163, 184, 0.68)', borderWidth: 1.4, pointRadius: 0, order: 2 }}
           ]
         }},
         plugins: [presidenciaBgPlugin],
