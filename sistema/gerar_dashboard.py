@@ -505,14 +505,14 @@ def main():
         data: {{
           labels,
           datasets: [
-            {{ label: 'FAPESP Pós-Doutorado', data: rows.map(r => r.fapesp ? (modoReal ? r.fapesp.posdoc_real : r.fapesp.posdoc) : null), borderColor: '#c084fc', borderWidth: 2.5, pointRadius: 0 }},
-            {{ label: 'FAPESP Doutorado I', data: rows.map(r => r.fapesp ? (modoReal ? r.fapesp.doutorado_real : r.fapesp.doutorado) : null), borderColor: '#38bdf8', borderWidth: 2.5, pointRadius: 0 }},
-            {{ label: 'FAPESP Mestrado I', data: rows.map(r => r.fapesp ? (modoReal ? r.fapesp.mestrado_real : r.fapesp.mestrado) : null), borderColor: '#34d399', borderWidth: 2.2, pointRadius: 0 }},
-            {{ label: 'FAPESP IC', data: rows.map(r => r.fapesp && r.fapesp.ic != null ? (modoReal ? r.fapesp.ic_real : r.fapesp.ic) : null), borderColor: '#2dd4bf', borderDash: [4, 2], borderWidth: 1.8, pointRadius: 0 }},
-            {{ label: 'CAPES/CNPq Pós-Doutorado', data: rows.map(r => modoReal ? r.bolsa_posdoc_real : r.bolsa_posdoc), borderColor: '#e879f9', borderDash: [6, 3], borderWidth: 2.2, pointRadius: 0 }},
-            {{ label: 'CAPES/CNPq Doutorado', data: rows.map(r => modoReal ? r.bolsa_doutorado_real : r.bolsa_doutorado), borderColor: '#fb7185', borderWidth: 2.8, pointRadius: 0 }},
+            {{ label: 'CAPES/CNPq Pós-Doutorado', data: rows.map(r => modoReal ? r.bolsa_posdoc_real : r.bolsa_posdoc), borderColor: '#c084fc', borderWidth: 2.5, pointRadius: 0 }},
+            {{ label: 'FAPESP Pós-Doutorado (tracejado)', data: rows.map(r => r.fapesp ? (modoReal ? r.fapesp.posdoc_real : r.fapesp.posdoc) : null), borderColor: '#c084fc', borderDash: [6, 4], borderWidth: 2.5, pointRadius: 0 }},
+            {{ label: 'CAPES/CNPq Doutorado', data: rows.map(r => modoReal ? r.bolsa_doutorado_real : r.bolsa_doutorado), borderColor: '#fb7185', borderWidth: 2.5, pointRadius: 0 }},
+            {{ label: 'FAPESP Doutorado I (tracejado)', data: rows.map(r => r.fapesp ? (modoReal ? r.fapesp.doutorado_real : r.fapesp.doutorado) : null), borderColor: '#fb7185', borderDash: [6, 4], borderWidth: 2.5, pointRadius: 0 }},
             {{ label: 'CAPES/CNPq Mestrado', data: rows.map(r => modoReal ? r.bolsa_mestrado_real : r.bolsa_mestrado), borderColor: '#fbbf24', borderWidth: 2.5, pointRadius: 0 }},
-            {{ label: 'CAPES/CNPq IC', data: rows.map(r => modoReal ? r.bolsa_ic_real : r.bolsa_ic), borderColor: '#a3e635', borderDash: [3, 3], borderWidth: 1.8, pointRadius: 0 }},
+            {{ label: 'FAPESP Mestrado I (tracejado)', data: rows.map(r => r.fapesp ? (modoReal ? r.fapesp.mestrado_real : r.fapesp.mestrado) : null), borderColor: '#fbbf24', borderDash: [6, 4], borderWidth: 2.5, pointRadius: 0 }},
+            {{ label: 'CAPES/CNPq IC', data: rows.map(r => modoReal ? r.bolsa_ic_real : r.bolsa_ic), borderColor: '#34d399', borderWidth: 2.2, pointRadius: 0 }},
+            {{ label: 'FAPESP IC (tracejado)', data: rows.map(r => r.fapesp && r.fapesp.ic != null ? (modoReal ? r.fapesp.ic_real : r.fapesp.ic) : null), borderColor: '#34d399', borderDash: [6, 4], borderWidth: 2.2, pointRadius: 0 }},
             {{ label: 'Salário Mínimo Nacional (Referência)', data: rows.map(r => modoReal ? r.outras.sm_real : r.salario_minimo), borderColor: '#94a3b8', borderDash: [2, 2], borderWidth: 2, pointRadius: 0 }}
           ]
         }},
