@@ -506,7 +506,10 @@ def main():
     out = SISTEMA_DIR / "dashboard.html"
     with open(out, "w", encoding="utf-8") as f:
         f.write(html_content)
-    print(f"Dashboard gerado com sucesso: {out} ({out.stat().st_size // 1024} KB)")
+    out_root = BASE_DIR / "index.html"
+    with open(out_root, "w", encoding="utf-8") as f:
+        f.write(html_content)
+    print(f"Dashboard gerado com sucesso: {out} ({out.stat().st_size // 1024} KB) e {out_root}")
 
 
 if __name__ == "__main__":
