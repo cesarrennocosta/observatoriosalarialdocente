@@ -1,0 +1,46 @@
+[
+  {
+    "periodo": "1994–2006",
+    "vigencia_inicio": "1994-07",
+    "norma": "Decreto nº 94.664/1987 (PUCRCE)",
+    "ingresso_doutor": "Adjunto 1 (após concurso)",
+    "classes": "Auxiliar (1-4) -> Assistente (1-4) -> Adjunto (1-4) | Titular (concurso)",
+    "promocao_para_titular": false,
+    "tempo_minimo_anos": null,
+    "tempo_teto_carreira_anos": 6,
+    "detalhes": "Não havia promoção na carreira até Professor Titular; o acesso a Titular exigia novo concurso público específico (Art. 12, § 2º). Por progressão, o Doutor chegava apenas a Adjunto 4 em 6 anos (3 interstícios de 2 anos)."
+  },
+  {
+    "periodo": "2006–2012",
+    "vigencia_inicio": "2006-05",
+    "norma": "Lei nº 11.344/2006",
+    "ingresso_doutor": "Adjunto 1 (após concurso)",
+    "classes": "Auxiliar -> Assistente -> Adjunto (1-4) -> Associado (1-4) | Titular (concurso)",
+    "promocao_para_titular": false,
+    "tempo_minimo_anos": null,
+    "tempo_teto_carreira_anos": 14,
+    "detalhes": "Criou a classe de Professor Associado (1-4), estendendo a progressão na carreira até Associado 4 em 14 anos (6 anos em Adjunto + 2 anos para Associado 1 + 6 anos até Associado 4). Titular continuava exigindo concurso público."
+  },
+  {
+    "periodo": "2013–2024",
+    "vigencia_inicio": "2013-03",
+    "norma": "Lei nº 12.772/2012 e Lei nº 12.863/2013",
+    "ingresso_doutor": "Classe A (Adjunto-A, nível 1)",
+    "classes": "Classe A (1-2) -> Classe B (1-2) -> Classe C Adjunto (1-4) -> Classe D Associado (1-4) -> Classe E Titular",
+    "promocao_para_titular": true,
+    "tempo_minimo_anos": 19,
+    "tempo_teto_carreira_anos": 19,
+    "detalhes": "Instituiu a promoção até Professor Titular (Classe E) por interstício + avaliação + memorial/tese. Doutor ingressava em Adjunto-A1 e, após 36 meses (3 anos) de estágio probatório, acelerava para Adjunto C1 (Art. 13, II), cumprindo mais 8 anos em Adjunto (4x2 anos) e 8 anos em Associado (4x2 anos) = 19 anos."
+  },
+  {
+    "periodo": "2025–2026",
+    "vigencia_inicio": "2025-01",
+    "norma": "MP nº 1.286/2024 e Lei nº 15.141/2025",
+    "ingresso_doutor": "Classe A (Assistente, nível único)",
+    "classes": "Classe A (nível único) -> Classe B Adjunto (1-4) -> Classe C Associado (1-4) -> Classe D Titular",
+    "promocao_para_titular": true,
+    "tempo_minimo_anos": 19,
+    "tempo_teto_carreira_anos": 19,
+    "detalhes": "Unificou as 5 classes em 4 (A, B, C, D) e revogou a aceleração do Art. 13. O Doutor ingressa na Classe A (estágio probatório de 36 meses = 3 anos), promove-se a Adjunto B1 (8 anos nos 4 níveis) e Associado C1 (8 anos nos 4 níveis) até Titular D = 19 anos de forma linear."
+  }
+]

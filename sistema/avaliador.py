@@ -21,6 +21,11 @@ def carregar_serie() -> list[dict]:
         return json.load(f)
 
 
+def carregar_progressao_titular() -> list[dict]:
+    with open(DADOS_DIR / "progressao_titular_historico.json", encoding="utf-8") as f:
+        return json.load(f)
+
+
 def buscar_mes(serie: list[dict], mes: str) -> dict:
     for r in serie:
         if r["mes"] == mes:
@@ -94,6 +99,7 @@ def avaliar_evolucao(inicio: str = "1994-07", fim: str = "2026-12", perfil: str 
             "peso_na_remuneracao_fim_pct": round(r1["auxilio_alimentacao"] / r1[perfil]["bruto_com_aux"] * 100.0, 2),
         },
         "bolsas_capes_cnpq": bolsas_resumo,
+        "progressao_ate_titular": carregar_progressao_titular(),
     }
 
 
@@ -118,6 +124,11 @@ def imprimir_relatorio(res: dict) -> None:
     print("BOLSAS CAPES/CNPq (Evolução Nominal e Real):")
     for mod, b in res["bolsas_capes_cnpq"].items():
         print(f"  {mod.upper():10s}: {fmt_brl(b['nominal_inicio'])} -> {fmt_brl(b['nominal_fim'])} ({b['var_nominal_pct']:+.1f}% nom.) | Real: {fmt_brl(b['real_inicio'])} -> {fmt_brl(b['real_fim'])} ({b['var_real_pct']:+.2f}%)")
+    print("-" * 78)
+    print("TRAJETÓRIA E TEMPO MÍNIMO ATÉ PROFESSOR TITULAR (DOUTOR):")
+    for p in res.get("progressao_ate_titular", []):
+        tempo = f"{p['tempo_minimo_anos']} anos (promoção na carreira)" if p["promocao_para_titular"] else f"Sem promoção (teto por progressão: {p['tempo_teto_carreira_anos']} anos; Titular só via concurso)"
+        print(f"  {p['periodo']} | {p['norma']} -> {tempo}")
     print("=" * 78)
 
 

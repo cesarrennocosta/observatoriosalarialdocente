@@ -21,6 +21,8 @@ def main():
         bolsas_marcos = json.load(f)
     with open(DADOS_DIR / "magisterio_superior_marcos_normativos.json", encoding="utf-8") as f:
         mag_marcos = json.load(f)
+    with open(DADOS_DIR / "progressao_titular_historico.json", encoding="utf-8") as f:
+        prog_titular = json.load(f)
     with open(DADOS_DIR / "catalogo_documentos.json", encoding="utf-8") as f:
         catalogo = json.load(f)
 
@@ -30,6 +32,7 @@ def main():
         "aux_marcos": aux_marcos,
         "bolsas_marcos": bolsas_marcos,
         "mag_marcos": mag_marcos,
+        "prog_titular": prog_titular,
         "total_docs": len(catalogo),
     }
     data_json = json.dumps(payload, ensure_ascii=False)
@@ -162,16 +165,22 @@ def main():
         <h2>Poder de Compra em Salários Mínimos &amp; Razão Bolsa Doutorado / Docente</h2>
         <div class="chart-box"><canvas id="chartSM"></canvas></div>
       </div>
+      <div class="card">
+        <h2>Tempo Mínimo na Carreira (Doutor): Teto por Progressão vs. Acesso a Titular (Anos)</h2>
+        <div class="chart-box"><canvas id="chartTitular"></canvas></div>
+      </div>
     </section>
 
     <section class="card">
       <h2>Marcos Normativos e Séries Históricas</h2>
       <div class="tabs">
         <button class="tab active" onclick="showTab('tabMag', this)">Magistério Superior (1994–2026)</button>
+        <button class="tab" onclick="showTab('tabTit', this)">Tempo até Titular</button>
         <button class="tab" onclick="showTab('tabAux', this)">Auxílio-Alimentação Federal</button>
         <button class="tab" onclick="showTab('tabBol', this)">Bolsas CAPES &amp; CNPq</button>
       </div>
       <div id="tabMag"></div>
+      <div id="tabTit" class="hidden"></div>
       <div id="tabAux" class="hidden"></div>
       <div id="tabBol" class="hidden"></div>
     </section>
@@ -196,7 +205,7 @@ def main():
     }}
 
     function showTab(id, btn) {{
-      ['tabMag', 'tabAux', 'tabBol'].forEach(t => document.getElementById(t).classList.add('hidden'));
+      ['tabMag', 'tabTit', 'tabAux', 'tabBol'].forEach(t => document.getElementById(t).classList.add('hidden'));
       document.getElementById(id).classList.remove('hidden');
       document.querySelectorAll('.tab').forEach(b => b.classList.remove('active'));
       btn.classList.add('active');
@@ -213,6 +222,15 @@ def main():
       }});
       h1 += '</tbody></table>';
       document.getElementById('tabMag').innerHTML = h1;
+
+      // Tempo até Titular
+      let ht = '<table><thead><tr><th>Período</th><th>Norma</th><th>Ingresso (Doutor)</th><th>Promoção a Titular</th><th>Tempo Mínimo</th><th>Detalhamento</th></tr></thead><tbody>';
+      DATA.prog_titular.forEach(p => {{
+        const tempo = p.promocao_para_titular ? `${{p.tempo_minimo_anos}} anos` : `Só via concurso (teto ${'{'}p.tempo_teto_carreira_anos{'}'} anos)`;
+        ht += `<tr><td>${{p.periodo}}</td><td>${{p.norma}}</td><td>${{p.ingresso_doutor}}</td><td>${{p.promocao_para_titular ? 'Sim' : 'Não'}}</td><td>${{tempo}}</td><td>${{p.detalhes}}</td></tr>`;
+      }});
+      ht += '</tbody></table>';
+      document.getElementById('tabTit').innerHTML = ht;
 
       // Auxílio
       let h2 = '<table><thead><tr><th>Vigência</th><th>Valor Mensal</th><th>Unificado Nacionalmente</th><th>Norma</th></tr></thead><tbody>';
@@ -277,6 +295,11 @@ def main():
           <div class="value">${{fmtBRL(r1.bolsa_doutorado_real)}}</div>
           <div class="delta ${{varDoc >= 0 ? 'pos' : 'neg'}}">${{fmtPct(varDoc)}} vs ${{r0.mes}} (${{fmtBRL(r0.bolsa_doutorado_real)}})</div>
         </div>
+        <div class="kpi">
+          <div class="label">Tempo Mín. até Titular</div>
+          <div class="value">19 anos</div>
+          <div class="delta pos">Desde 2013 (até 2012: só via concurso)</div>
+        </div>
       `;
 
       const labels = rows.map(r => r.mes);
@@ -339,6 +362,26 @@ def main():
           datasets: [
             {{ label: 'Docente em Salários Mínimos', data: rows.map(r => r[perfil][kSM]), borderColor: '#38bdf8', borderWidth: 2, pointRadius: 0 }},
             {{ label: 'Razão Bolsa Doutorado / Docente (%)', data: rows.map(r => +(r.bolsa_doutorado / r[perfil][kNom] * 100).toFixed(2)), borderColor: '#fb7185', borderWidth: 2, pointRadius: 0 }}
+          ]
+        }},
+        options: commonOpts
+      }});
+
+      charts.titular = new Chart(document.getElementById('chartTitular'), {{
+        type: 'bar',
+        data: {{
+          labels: DATA.prog_titular.map(p => p.periodo),
+          datasets: [
+            {{
+              label: 'Teto por Progressão na Carreira (anos)',
+              data: DATA.prog_titular.map(p => p.tempo_teto_carreira_anos),
+              backgroundColor: '#38bdf8'
+            }},
+            {{
+              label: 'Tempo Mínimo até Titular por Promoção (anos)',
+              data: DATA.prog_titular.map(p => p.tempo_minimo_anos || 0),
+              backgroundColor: '#34d399'
+            }}
           ]
         }},
         options: commonOpts
