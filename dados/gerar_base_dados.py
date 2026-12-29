@@ -364,6 +364,24 @@ MARCOS_PAULISTAS_CRUESP = [
 ]
 
 
+# Marcos de Referência de Universidades Privadas (FGV, PUC-Rio, Mackenzie, PUCs / CCTs Sinpro)
+MARCOS_PRIVADAS_REFERENCIA = [
+    {"instituicao": "FGV CPDOC (RJ)", "ano": 2018, "regime": "Tempo Integral (40h - Doutor)", "cargo": "Professor Adjunto", "valor_mensal_brl": 13347.77, "valor_hora_aula_brl": None, "fonte": "Edital público FGV CPDOC 2018"},
+    {"instituicao": "PUC-Rio", "ano": 2018, "regime": "Quadro Principal (40h DE - Doutor)", "cargo": "Professor Assistente I", "valor_mensal_brl": 11980.75, "valor_hora_aula_brl": None, "fonte": "Edital público PUC-Rio / FAPESP 2018"},
+    {"instituicao": "FGV RI (SP)", "ano": 2022, "regime": "Tempo Integral (40h - Doutor)", "cargo": "Professor Agregado II", "valor_mensal_brl": 8707.48, "valor_hora_aula_brl": None, "fonte": "Edital público FGV RI 2022"},
+    {"instituicao": "PUC-Rio", "ano": 2022, "regime": "Quadro Principal (40h DE - Doutor)", "cargo": "Professor Assistente I", "valor_mensal_brl": 13157.44, "valor_hora_aula_brl": None, "fonte": "Edital público PUC-Rio 2022"},
+    {"instituicao": "PUC-Rio", "ano": 2022, "regime": "Quadro Principal (40h DE - Doutor)", "cargo": "Professor Associado", "valor_mensal_brl": 15815.00, "valor_hora_aula_brl": None, "fonte": "Edital público PUC-Rio 2022"},
+    {"instituicao": "PUC-Rio", "ano": 2023, "regime": "Quadro Principal (40h DE - Doutor)", "cargo": "Professor Assistente I", "valor_mensal_brl": 14183.24, "valor_hora_aula_brl": None, "fonte": "Edital público PUC-Rio 2023"},
+    {"instituicao": "PUC-Rio", "ano": 2023, "regime": "Quadro Principal (40h DE - Doutor)", "cargo": "Professor Associado", "valor_mensal_brl": 17048.57, "valor_hora_aula_brl": None, "fonte": "Edital público PUC-Rio 2023"},
+    {"instituicao": "Piso CCT Sinpro-RJ / SEMERJ", "ano": 2023, "regime": "Horista (ref. 20h-a/sem + DSR)", "cargo": "Piso Ensino Superior RJ", "valor_mensal_brl": 3634.05, "valor_hora_aula_brl": 34.61, "fonte": "CCT Sinpro-RJ / SEMERJ nov/2023"},
+    {"instituicao": "FGV RI (SP)", "ano": 2025, "regime": "Tempo Integral (40h - Doutor)", "cargo": "Professor Agregado II", "valor_mensal_brl": 10650.21, "valor_hora_aula_brl": None, "fonte": "Edital público FGV RI 2025"},
+    {"instituicao": "Piso CCT Sinpro/RS (Sinepe/RS)", "ano": 2025, "regime": "Horista (ref. 20h-a/sem + DSR + 5%)", "cargo": "Piso Ensino Superior RS", "valor_mensal_brl": 5391.23, "valor_hora_aula_brl": 48.90, "fonte": "CCT Sinpro/RS ago/2025"},
+    {"instituicao": "Piso CCT Sinpro/RS (Comunitárias/ICES - ref. PUCRS)", "ano": 2026, "regime": "Horista (ref. 20h-a/sem + DSR + 5%)", "cargo": "Piso ICES RS", "valor_mensal_brl": 5389.02, "valor_hora_aula_brl": 48.88, "fonte": "CCT Sinpro/RS / Sindiman mar/2026"},
+    {"instituicao": "Piso CCT Sinpro/RS (Sinepe/RS)", "ano": 2026, "regime": "Horista (ref. 20h-a/sem + DSR + 5%)", "cargo": "Piso Ensino Superior RS", "valor_mensal_brl": 5599.60, "valor_hora_aula_brl": 50.79, "fonte": "CCT Sinpro/RS mar/2026"},
+    {"instituicao": "Mackenzie / PUC-SP (CCT Sinpro-SP / Semesp)", "ano": 2026, "regime": "Horista / Plano de Carreira Interno", "cargo": "Ensino Superior SP (sem piso único em CCT)", "valor_mensal_brl": None, "valor_hora_aula_brl": None, "fonte": "CCT Sinpro-SP / Fepesp (4,5 sem + 1/6 DSR + 5% hora-atividade; tabela interna por IES)"},
+]
+
+
 # Teto do RGPS (INSS) de 2013 a 2026 (Portarias Interministeriais MPS/MF)
 TETO_RGPS_ANUAL = {
     2013: 4159.00,
@@ -516,6 +534,19 @@ def main():
         w.writerow(["vigencia", "ms3_1_rdidp_brl", "ms6_rdidp_brl", "fonte"])
         for p in MARCOS_PAULISTAS_CRUESP:
             w.writerow([p["vigencia"], f"{p['ms3_1']:.2f}", f"{p['ms6']:.2f}", p["fonte"]])
+
+    with open(DADOS_DIR / "privadas_referencia_marcos.json", "w", encoding="utf-8") as f:
+        json.dump(MARCOS_PRIVADAS_REFERENCIA, f, ensure_ascii=False, indent=2)
+    with open(DADOS_DIR / "privadas_referencia_marcos.csv", "w", newline="", encoding="utf-8") as f:
+        w = csv.writer(f)
+        w.writerow(["instituicao", "ano", "regime", "cargo", "valor_mensal_brl", "valor_hora_aula_brl", "fonte"])
+        for p in MARCOS_PRIVADAS_REFERENCIA:
+            w.writerow([
+                p["instituicao"], p["ano"], p["regime"], p["cargo"],
+                f"{p['valor_mensal_brl']:.2f}" if p["valor_mensal_brl"] is not None else "",
+                f"{p['valor_hora_aula_brl']:.2f}" if p["valor_hora_aula_brl"] is not None else "",
+                p["fonte"],
+            ])
 
     # 5. Gerar Série Mensal Unificada (390 meses)
     serie_mensal = []

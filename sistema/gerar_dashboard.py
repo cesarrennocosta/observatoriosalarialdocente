@@ -25,6 +25,8 @@ def main():
         prog_titular = json.load(f)
     with open(DADOS_DIR / "paulistas_cruesp_marcos.json", encoding="utf-8") as f:
         paulistas_marcos = json.load(f)
+    with open(DADOS_DIR / "privadas_referencia_marcos.json", encoding="utf-8") as f:
+        privadas_marcos = json.load(f)
     with open(DADOS_DIR / "catalogo_documentos.json", encoding="utf-8") as f:
         catalogo = json.load(f)
 
@@ -36,6 +38,7 @@ def main():
         "mag_marcos": mag_marcos,
         "prog_titular": prog_titular,
         "paulistas_marcos": paulistas_marcos,
+        "privadas_marcos": privadas_marcos,
         "total_docs": len(catalogo),
     }
     data_json = json.dumps(payload, ensure_ascii=False)
@@ -187,12 +190,14 @@ def main():
       <div class="tabs">
         <button class="tab active" onclick="showTab('tabMag', this)">Magistério Superior (1994–2026)</button>
         <button class="tab" onclick="showTab('tabPaul', this)">Estaduais Paulistas (USP/CRUESP)</button>
+        <button class="tab" onclick="showTab('tabPriv', this)">Privadas de Referência (FGV, PUCs, Mackenzie)</button>
         <button class="tab" onclick="showTab('tabTit', this)">Tempo até Titular</button>
         <button class="tab" onclick="showTab('tabAux', this)">Auxílio-Alimentação Federal</button>
         <button class="tab" onclick="showTab('tabBol', this)">Bolsas CAPES &amp; CNPq</button>
       </div>
       <div id="tabMag"></div>
       <div id="tabPaul" class="hidden"></div>
+      <div id="tabPriv" class="hidden"></div>
       <div id="tabTit" class="hidden"></div>
       <div id="tabAux" class="hidden"></div>
       <div id="tabBol" class="hidden"></div>
@@ -218,7 +223,7 @@ def main():
     }}
 
     function showTab(id, btn) {{
-      ['tabMag', 'tabPaul', 'tabTit', 'tabAux', 'tabBol'].forEach(t => document.getElementById(t).classList.add('hidden'));
+      ['tabMag', 'tabPaul', 'tabPriv', 'tabTit', 'tabAux', 'tabBol'].forEach(t => document.getElementById(t).classList.add('hidden'));
       document.getElementById(id).classList.remove('hidden');
       document.querySelectorAll('.tab').forEach(b => b.classList.remove('active'));
       btn.classList.add('active');
@@ -243,6 +248,16 @@ def main():
       }});
       hp += '</tbody></table>';
       document.getElementById('tabPaul').innerHTML = hp;
+
+      // Privadas de Referência
+      let hpr = '<table><thead><tr><th>Instituição / Referência</th><th>Ano</th><th>Regime</th><th>Cargo</th><th>Valor Mensal Ref.</th><th>Hora-Aula</th><th>Fonte</th></tr></thead><tbody>';
+      DATA.privadas_marcos.forEach(p => {{
+        const vm = p.valor_mensal_brl ? fmtBRL(p.valor_mensal_brl) : '—';
+        const vh = p.valor_hora_aula_brl ? fmtBRL(p.valor_hora_aula_brl) : '—';
+        hpr += `<tr><td>${{p.instituicao}}</td><td>${{p.ano}}</td><td>${{p.regime}}</td><td>${{p.cargo}}</td><td>${{vm}}</td><td>${{vh}}</td><td>${{p.fonte}}</td></tr>`;
+      }});
+      hpr += '</tbody></table>';
+      document.getElementById('tabPriv').innerHTML = hpr;
 
       // Tempo até Titular
       let ht = '<table><thead><tr><th>Período</th><th>Norma</th><th>Ingresso (Doutor)</th><th>Promoção a Titular</th><th>Tempo até Titular</th><th>Detalhamento</th></tr></thead><tbody>';

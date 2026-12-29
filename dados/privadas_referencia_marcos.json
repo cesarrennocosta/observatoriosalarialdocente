@@ -1,0 +1,119 @@
+[
+  {
+    "instituicao": "FGV CPDOC (RJ)",
+    "ano": 2018,
+    "regime": "Tempo Integral (40h - Doutor)",
+    "cargo": "Professor Adjunto",
+    "valor_mensal_brl": 13347.77,
+    "valor_hora_aula_brl": null,
+    "fonte": "Edital público FGV CPDOC 2018"
+  },
+  {
+    "instituicao": "PUC-Rio",
+    "ano": 2018,
+    "regime": "Quadro Principal (40h DE - Doutor)",
+    "cargo": "Professor Assistente I",
+    "valor_mensal_brl": 11980.75,
+    "valor_hora_aula_brl": null,
+    "fonte": "Edital público PUC-Rio / FAPESP 2018"
+  },
+  {
+    "instituicao": "FGV RI (SP)",
+    "ano": 2022,
+    "regime": "Tempo Integral (40h - Doutor)",
+    "cargo": "Professor Agregado II",
+    "valor_mensal_brl": 8707.48,
+    "valor_hora_aula_brl": null,
+    "fonte": "Edital público FGV RI 2022"
+  },
+  {
+    "instituicao": "PUC-Rio",
+    "ano": 2022,
+    "regime": "Quadro Principal (40h DE - Doutor)",
+    "cargo": "Professor Assistente I",
+    "valor_mensal_brl": 13157.44,
+    "valor_hora_aula_brl": null,
+    "fonte": "Edital público PUC-Rio 2022"
+  },
+  {
+    "instituicao": "PUC-Rio",
+    "ano": 2022,
+    "regime": "Quadro Principal (40h DE - Doutor)",
+    "cargo": "Professor Associado",
+    "valor_mensal_brl": 15815.0,
+    "valor_hora_aula_brl": null,
+    "fonte": "Edital público PUC-Rio 2022"
+  },
+  {
+    "instituicao": "PUC-Rio",
+    "ano": 2023,
+    "regime": "Quadro Principal (40h DE - Doutor)",
+    "cargo": "Professor Assistente I",
+    "valor_mensal_brl": 14183.24,
+    "valor_hora_aula_brl": null,
+    "fonte": "Edital público PUC-Rio 2023"
+  },
+  {
+    "instituicao": "PUC-Rio",
+    "ano": 2023,
+    "regime": "Quadro Principal (40h DE - Doutor)",
+    "cargo": "Professor Associado",
+    "valor_mensal_brl": 17048.57,
+    "valor_hora_aula_brl": null,
+    "fonte": "Edital público PUC-Rio 2023"
+  },
+  {
+    "instituicao": "Piso CCT Sinpro-RJ / SEMERJ",
+    "ano": 2023,
+    "regime": "Horista (ref. 20h-a/sem + DSR)",
+    "cargo": "Piso Ensino Superior RJ",
+    "valor_mensal_brl": 3634.05,
+    "valor_hora_aula_brl": 34.61,
+    "fonte": "CCT Sinpro-RJ / SEMERJ nov/2023"
+  },
+  {
+    "instituicao": "FGV RI (SP)",
+    "ano": 2025,
+    "regime": "Tempo Integral (40h - Doutor)",
+    "cargo": "Professor Agregado II",
+    "valor_mensal_brl": 10650.21,
+    "valor_hora_aula_brl": null,
+    "fonte": "Edital público FGV RI 2025"
+  },
+  {
+    "instituicao": "Piso CCT Sinpro/RS (Sinepe/RS)",
+    "ano": 2025,
+    "regime": "Horista (ref. 20h-a/sem + DSR + 5%)",
+    "cargo": "Piso Ensino Superior RS",
+    "valor_mensal_brl": 5391.23,
+    "valor_hora_aula_brl": 48.9,
+    "fonte": "CCT Sinpro/RS ago/2025"
+  },
+  {
+    "instituicao": "Piso CCT Sinpro/RS (Comunitárias/ICES - ref. PUCRS)",
+    "ano": 2026,
+    "regime": "Horista (ref. 20h-a/sem + DSR + 5%)",
+    "cargo": "Piso ICES RS",
+    "valor_mensal_brl": 5389.02,
+    "valor_hora_aula_brl": 48.88,
+    "fonte": "CCT Sinpro/RS / Sindiman mar/2026"
+  },
+  {
+    "instituicao": "Piso CCT Sinpro/RS (Sinepe/RS)",
+    "ano": 2026,
+    "regime": "Horista (ref. 20h-a/sem + DSR + 5%)",
+    "cargo": "Piso Ensino Superior RS",
+    "valor_mensal_brl": 5599.6,
+    "valor_hora_aula_brl": 50.79,
+    "fonte": "CCT Sinpro/RS mar/2026"
+  },
+  {
+    "instituicao": "Mackenzie / PUC-SP (CCT Sinpro-SP / Semesp)",
+    "ano": 2026,
+    "regime": "Horista / Plano de Carreira Interno",
+    "cargo": "Ensino Superior SP (sem piso único em CCT)",
+    "valor_mensal_brl": null,
+    "valor_hora_aula_brl": null,
+    "fonte": "CCT Sinpro-SP / Fepesp (4,5 sem + 1/6 DSR + 5% hora-atividade; tabela interna por IES)"
+  }
+]
