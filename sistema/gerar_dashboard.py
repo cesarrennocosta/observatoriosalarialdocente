@@ -234,7 +234,7 @@ def main():
 
     <section class="card">
       <h2 id="tituloGrafico">Evolução Salarial Real (R$ constantes de Nov/2026) — Docentes, Carreiras Federais, Teto e Salário Mínimo</h2>
-      <p class="hint">Clique nos itens da legenda para mostrar ou ocultar séries.</p>
+      <p class="hint">Clique nos itens da legenda para mostrar ou ocultar séries. Faixas sombreadas indicam cada presidência; cargos de topo incluem máximo de anuênio/quinquênio (35%) quando vigente.</p>
       <div class="chart-main"><canvas id="chartPrincipal"></canvas></div>
     </section>
 
@@ -281,6 +281,55 @@ def main():
 
     let modoReal = true;
     let charts = {{}};
+
+    const PRESIDENCIAS = [
+      {{ nome: 'Itamar',    ini: '1994-07', fim: '1994-12', cor: 'rgba(148, 163, 184, 0.14)' }},
+      {{ nome: 'FHC',       ini: '1995-01', fim: '2002-12', cor: 'rgba(56, 189, 248, 0.08)' }},
+      {{ nome: 'Lula I-II', ini: '2003-01', fim: '2010-12', cor: 'rgba(251, 113, 133, 0.09)' }},
+      {{ nome: 'Dilma',     ini: '2011-01', fim: '2016-08', cor: 'rgba(244, 63, 94, 0.07)' }},
+      {{ nome: 'Temer',     ini: '2016-09', fim: '2018-12', cor: 'rgba(251, 191, 36, 0.08)' }},
+      {{ nome: 'Bolsonaro', ini: '2019-01', fim: '2022-12', cor: 'rgba(34, 197, 94, 0.08)' }},
+      {{ nome: 'Lula III',  ini: '2023-01', fim: '2026-12', cor: 'rgba(239, 68, 68, 0.09)' }}
+    ];
+
+    const presidenciaBgPlugin = {{
+      id: 'presidenciaBg',
+      beforeDatasetsDraw(chart) {{
+        const {{ ctx, chartArea, scales }} = chart;
+        if (!chartArea || !scales.x) return;
+        const labels = chart.data.labels || [];
+        if (!labels.length) return;
+        const {{ top, bottom, left, right }} = chartArea;
+        ctx.save();
+        PRESIDENCIAS.forEach(p => {{
+          let i0 = labels.findIndex(m => m >= p.ini);
+          if (i0 === -1) return;
+          let i1 = -1;
+          for (let j = labels.length - 1; j >= 0; j--) {{
+            if (labels[j] <= p.fim) {{ i1 = j; break; }}
+          }}
+          if (i1 === -1 || i1 < i0) return;
+          const x0 = Math.max(left, scales.x.getPixelForValue(i0));
+          const x1 = Math.min(right, scales.x.getPixelForValue(i1));
+          if (x1 <= x0) return;
+          ctx.fillStyle = p.cor;
+          ctx.fillRect(x0, top, x1 - x0, bottom - top);
+          ctx.strokeStyle = 'rgba(148, 163, 184, 0.25)';
+          ctx.lineWidth = 1;
+          ctx.beginPath();
+          ctx.moveTo(x0, top);
+          ctx.lineTo(x0, bottom);
+          ctx.stroke();
+          if (x1 - x0 > 34) {{
+            ctx.fillStyle = 'rgba(226, 232, 240, 0.78)';
+            ctx.font = '600 11px -apple-system, BlinkMacSystemFont, sans-serif';
+            ctx.textAlign = 'center';
+            ctx.fillText(p.nome, (x0 + x1) / 2, top + 14);
+          }}
+        }});
+        ctx.restore();
+      }}
+    }};
 
     function toggleModo() {{
       modoReal = !modoReal;
@@ -424,13 +473,14 @@ def main():
             }}), borderColor: '#ec4899', borderWidth: 2.2, pointRadius: 0 }},
             {{ label: 'Juiz Fed. Substituto (Ingresso)', data: rows.map(r => modoReal ? r.outras.juiz_subst_real : r.outras.juiz_subst_nom), borderColor: '#14b8a6', borderDash: [5, 3], borderWidth: 2, pointRadius: 0 }},
             {{ label: 'Auditor-Fiscal RFB (Inicial)', data: rows.map(r => modoReal ? r.outras.auditor_inic_real : r.outras.auditor_inic_nom), borderColor: '#c084fc', borderWidth: 1.8, pointRadius: 0 }},
-            {{ label: 'Docente Federal Titular (DE)', data: rows.map(r => r.titular_doutor[k]), borderColor: '#38bdf8', borderWidth: 3, pointRadius: 0 }},
-            {{ label: 'USP/CRUESP MS-6 Titular (RDIDP)', data: rows.map(r => r.paulistas_rdidp ? (modoReal ? r.paulistas_rdidp.ms6_real : r.paulistas_rdidp.ms6) : null), borderColor: '#818cf8', borderWidth: 2, pointRadius: 0 }},
+            {{ label: 'Docente Federal Titular (DE, c/ ATS até 1999)', data: rows.map(r => r.titular_doutor[k]), borderColor: '#38bdf8', borderWidth: 3, pointRadius: 0 }},
+            {{ label: 'USP/CRUESP MS-6 Titular (RDIDP +35% quinquênio)', data: rows.map(r => r.paulistas_rdidp ? (modoReal ? r.paulistas_rdidp.ms6_real : r.paulistas_rdidp.ms6) : null), borderColor: '#818cf8', borderWidth: 2, pointRadius: 0 }},
             {{ label: 'Docente Federal Iniciante Doutor (DE)', data: rows.map(r => r.iniciante_doutor[k]), borderColor: '#fbbf24', borderWidth: 3, pointRadius: 0 }},
             {{ label: 'USP/CRUESP MS-3.1 Doutor I (RDIDP)', data: rows.map(r => r.paulistas_rdidp ? (modoReal ? r.paulistas_rdidp.ms3_1_real : r.paulistas_rdidp.ms3_1) : null), borderColor: '#34d399', borderWidth: 2, pointRadius: 0 }},
             {{ label: 'Salário Mínimo Nacional', data: rows.map(r => modoReal ? r.outras.sm_real : r.salario_minimo), borderColor: '#94a3b8', borderWidth: 1.8, pointRadius: 0 }}
           ]
         }},
+        plugins: [presidenciaBgPlugin],
         options: opts
       }});
 

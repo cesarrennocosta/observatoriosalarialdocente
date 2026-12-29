@@ -548,14 +548,16 @@ def main():
         bol = lookup_marco(MARCOS_BOLSAS, mes)
         mag = lookup_marco(MARCOS_MAGISTERIO_DE, mes)
 
-        def calc(perf_key: str) -> dict:
+        def calc(perf_key: str, ats_pct_vb: float = 0.0) -> dict:
             p = mag[perf_key]
-            bruto_sem_aux = round(p["vb"] + p["grat"] + p["rt"], 2)
+            ats = round(p["vb"] * ats_pct_vb, 2)
+            bruto_sem_aux = round(p["vb"] + p["grat"] + p["rt"] + ats, 2)
             bruto_com_aux = round(bruto_sem_aux + aux["valor"], 2)
             return {
                 "vb": p["vb"],
                 "grat": p["grat"],
                 "rt": p["rt"],
+                "ats": ats,
                 "tipo_grat": p["tipo_grat"],
                 "bruto_sem_aux": bruto_sem_aux,
                 "bruto_com_aux": bruto_com_aux,
@@ -564,6 +566,12 @@ def main():
                 "sm_sem_aux": round(bruto_sem_aux / sal_min, 2),
                 "sm_com_aux": round(bruto_com_aux / sal_min, 2),
             }
+
+        # Máximo de anuênio/quinquênio (35% sobre VB) para Titular Federal até mar/1999 (extinto pela MP 1.815/1999)
+        tit_ats_pct = 0.35 if mes <= "1999-03" else 0.0
+        ig_calc = calc("iniciante_grad", 0.0)
+        id_calc = calc("iniciante_doutor", 0.0)
+        td_calc = calc("titular_doutor", tit_ats_pct)
 
         row = {
             "mes": mes,
@@ -582,19 +590,21 @@ def main():
             "bolsa_doutorado_real": round(bol["doutorado"] * fator, 2),
             "bolsa_posdoc_real": round(bol["posdoc"] * fator, 2),
             "norma_magisterio": mag["norma"],
-            "iniciante_grad": calc("iniciante_grad"),
-            "iniciante_doutor": calc("iniciante_doutor"),
-            "titular_doutor": calc("titular_doutor"),
+            "iniciante_grad": ig_calc,
+            "iniciante_doutor": id_calc,
+            "titular_doutor": td_calc,
             "previdencia": {
-                "iniciante_doutor": calcular_previdencia_mes(calc("iniciante_doutor")["bruto_sem_aux"], mes),
-                "titular_doutor": calcular_previdencia_mes(calc("titular_doutor")["bruto_sem_aux"], mes),
+                "iniciante_doutor": calcular_previdencia_mes(id_calc["bruto_sem_aux"], mes),
+                "titular_doutor": calcular_previdencia_mes(td_calc["bruto_sem_aux"], mes),
             },
             "paulistas_rdidp": (
                 {
                     "ms3_1": lookup_marco(MARCOS_PAULISTAS_CRUESP, mes)["ms3_1"],
-                    "ms6": lookup_marco(MARCOS_PAULISTAS_CRUESP, mes)["ms6"],
+                    "ms6_base": lookup_marco(MARCOS_PAULISTAS_CRUESP, mes)["ms6"],
+                    "ms6": round(lookup_marco(MARCOS_PAULISTAS_CRUESP, mes)["ms6"] * 1.35, 2),
                     "ms3_1_real": round(lookup_marco(MARCOS_PAULISTAS_CRUESP, mes)["ms3_1"] * fator, 2),
-                    "ms6_real": round(lookup_marco(MARCOS_PAULISTAS_CRUESP, mes)["ms6"] * fator, 2),
+                    "ms6_base_real": round(lookup_marco(MARCOS_PAULISTAS_CRUESP, mes)["ms6"] * fator, 2),
+                    "ms6_real": round(lookup_marco(MARCOS_PAULISTAS_CRUESP, mes)["ms6"] * 1.35 * fator, 2),
                 }
                 if mes >= "2011-05"
                 else None
