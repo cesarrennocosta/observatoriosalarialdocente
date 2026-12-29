@@ -35,6 +35,8 @@ def main():
         aux_marcos = json.load(f)
     with open(DADOS_DIR / "bolsas_capes_cnpq_serie_historica.json", encoding="utf-8") as f:
         bolsas_marcos = json.load(f)
+    with open(DADOS_DIR / "bolsas_fapesp_serie_historica.json", encoding="utf-8") as f:
+        fapesp_marcos = json.load(f)
     with open(DADOS_DIR / "magisterio_superior_marcos_normativos.json", encoding="utf-8") as f:
         mag_marcos = json.load(f)
     with open(DADOS_DIR / "progressao_titular_historico.json", encoding="utf-8") as f:
@@ -99,6 +101,7 @@ def main():
         "serie": serie,
         "aux_marcos": aux_marcos,
         "bolsas_marcos": bolsas_marcos,
+        "fapesp_marcos": fapesp_marcos,
         "mag_marcos": mag_marcos,
         "prog_titular": prog_titular,
         "paulistas_marcos": paulistas_marcos,
@@ -238,15 +241,10 @@ def main():
       <div class="chart-main"><canvas id="chartPrincipal"></canvas></div>
     </section>
 
-    <section class="grid-2">
-      <div class="card">
-        <h2>Bolsas CAPES/CNPq — Poder de Compra Real (R$ Nov/2026)</h2>
-        <div class="chart-sub"><canvas id="chartBolsas"></canvas></div>
-      </div>
-      <div class="card">
-        <h2>Previdência Federal — RPPS Sem Teto (EC 103) vs. RPC + Funpresp-Exe</h2>
-        <div class="chart-sub"><canvas id="chartPrevidencia"></canvas></div>
-      </div>
+    <section class="card">
+      <h2 id="tituloBolsas">Bolsas de Pesquisa — CAPES/CNPq vs. FAPESP &amp; Salário Mínimo (R$ Reais de Nov/2026)</h2>
+      <p class="hint">Comparação entre bolsas federais (CAPES/CNPq), bolsas estaduais paulistas (FAPESP Nível I) e Salário Mínimo. Também alterna entre Real e Nominal pelo botão no topo.</p>
+      <div class="chart-main" style="height:440px;"><canvas id="chartBolsas"></canvas></div>
     </section>
 
     <section class="card">
@@ -258,6 +256,7 @@ def main():
         <button class="tab" onclick="showTab('tabTit', this)">Tempo até Titular</button>
         <button class="tab" onclick="showTab('tabAux', this)">Auxílio-Alimentação</button>
         <button class="tab" onclick="showTab('tabBol', this)">Bolsas CAPES/CNPq</button>
+        <button class="tab" onclick="showTab('tabFapesp', this)">Bolsas FAPESP</button>
       </div>
       <div id="tabMag"></div>
       <div id="tabOutras" class="hidden"></div>
@@ -265,10 +264,11 @@ def main():
       <div id="tabTit" class="hidden"></div>
       <div id="tabAux" class="hidden"></div>
       <div id="tabBol" class="hidden"></div>
+      <div id="tabFapesp" class="hidden"></div>
     </section>
 
     <footer>
-      Fontes oficiais: Planalto (Leis 7.596/87 a 15.141/25, EC 103/19, Lei 12.618/12), IBGE SIDRA (IPCA), BCB (Salário Mínimo), DRH/USP, CAPES e CNPq.
+      Fontes oficiais: Planalto (Leis 7.596/87 a 15.141/25), IBGE SIDRA (IPCA), BCB (Salário Mínimo), DRH/USP, CAPES, CNPq e FAPESP.
     </footer>
   </div>
 
@@ -345,7 +345,7 @@ def main():
     }}
 
     function showTab(id, btn) {{
-      ['tabMag', 'tabOutras', 'tabPaul', 'tabTit', 'tabAux', 'tabBol'].forEach(t => document.getElementById(t).classList.add('hidden'));
+      ['tabMag', 'tabOutras', 'tabPaul', 'tabTit', 'tabAux', 'tabBol', 'tabFapesp'].forEach(t => document.getElementById(t).classList.add('hidden'));
       document.getElementById(id).classList.remove('hidden');
       document.querySelectorAll('.tab').forEach(b => b.classList.remove('active'));
       btn.classList.add('active');
@@ -391,6 +391,12 @@ def main():
         h3 += `<tr><td>${{b.vigencia}}</td><td>${{fmtBRL(b.ic)}}</td><td>${{fmtBRL(b.mestrado)}}</td><td>${{fmtBRL(b.doutorado)}}</td><td>${{fmtBRL(b.posdoc)}}</td><td>${{b.norma}}</td></tr>`;
       }});
       document.getElementById('tabBol').innerHTML = h3 + '</tbody></table>';
+
+      let hf = '<table><thead><tr><th>Vigência</th><th>IC</th><th>Mestrado I (MS-I)</th><th>Doutorado I (DR-I)</th><th>Pós-Doutorado (PD)</th><th>Norma</th></tr></thead><tbody>';
+      DATA.fapesp_marcos.forEach(b => {{
+        hf += `<tr><td>${{b.vigencia}}</td><td>${{fmtBRL(b.ic)}}</td><td>${{fmtBRL(b.mestrado)}}</td><td>${{fmtBRL(b.doutorado)}}</td><td>${{fmtBRL(b.posdoc)}}</td><td>${{b.norma}}</td></tr>`;
+      }});
+      document.getElementById('tabFapesp').innerHTML = hf + '</tbody></table>';
     }}
 
     function update() {{
@@ -484,32 +490,28 @@ def main():
         options: opts
       }});
 
+      document.getElementById('tituloBolsas').textContent = modoReal
+        ? 'Bolsas de Pesquisa — CAPES/CNPq vs. FAPESP & Salário Mínimo (R$ Reais de Nov/2026)'
+        : 'Bolsas de Pesquisa — CAPES/CNPq vs. FAPESP & Salário Mínimo (R$ Nominais)';
+
       charts.bolsas = new Chart(document.getElementById('chartBolsas'), {{
         type: 'line',
         data: {{
           labels,
           datasets: [
-            {{ label: 'Pós-Doutorado Real', data: rows.map(r => r.bolsa_posdoc_real), borderColor: '#a78bfa', borderWidth: 2, pointRadius: 0 }},
-            {{ label: 'Doutorado Real', data: rows.map(r => r.bolsa_doutorado_real), borderColor: '#fb7185', borderWidth: 2, pointRadius: 0 }},
-            {{ label: 'Mestrado Real', data: rows.map(r => r.bolsa_mestrado_real), borderColor: '#fbbf24', borderWidth: 2, pointRadius: 0 }},
-            {{ label: 'IC Real', data: rows.map(r => r.bolsa_ic_real), borderColor: '#34d399', borderWidth: 2, pointRadius: 0 }}
+            {{ label: 'FAPESP Pós-Doutorado', data: rows.map(r => r.fapesp ? (modoReal ? r.fapesp.posdoc_real : r.fapesp.posdoc) : null), borderColor: '#c084fc', borderWidth: 2.5, pointRadius: 0 }},
+            {{ label: 'FAPESP Doutorado I', data: rows.map(r => r.fapesp ? (modoReal ? r.fapesp.doutorado_real : r.fapesp.doutorado) : null), borderColor: '#38bdf8', borderWidth: 2.5, pointRadius: 0 }},
+            {{ label: 'FAPESP Mestrado I', data: rows.map(r => r.fapesp ? (modoReal ? r.fapesp.mestrado_real : r.fapesp.mestrado) : null), borderColor: '#34d399', borderWidth: 2.2, pointRadius: 0 }},
+            {{ label: 'FAPESP IC', data: rows.map(r => r.fapesp && r.fapesp.ic != null ? (modoReal ? r.fapesp.ic_real : r.fapesp.ic) : null), borderColor: '#2dd4bf', borderDash: [4, 2], borderWidth: 1.8, pointRadius: 0 }},
+            {{ label: 'CAPES/CNPq Pós-Doutorado', data: rows.map(r => modoReal ? r.bolsa_posdoc_real : r.bolsa_posdoc), borderColor: '#e879f9', borderDash: [6, 3], borderWidth: 2.2, pointRadius: 0 }},
+            {{ label: 'CAPES/CNPq Doutorado', data: rows.map(r => modoReal ? r.bolsa_doutorado_real : r.bolsa_doutorado), borderColor: '#fb7185', borderWidth: 2.8, pointRadius: 0 }},
+            {{ label: 'CAPES/CNPq Mestrado', data: rows.map(r => modoReal ? r.bolsa_mestrado_real : r.bolsa_mestrado), borderColor: '#fbbf24', borderWidth: 2.5, pointRadius: 0 }},
+            {{ label: 'CAPES/CNPq IC', data: rows.map(r => modoReal ? r.bolsa_ic_real : r.bolsa_ic), borderColor: '#a3e635', borderDash: [3, 3], borderWidth: 1.8, pointRadius: 0 }},
+            {{ label: 'Salário Mínimo Nacional (Referência)', data: rows.map(r => modoReal ? r.outras.sm_real : r.salario_minimo), borderColor: '#94a3b8', borderDash: [2, 2], borderWidth: 2, pointRadius: 0 }}
           ]
         }},
-        options: {{ ...opts, plugins: {{ legend: {{ labels: {{ color: '#cbd5e1', boxWidth: 12 }} }} }} }}
-      }});
-
-      const rowsPrev = rows.filter(r => r.mes >= '2013-02');
-      charts.previdencia = new Chart(document.getElementById('chartPrevidencia'), {{
-        type: 'line',
-        data: {{
-          labels: rowsPrev.map(r => r.mes),
-          datasets: [
-            {{ label: 'Titular: RPPS Sem Teto (EC 103)', data: rowsPrev.map(r => r.previdencia.titular_doutor.rpps_sem_teto), borderColor: '#fb7185', borderWidth: 2, pointRadius: 0 }},
-            {{ label: 'Titular: RPPS + Funpresp 8,5%', data: rowsPrev.map(r => r.previdencia.titular_doutor.total_desconto_rpc), borderColor: '#38bdf8', borderWidth: 2, pointRadius: 0 }},
-            {{ label: 'Titular: Adicional União (+8,5%)', data: rowsPrev.map(r => r.previdencia.titular_doutor.funpresp_uniao_patronal), borderColor: '#34d399', borderWidth: 2, pointRadius: 0 }}
-          ]
-        }},
-        options: {{ ...opts, plugins: {{ legend: {{ labels: {{ color: '#cbd5e1', boxWidth: 12 }} }} }} }}
+        plugins: [presidenciaBgPlugin],
+        options: {{ ...opts, plugins: {{ legend: {{ labels: {{ color: '#cbd5e1', boxWidth: 12, font: {{ size: 11 }} }} }} }} }}
       }});
     }}
 

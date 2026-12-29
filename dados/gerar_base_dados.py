@@ -95,6 +95,19 @@ MARCOS_BOLSAS = [
      "norma": "Portaria CAPES nº 33, de 16/02/2023 e Portaria CNPq nº 1.237, de 17/02/2023"},
 ]
 
+# Marcos das Bolsas FAPESP no País (R$ nominais - ref. Nível I: MS-I, DR-I, PD)
+MARCOS_BOLSAS_FAPESP = [
+    {"vigencia": "2004-03", "ic": None,    "mestrado": 1150.00, "doutorado": 1550.00, "posdoc": 3800.00,  "norma": "Tabela FAPESP 2004 (referência histórica)"},
+    {"vigencia": "2008-03", "ic": None,    "mestrado": 1450.00, "doutorado": 2124.00, "posdoc": 4800.00,  "norma": "Reajuste FAPESP mar/2008"},
+    {"vigencia": "2012-03", "ic": None,    "mestrado": 1832.00, "doutorado": 2650.00, "posdoc": 5500.00,  "norma": "Reajuste FAPESP mar/2012"},
+    {"vigencia": "2015-03", "ic": None,    "mestrado": 2000.00, "doutorado": 2900.00, "posdoc": 6130.00,  "norma": "Reajuste FAPESP 2015"},
+    {"vigencia": "2018-09", "ic": 690.00,  "mestrado": 1988.10, "doutorado": 3010.80, "posdoc": 7373.10,  "norma": "Tabela FAPESP set/2018"},
+    {"vigencia": "2022-03", "ic": 760.00,  "mestrado": 2349.60, "doutorado": 3462.60, "posdoc": 8479.20,  "norma": "Tabela FAPESP mar/2022"},
+    {"vigencia": "2023-06", "ic": 810.00,  "mestrado": 2582.40, "doutorado": 3805.80, "posdoc": 9318.90,  "norma": "Reajuste FAPESP jun/2023 (+6,7% IPC-Fipe)"},
+    {"vigencia": "2024-08", "ic": 1080.00, "mestrado": 3120.00, "doutorado": 5520.00, "posdoc": 12000.00, "norma": "Valorização FAPESP ago/2024"},
+    {"vigencia": "2025-08", "ic": 1140.00, "mestrado": 3270.00, "doutorado": 5790.00, "posdoc": 12570.00, "norma": "Tabela FAPESP ago/2025 (vigente em 2026)"},
+]
+
 
 # Marcos Salariais do Magistério Superior Federal (Regime Dedicação Exclusiva - DE)
 # Composição decomposta:
@@ -510,6 +523,14 @@ def main():
         for m in MARCOS_BOLSAS:
             w.writerow([m["vigencia"], f"{m['ic']:.2f}", f"{m['mestrado']:.2f}", f"{m['doutorado']:.2f}", f"{m['posdoc']:.2f}", m["norma"]])
 
+    with open(DADOS_DIR / "bolsas_fapesp_serie_historica.json", "w", encoding="utf-8") as f:
+        json.dump(MARCOS_BOLSAS_FAPESP, f, ensure_ascii=False, indent=2)
+    with open(DADOS_DIR / "bolsas_fapesp_serie_historica.csv", "w", newline="", encoding="utf-8") as f:
+        w = csv.writer(f)
+        w.writerow(["vigencia", "ic_brl", "mestrado_ms1_brl", "doutorado_dr1_brl", "posdoc_brl", "norma"])
+        for m in MARCOS_BOLSAS_FAPESP:
+            w.writerow([m["vigencia"], f"{m['ic']:.2f}" if m["ic"] else "", f"{m['mestrado']:.2f}", f"{m['doutorado']:.2f}", f"{m['posdoc']:.2f}", m["norma"]])
+
     # 4. Salvar Marcos do Magistério Superior e Progressão até Titular
     with open(DADOS_DIR / "magisterio_superior_marcos_normativos.json", "w", encoding="utf-8") as f:
         json.dump(MARCOS_MAGISTERIO_DE, f, ensure_ascii=False, indent=2)
@@ -589,6 +610,20 @@ def main():
             "bolsa_mestrado_real": round(bol["mestrado"] * fator, 2),
             "bolsa_doutorado_real": round(bol["doutorado"] * fator, 2),
             "bolsa_posdoc_real": round(bol["posdoc"] * fator, 2),
+            "fapesp": (
+                {
+                    "ic": lookup_marco(MARCOS_BOLSAS_FAPESP, mes)["ic"],
+                    "mestrado": lookup_marco(MARCOS_BOLSAS_FAPESP, mes)["mestrado"],
+                    "doutorado": lookup_marco(MARCOS_BOLSAS_FAPESP, mes)["doutorado"],
+                    "posdoc": lookup_marco(MARCOS_BOLSAS_FAPESP, mes)["posdoc"],
+                    "ic_real": round(lookup_marco(MARCOS_BOLSAS_FAPESP, mes)["ic"] * fator, 2) if lookup_marco(MARCOS_BOLSAS_FAPESP, mes)["ic"] else None,
+                    "mestrado_real": round(lookup_marco(MARCOS_BOLSAS_FAPESP, mes)["mestrado"] * fator, 2),
+                    "doutorado_real": round(lookup_marco(MARCOS_BOLSAS_FAPESP, mes)["doutorado"] * fator, 2),
+                    "posdoc_real": round(lookup_marco(MARCOS_BOLSAS_FAPESP, mes)["posdoc"] * fator, 2),
+                }
+                if mes >= "2004-03"
+                else None
+            ),
             "norma_magisterio": mag["norma"],
             "iniciante_grad": ig_calc,
             "iniciante_doutor": id_calc,

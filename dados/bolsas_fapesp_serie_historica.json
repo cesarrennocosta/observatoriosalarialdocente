@@ -1,0 +1,74 @@
+[
+  {
+    "vigencia": "2004-03",
+    "ic": null,
+    "mestrado": 1150.0,
+    "doutorado": 1550.0,
+    "posdoc": 3800.0,
+    "norma": "Tabela FAPESP 2004 (referência histórica)"
+  },
+  {
+    "vigencia": "2008-03",
+    "ic": null,
+    "mestrado": 1450.0,
+    "doutorado": 2124.0,
+    "posdoc": 4800.0,
+    "norma": "Reajuste FAPESP mar/2008"
+  },
+  {
+    "vigencia": "2012-03",
+    "ic": null,
+    "mestrado": 1832.0,
+    "doutorado": 2650.0,
+    "posdoc": 5500.0,
+    "norma": "Reajuste FAPESP mar/2012"
+  },
+  {
+    "vigencia": "2015-03",
+    "ic": null,
+    "mestrado": 2000.0,
+    "doutorado": 2900.0,
+    "posdoc": 6130.0,
+    "norma": "Reajuste FAPESP 2015"
+  },
+  {
+    "vigencia": "2018-09",
+    "ic": 690.0,
+    "mestrado": 1988.1,
+    "doutorado": 3010.8,
+    "posdoc": 7373.1,
+    "norma": "Tabela FAPESP set/2018"
+  },
+  {
+    "vigencia": "2022-03",
+    "ic": 760.0,
+    "mestrado": 2349.6,
+    "doutorado": 3462.6,
+    "posdoc": 8479.2,
+    "norma": "Tabela FAPESP mar/2022"
+  },
+  {
+    "vigencia": "2023-06",
+    "ic": 810.0,
+    "mestrado": 2582.4,
+    "doutorado": 3805.8,
+    "posdoc": 9318.9,
+    "norma": "Reajuste FAPESP jun/2023 (+6,7% IPC-Fipe)"
+  },
+  {
+    "vigencia": "2024-08",
+    "ic": 1080.0,
+    "mestrado": 3120.0,
+    "doutorado": 5520.0,
+    "posdoc": 12000.0,
+    "norma": "Valorização FAPESP ago/2024"
+  },
+  {
+    "vigencia": "2025-08",
+    "ic": 1140.0,
+    "mestrado": 3270.0,
+    "doutorado": 5790.0,
+    "posdoc": 12570.0,
+    "norma": "Tabela FAPESP ago/2025 (vigente em 2026)"
+  }
+]
