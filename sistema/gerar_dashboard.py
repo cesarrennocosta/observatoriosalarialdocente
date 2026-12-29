@@ -41,8 +41,6 @@ def main():
         prog_titular = json.load(f)
     with open(DADOS_DIR / "paulistas_cruesp_marcos.json", encoding="utf-8") as f:
         paulistas_marcos = json.load(f)
-    with open(DADOS_DIR / "privadas_referencia_marcos.json", encoding="utf-8") as f:
-        privadas_marcos = json.load(f)
     with open(DADOS_DIR / "outras_carreiras_federais.json", encoding="utf-8") as f:
         outras_carreiras = json.load(f)
     with open(DADOS_DIR / "catalogo_documentos.json", encoding="utf-8") as f:
@@ -89,23 +87,6 @@ def main():
             "sm_real": round(r["salario_minimo"] * f, 2),
         }
 
-    # Pontos privados (Iniciais vs. Titulares/Associados) com valor nominal e real
-    pontos_privados_inic = [
-        {"mes": "2018-06", "label": "FGV CPDOC Adjunto (2018)", "nom": 13347.77},
-        {"mes": "2018-08", "label": "PUC-Rio Assistente I (2018)", "nom": 11980.75},
-        {"mes": "2022-06", "label": "FGV RI Agregado II (2022)", "nom": 8707.48},
-        {"mes": "2022-08", "label": "PUC-Rio Assistente I (2022)", "nom": 13157.44},
-        {"mes": "2023-06", "label": "PUC-Rio Assistente I (2023)", "nom": 14183.24},
-        {"mes": "2025-06", "label": "FGV RI Agregado II (2025)", "nom": 10650.21},
-    ]
-    pontos_privados_tit = [
-        {"mes": "2022-08", "label": "PUC-Rio Associado (2022)", "nom": 15815.00},
-        {"mes": "2023-06", "label": "PUC-Rio Associado (2023)", "nom": 17048.57},
-    ]
-    for lst in (pontos_privados_inic, pontos_privados_tit):
-        for pt in lst:
-            pt["real"] = round(pt["nom"] * fator_por_mes.get(pt["mes"], 1.0), 2)
-
     payload = {
         "serie": serie,
         "aux_marcos": aux_marcos,
@@ -113,10 +94,7 @@ def main():
         "mag_marcos": mag_marcos,
         "prog_titular": prog_titular,
         "paulistas_marcos": paulistas_marcos,
-        "privadas_marcos": privadas_marcos,
         "outras_carreiras": outras_carreiras,
-        "pontos_privados_inic": pontos_privados_inic,
-        "pontos_privados_tit": pontos_privados_tit,
         "total_docs": len(catalogo),
     }
     data_json = json.dumps(payload, ensure_ascii=False)
@@ -210,7 +188,7 @@ def main():
     <header>
       <div>
         <h1>Observatório do Salário Docente (1994–2026)</h1>
-        <p class="subtitle">Magistério Superior Federal, Estaduais Paulistas, Privadas de Referência, Carreiras Públicas e Salário Mínimo • <span id="docCount"></span> documentos públicos</p>
+        <p class="subtitle">Magistério Superior Federal, Estaduais Paulistas, Carreiras Públicas e Salário Mínimo • <span id="docCount"></span> documentos públicos</p>
       </div>
       <button id="btnModo" class="btn-toggle" onclick="toggleModo()">Modo: Valores Reais (IPCA Nov/2026) — Clique p/ Nominal</button>
     </header>
@@ -236,7 +214,7 @@ def main():
 
     <section class="card">
       <h2 id="tituloGrafico">Evolução Salarial Real (R$ constantes de Nov/2026) — Docentes, Carreiras Federais, Teto e Salário Mínimo</h2>
-      <p class="hint">Clique nos itens da legenda para mostrar ou ocultar séries. Os pontos isolados representam referências públicas de universidades privadas (FGV e PUC-Rio).</p>
+      <p class="hint">Clique nos itens da legenda para mostrar ou ocultar séries.</p>
       <div class="chart-main"><canvas id="chartPrincipal"></canvas></div>
     </section>
 
@@ -257,7 +235,6 @@ def main():
         <button class="tab active" onclick="showTab('tabMag', this)">Magistério Federal</button>
         <button class="tab" onclick="showTab('tabOutras', this)">Outras Carreiras Federais</button>
         <button class="tab" onclick="showTab('tabPaul', this)">Estaduais Paulistas</button>
-        <button class="tab" onclick="showTab('tabPriv', this)">Privadas (FGV, PUCs, Mackenzie)</button>
         <button class="tab" onclick="showTab('tabTit', this)">Tempo até Titular</button>
         <button class="tab" onclick="showTab('tabAux', this)">Auxílio-Alimentação</button>
         <button class="tab" onclick="showTab('tabBol', this)">Bolsas CAPES/CNPq</button>
@@ -265,14 +242,13 @@ def main():
       <div id="tabMag"></div>
       <div id="tabOutras" class="hidden"></div>
       <div id="tabPaul" class="hidden"></div>
-      <div id="tabPriv" class="hidden"></div>
       <div id="tabTit" class="hidden"></div>
       <div id="tabAux" class="hidden"></div>
       <div id="tabBol" class="hidden"></div>
     </section>
 
     <footer>
-      Fontes oficiais: Planalto (Leis 7.596/87 a 15.141/25, EC 103/19, Lei 12.618/12), IBGE SIDRA (IPCA), BCB (Salário Mínimo), DRH/USP, CAPES, CNPq e editais públicos (FGV, PUC-Rio, CCTs Sinpro).
+      Fontes oficiais: Planalto (Leis 7.596/87 a 15.141/25, EC 103/19, Lei 12.618/12), IBGE SIDRA (IPCA), BCB (Salário Mínimo), DRH/USP, CAPES e CNPq.
     </footer>
   </div>
 
@@ -300,7 +276,7 @@ def main():
     }}
 
     function showTab(id, btn) {{
-      ['tabMag', 'tabOutras', 'tabPaul', 'tabPriv', 'tabTit', 'tabAux', 'tabBol'].forEach(t => document.getElementById(t).classList.add('hidden'));
+      ['tabMag', 'tabOutras', 'tabPaul', 'tabTit', 'tabAux', 'tabBol'].forEach(t => document.getElementById(t).classList.add('hidden'));
       document.getElementById(id).classList.remove('hidden');
       document.querySelectorAll('.tab').forEach(b => b.classList.remove('active'));
       btn.classList.add('active');
@@ -327,12 +303,6 @@ def main():
         hp += `<tr><td>${{p.vigencia}}</td><td>${{fmtBRL(p.ms3_1)}}</td><td>${{fmtBRL(p.ms6)}}</td><td>${{p.fonte}}</td></tr>`;
       }});
       document.getElementById('tabPaul').innerHTML = hp + '</tbody></table>';
-
-      let hpr = '<table><thead><tr><th>Instituição / Referência</th><th>Ano</th><th>Regime</th><th>Cargo</th><th>Valor Mensal Ref.</th><th>Hora-Aula</th><th>Fonte</th></tr></thead><tbody>';
-      DATA.privadas_marcos.forEach(p => {{
-        hpr += `<tr><td>${{p.instituicao}}</td><td>${{p.ano}}</td><td>${{p.regime}}</td><td>${{p.cargo}}</td><td>${{fmtBRL(p.valor_mensal_brl)}}</td><td>${{fmtBRL(p.valor_hora_aula_brl)}}</td><td>${{p.fonte}}</td></tr>`;
-      }});
-      document.getElementById('tabPriv').innerHTML = hpr + '</tbody></table>';
 
       let ht = '<table><thead><tr><th>Período</th><th>Norma</th><th>Ingresso (Doutor)</th><th>Promoção</th><th>Tempo até Titular</th><th>Detalhamento</th></tr></thead><tbody>';
       DATA.prog_titular.forEach(p => {{
@@ -369,8 +339,8 @@ def main():
       const vSM1 = modoReal ? r1.outras.sm_real : r1.salario_minimo;
 
       document.getElementById('tituloGrafico').textContent = modoReal
-        ? 'Evolução Salarial REAL (R$ constantes de Nov/2026) — Carreira Docente, Outros Entes Federais, Teto, Salário Mínimo e Privadas'
-        : 'Evolução Salarial NOMINAL (R$ correntes) — Carreira Docente, Outros Entes Federais, Teto, Salário Mínimo e Privadas';
+        ? 'Evolução Salarial REAL (R$ constantes de Nov/2026) — Carreira Docente, Outros Entes Federais, Teto e Salário Mínimo'
+        : 'Evolução Salarial NOMINAL (R$ correntes) — Carreira Docente, Outros Entes Federais, Teto e Salário Mínimo';
 
       document.getElementById('kpis').innerHTML = `
         <div class="kpi">
@@ -401,15 +371,6 @@ def main():
       `;
 
       const labels = rows.map(r => r.mes);
-      const mapPriv = (pts) => {{
-        const byMes = {{}};
-        pts.forEach(p => {{ byMes[p.mes] = modoReal ? p.real : p.nom; }});
-        return labels.map(m => byMes[m] ?? null);
-      }};
-      const labelPriv = (pts, m) => {{
-        const f = pts.find(p => p.mes === m);
-        return f ? f.label : '';
-      }};
 
       Object.values(charts).forEach(c => c.destroy());
       charts = {{}};
@@ -418,16 +379,7 @@ def main():
         responsive: true, maintainAspectRatio: false,
         interaction: {{ mode: 'index', intersect: false }},
         plugins: {{
-          legend: {{ labels: {{ color: '#cbd5e1', boxWidth: 12, font: {{ size: 11 }} }} }},
-          tooltip: {{
-            callbacks: {{
-              afterLabel: (ctx) => {{
-                if (ctx.datasetIndex === 8) return labelPriv(DATA.pontos_privados_inic, ctx.label);
-                if (ctx.datasetIndex === 9) return labelPriv(DATA.pontos_privados_tit, ctx.label);
-                return '';
-              }}
-            }}
-          }}
+          legend: {{ labels: {{ color: '#cbd5e1', boxWidth: 12, font: {{ size: 11 }} }} }}
         }},
         scales: {{
           x: {{ ticks: {{ color: '#94a3b8', maxTicksLimit: 14 }}, grid: {{ color: '#1e293b' }} }},
@@ -448,8 +400,6 @@ def main():
             {{ label: 'USP/CRUESP MS-6 Titular (RDIDP)', data: rows.map(r => r.paulistas_rdidp ? (modoReal ? r.paulistas_rdidp.ms6_real : r.paulistas_rdidp.ms6) : null), borderColor: '#818cf8', borderWidth: 2, pointRadius: 0 }},
             {{ label: 'Docente Federal Iniciante Doutor (DE)', data: rows.map(r => r.iniciante_doutor[k]), borderColor: '#fbbf24', borderWidth: 3, pointRadius: 0 }},
             {{ label: 'USP/CRUESP MS-3.1 Doutor I (RDIDP)', data: rows.map(r => r.paulistas_rdidp ? (modoReal ? r.paulistas_rdidp.ms3_1_real : r.paulistas_rdidp.ms3_1) : null), borderColor: '#34d399', borderWidth: 2, pointRadius: 0 }},
-            {{ label: 'Privadas (Pontos): Iniciante Doutor (FGV / PUC-Rio)', data: mapPriv(DATA.pontos_privados_inic), borderColor: '#2dd4bf', backgroundColor: '#2dd4bf', showLine: false, pointRadius: 6, pointHoverRadius: 9, pointStyle: 'circle' }},
-            {{ label: 'Privadas (Pontos): Associado/Sênior (PUC-Rio)', data: mapPriv(DATA.pontos_privados_tit), borderColor: '#e879f9', backgroundColor: '#e879f9', showLine: false, pointRadius: 7, pointHoverRadius: 10, pointStyle: 'rectRot' }},
             {{ label: 'Salário Mínimo Nacional', data: rows.map(r => modoReal ? r.outras.sm_real : r.salario_minimo), borderColor: '#94a3b8', borderWidth: 1.8, pointRadius: 0 }}
           ]
         }},
