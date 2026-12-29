@@ -402,8 +402,8 @@ def main():
           datasets: [
             {{ label: 'Teto Constitucional (STF)', data: rows.map(r => modoReal ? r.outras.teto_stf_real : r.outras.teto_stf_nom), borderColor: '#f87171', borderDash: [6, 4], borderWidth: 2, pointRadius: 0 }},
             {{ label: 'Deputados Fed. / Senadores', data: rows.map(r => modoReal ? r.outras.parlamentares_real : r.outras.parlamentares_nom), borderColor: '#fb923c', borderDash: [3, 3], borderWidth: 1.8, pointRadius: 0 }},
-            {{ label: 'Juiz Fed. Titular / Procurador MPF', data: rows.map(r => modoReal ? r.outras.juiz_proc_real : r.outras.juiz_proc_nom), borderColor: '#f472b6', borderWidth: 1.8, pointRadius: 0 }},
-            {{ label: 'Juiz Fed. Substituto (Ingresso)', data: rows.map(r => modoReal ? r.outras.juiz_subst_real : r.outras.juiz_subst_nom), borderColor: '#fda4af', borderDash: [4, 2], borderWidth: 1.8, pointRadius: 0 }},
+            {{ label: 'Juiz Fed. Titular / Procurador MPF', data: rows.map(r => modoReal ? r.outras.juiz_proc_real : r.outras.juiz_proc_nom), borderColor: '#ec4899', borderWidth: 2.2, pointRadius: 0 }},
+            {{ label: 'Juiz Fed. Substituto (Ingresso)', data: rows.map(r => modoReal ? r.outras.juiz_subst_real : r.outras.juiz_subst_nom), borderColor: '#14b8a6', borderDash: [5, 3], borderWidth: 2, pointRadius: 0 }},
             {{ label: 'Auditor-Fiscal RFB (Inicial)', data: rows.map(r => modoReal ? r.outras.auditor_inic_real : r.outras.auditor_inic_nom), borderColor: '#c084fc', borderWidth: 1.8, pointRadius: 0 }},
             {{ label: 'Docente Federal Titular (DE)', data: rows.map(r => r.titular_doutor[k]), borderColor: '#38bdf8', borderWidth: 3, pointRadius: 0 }},
             {{ label: 'USP/CRUESP MS-6 Titular (RDIDP)', data: rows.map(r => r.paulistas_rdidp ? (modoReal ? r.paulistas_rdidp.ms6_real : r.paulistas_rdidp.ms6) : null), borderColor: '#818cf8', borderWidth: 2, pointRadius: 0 }},
