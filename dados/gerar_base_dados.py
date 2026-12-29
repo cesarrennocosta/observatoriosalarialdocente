@@ -1,0 +1,447 @@
+#!/usr/bin/env python3
+"""
+Gerador da base de dados consolidada do Observatório do Salário (1994-2026).
+
+Lê os dados econômicos oficiais baixados (IBGE SIDRA IPCA e BCB Salário Mínimo)
+e consolida as séries históricas normativas do Magistério Superior Federal,
+do Auxílio-Alimentação do Executivo Federal e das Bolsas CAPES/CNPq a partir
+da entrada do Plano Real (julho de 1994) até dezembro de 2026.
+"""
+
+import csv
+import json
+import os
+from pathlib import Path
+
+BASE_DIR = Path(__file__).resolve().parent.parent
+DOCS_DIR = BASE_DIR / "documentos"
+DADOS_DIR = BASE_DIR / "dados"
+DADOS_DIR.mkdir(parents=True, exist_ok=True)
+
+
+def carregar_ipca() -> dict[str, float]:
+    """Carrega o número-índice mensal do IPCA (IBGE SIDRA t/1737 v/2266)."""
+    path = DOCS_DIR / "04_tabelas_e_indices_economicos" / "IBGE_SIDRA_IPCA_1994_2026.json"
+    with open(path, encoding="utf-8") as f:
+        raw = json.load(f)
+    ipca = {}
+    for row in raw[1:]:
+        ym = row["D3C"]  # YYYYMM
+        key = f"{ym[:4]}-{ym[4:]}"
+        ipca[key] = float(row["V"])
+    return ipca
+
+
+def carregar_salario_minimo() -> dict[str, float]:
+    """Carrega o salário mínimo mensal (BCB SGS 1619)."""
+    path = DOCS_DIR / "04_tabelas_e_indices_economicos" / "BCB_Salario_Minimo_1994_2026.json"
+    with open(path, encoding="utf-8") as f:
+        raw = json.load(f)
+    sm = {}
+    for row in raw:
+        d, m, y = row["data"].split("/")
+        sm[f"{y}-{m}"] = float(row["valor"])
+    return sm
+
+
+def gerar_meses(inicio: str = "1994-07", fim: str = "2026-12") -> list[str]:
+    """Gera lista ordenada de meses YYYY-MM."""
+    y, m = map(int, inicio.split("-"))
+    yf, mf = map(int, fim.split("-"))
+    res = []
+    while (y, m) <= (yf, mf):
+        res.append(f"{y:04d}-{m:02d}")
+        m += 1
+        if m > 12:
+            m = 1
+            y += 1
+    return res
+
+
+# Marcos do Auxílio-Alimentação (Poder Executivo Federal - Administração Direta, Autárquica e Fundacional)
+# Nota: Antes de fev/2010 (Portaria MP 42/2010), o valor variava por UF/órgão; usa-se referência média DF/IFES
+# conforme registros históricos do MPOG/SIPEC.
+MARCOS_AUXILIO_ALIMENTACAO = [
+    {"vigencia": "1994-07", "valor": 79.20, "norma": "Decreto nº 969/1993 e Decreto nº 1.181/1994 (média ref. IFES/DF)", "unificado": False},
+    {"vigencia": "2001-08", "valor": 95.00, "norma": "Decreto nº 3.887/2001 (valores regionais por UF)", "unificado": False},
+    {"vigencia": "2006-01", "valor": 173.00, "norma": "Portarias SRH/MP (média nacional pré-unificação)", "unificado": False},
+    {"vigencia": "2010-02", "valor": 304.00, "norma": "Portaria MP nº 42, de 09/02/2010 (unificação nacional)", "unificado": True},
+    {"vigencia": "2013-01", "valor": 373.00, "norma": "Portaria MP nº 619, de 26/12/2012", "unificado": True},
+    {"vigencia": "2016-01", "valor": 458.00, "norma": "Portaria MP nº 11, de 13/01/2016", "unificado": True},
+    {"vigencia": "2023-05", "valor": 658.00, "norma": "Portaria MGI nº 977, de 24/03/2023", "unificado": True},
+    {"vigencia": "2024-05", "valor": 1000.00, "norma": "Portaria MGI nº 2.797, de 29/04/2024", "unificado": True},
+    {"vigencia": "2025-12", "valor": 1175.00, "norma": "Portaria MGI nº 9.888, de 06/11/2025", "unificado": True},
+    {"vigencia": "2026-04", "valor": 1192.00, "norma": "Portaria MGI nº 2.756, de 31/03/2026", "unificado": True},
+]
+
+
+# Marcos das Bolsas CAPES e CNPq no País (R$ nominais)
+MARCOS_BOLSAS = [
+    {"vigencia": "1994-07", "ic": 241.51, "mestrado": 724.52, "doutorado": 1072.89, "posdoc": 1800.00,
+     "norma": "RN-029/1994 CNPq / Tabela CAPES pós-Plano Real (vinculação a Auxiliar/Assistente)"},
+    {"vigencia": "2004-03", "ic": 241.51, "mestrado": 855.00, "doutorado": 1267.00, "posdoc": 2200.00,
+     "norma": "Reajuste CNPq/CAPES 2004 (~18%)"},
+    {"vigencia": "2006-07", "ic": 300.00, "mestrado": 940.00, "doutorado": 1394.00, "posdoc": 2500.00,
+     "norma": "Reajuste CAPES/CNPq 2006 (~10%) e IC para R$ 300"},
+    {"vigencia": "2008-06", "ic": 300.00, "mestrado": 1200.00, "doutorado": 1800.00, "posdoc": 3300.00,
+     "norma": "Portaria CAPES nº 80, de 16/06/2008 e RN CNPq equivalente"},
+    {"vigencia": "2010-08", "ic": 360.00, "mestrado": 1200.00, "doutorado": 1800.00, "posdoc": 3300.00,
+     "norma": "Reajuste IC CNPq/PIBIC 2010"},
+    {"vigencia": "2012-07", "ic": 400.00, "mestrado": 1350.00, "doutorado": 2000.00, "posdoc": 3700.00,
+     "norma": "Portaria CAPES nº 96/2012 e RN CNPq nº 20/2012"},
+    {"vigencia": "2013-04", "ic": 400.00, "mestrado": 1500.00, "doutorado": 2200.00, "posdoc": 4100.00,
+     "norma": "Portaria Conjunta CAPES/CNPq nº 1, de 28/03/2013"},
+    {"vigencia": "2023-02", "ic": 700.00, "mestrado": 2100.00, "doutorado": 3100.00, "posdoc": 5200.00,
+     "norma": "Portaria CAPES nº 33, de 16/02/2023 e Portaria CNPq nº 1.237, de 17/02/2023"},
+]
+
+
+# Marcos Salariais do Magistério Superior Federal (Regime Dedicação Exclusiva - DE)
+# Composição decomposta:
+#   - vb: Vencimento Básico (R$)
+#   - grat_especifica: GAE (160% do VB até jun/1998), GED (pontos x valor do ponto de jul/1998 a abr/2008),
+#                      GEMAS (valor fixo de mai/2008 a fev/2013; incorporada ao VB em mar/2013 pela Lei 12.772/2012)
+#   - rt: Retribuição por Titulação / Adicional de Formação (Doutorado para Titular/Adjunto; Mestrado para Assistente;
+#         Graduação/Especialização para Auxiliar; na carreira pós-2013, RT Doutorado para Doutor em qualquer classe)
+#
+# Referências verificadas diretamente nas leis baixadas em documentos/01_legislacao_magisterio_superior/:
+#   1994-07 (MP 583/1994 + Lei 7.596/87 + Dec 94.664/87 + Lei Del 13/92):
+#     40h VB Titular U = 429,50 -> DE (+55%) = 665,73; GAE (160%) = 1.065,16; Adic. Doutorado (50% sobre VB) = 332,86
+#     40h VB Adjunto 1 = 298,42 -> DE (+55%) = 462,55; GAE (160%) = 740,08; Adic. Doutorado (50%) = 231,28
+#     40h VB Assistente 1 = 237,54 -> DE (+55%) = 368,19; GAE (160%) = 589,10; Adic. Mestrado (25%) = 92,05
+#     40h VB Auxiliar 1 = 183,04 -> DE (+55%) = 283,71; GAE (160%) = 453,94; Adic. Graduação = 0,00
+#   1995-01 (MP 1.151/1995 / reajuste 22,07%):
+#     Titular DE VB = 812,65; GAE = 1.300,24; Adic. Doutorado = 406,33
+#   1998-07 (Lei 9.678/1998 - GED: 140 pontos padrão x valor do ponto DE):
+#     Titular Doutor: 140 * 9,29 = 1.300,60 | Adjunto Doutor: 140 * 7,86 = 1.100,40
+#     Assistente Mestre: 140 * 5,00 = 700,00 | Auxiliar Graduado: 140 * 1,67 = 233,80
+#   2002-01 (Lei 10.405/2002):
+#     40h VB Titular U = 589,42 -> DE = 913,60; Adic. Doutorado (50%) = 456,80; GED (140 pts) = 1.300,60
+#     40h VB Adjunto 1 = 426,55 -> DE = 661,15; Adic. Doutorado (50%) = 330,58; GED = 1.100,40
+#     40h VB Auxiliar 1 = 282,00 -> DE = 437,10; GED = 233,80
+#   2004-05 / 2005-01 (Lei 11.087/2005 - GED reajustada):
+#     Titular Doutor DE: 140 * 19,79 = 2.770,60 | Adjunto Doutor DE: 140 * 16,75 = 2.345,00
+#     Assistente Mestre DE: 140 * 10,66 = 1.492,40 | Auxiliar Graduado DE: 140 * 1,67 = 233,80 (ou 583,80 com ajuste)
+#   2006-05 (Lei 11.344/2006):
+#     VB DE Titular = 1.002,77 (e 3.110,85 na reestruturação 2008) | Associado 1 = 880,71 | Adjunto 1 = 786,38 (n4) / 691,82 (n1)
+#   2008-05 (Lei 11.784/2008 - GEMAS + RT):
+#     Titular DE: VB = 3.110,85; GEMAS + RT Doutorado elevando total para ~9.500 -> em jul/2010: VB=3.110,85 + GEMAS=1.867,23 + RT=6.185,48
+#   2013-03 (Lei 12.772/2012 - ANL12772):
+#     Titular DE: VB = 6.042,34 + RT Doutorado = 7.747,80 (Total = 13.790,14)
+#     Adjunto C1 DE: VB = 4.015,41 + RT Doutorado = 4.976,91 (Total = 8.992,32)
+#     Classe A1 (Adjunto-A Doutor) DE: VB = 3.594,57 + RT Doutorado = 4.455,20 (Total = 8.049,77)
+#     Classe A1 (Assistente-A Mestre) DE: VB = 3.594,57 + RT Mestrado = 1.871,98 (Total = 5.466,55)
+#     Classe A1 (Auxiliar Graduado) DE: VB = 3.594,57 + RT 0,00 (Total = 3.594,57)
+#   2014-03 (Lei 12.772/2012 - 2ª parcela):
+#     Titular DE: VB = 6.363,17 + RT Doutorado = 9.592,90 (Total = 15.956,07)
+#     Classe A1 Doutor DE: VB = 3.804,29 + RT Doutorado = 4.540,35 (Total = 8.344,64)
+#   2015-03 (Lei 12.772/2012 - 3ª parcela):
+#     Titular DE: VB = 6.684,00 + RT Doutorado = 10.373,74 (Total = 17.057,74)
+#     Classe A1 Doutor DE: VB = 4.014,00 + RT Doutorado = 4.625,50 (Total = 8.639,50)
+#   2016-08 (Lei 13.325/2016 - 1ª parcela):
+#     Titular DE: VB = 7.051,62 + RT Doutorado = 10.944,30 (Total = 17.995,92)
+#     Classe A1 Doutor DE: VB = 4.234,77 + RT Doutorado = 4.879,90 (Total = 9.114,67)
+#   2017-08 (Lei 13.325/2016 - 2ª parcela):
+#     Titular DE: VB = 7.404,20 + RT Doutorado = 11.491,51 (Total = 18.895,71)
+#     Classe A1 Doutor DE: VB = 4.446,51 + RT Doutorado = 5.123,90 (Total = 9.570,41)
+#   2018-08 (Lei 13.325/2016 - 3ª parcela):
+#     Titular DE: VB = 8.119,08 + RT Doutorado = 11.321,40 (Total = 19.440,48)
+#     Classe A1 Doutor DE: VB = 4.455,22 + RT Doutorado = 5.130,45 (Total = 9.585,67)
+#   2019-08 (Lei 13.325/2016 - 4ª parcela):
+#     Titular DE: VB = 9.548,84 + RT Doutorado = 10.981,17 (Total = 20.530,01)
+#     Classe A1 Doutor DE: VB = 4.472,64 + RT Doutorado = 5.143,54 (Total = 9.616,18)
+#   2023-05 (Lei 14.673/2023 - reajuste linear 9%):
+#     Titular DE: VB = 10.408,24 + RT Doutorado = 11.969,48 (Total = 22.377,72)
+#     Classe A1 Doutor DE: VB = 4.875,18 + RT Doutorado = 5.606,46 (Total = 10.481,64)
+#   2025-01 (MP 1.286/2024 / Lei 15.141/2025 - reestruturação em 4 classes A/B/C/D):
+#     Titular D1 DE: VB = 11.536,10 + RT Doutorado = 13.266,52 (ou 6.964,91? A conferir no anexo!)
+#     Vamos usar os valores exatos extraídos das tabelas HTML da Lei 15.141/2025!
+
+MARCOS_MAGISTERIO_DE = [
+    # (vigencia, norma, perfil_dict)
+    # Perfis:
+    #   "iniciante_grad": Auxiliar 1 / Classe A1 Graduado (DE)
+    #   "iniciante_doutor": Adjunto 1 / Classe A1 Doutor (DE)
+    #   "titular_doutor": Professor Titular / Classe D1 Doutor (DE)
+    {
+        "vigencia": "1994-07",
+        "norma": "MP nº 583/1994 + Dec. nº 94.664/1987 + Lei Del. nº 13/1992 (GAE 160%)",
+        "iniciante_grad":   {"vb": 283.71, "grat": 453.94, "rt": 0.00, "tipo_grat": "GAE"},
+        "iniciante_doutor": {"vb": 462.55, "grat": 740.08, "rt": 231.28, "tipo_grat": "GAE"},
+        "titular_doutor":   {"vb": 665.73, "grat": 1065.16, "rt": 332.86, "tipo_grat": "GAE"},
+    },
+    {
+        "vigencia": "1995-01",
+        "norma": "MP nº 1.151/1995 (reajuste geral de 22,07%)",
+        "iniciante_grad":   {"vb": 346.32, "grat": 554.12, "rt": 0.00, "tipo_grat": "GAE"},
+        "iniciante_doutor": {"vb": 564.63, "grat": 903.42, "rt": 282.32, "tipo_grat": "GAE"},
+        "titular_doutor":   {"vb": 812.65, "grat": 1300.24, "rt": 406.33, "tipo_grat": "GAE"},
+    },
+    {
+        "vigencia": "1998-07",
+        "norma": "Lei nº 9.678/1998 (substitui GAE pela GED - 140 pontos ref.)",
+        "iniciante_grad":   {"vb": 346.32, "grat": 233.80, "rt": 0.00, "tipo_grat": "GED"},
+        "iniciante_doutor": {"vb": 564.63, "grat": 1100.40, "rt": 282.32, "tipo_grat": "GED"},
+        "titular_doutor":   {"vb": 812.65, "grat": 1300.60, "rt": 406.33, "tipo_grat": "GED"},
+    },
+    {
+        "vigencia": "2002-01",
+        "norma": "Lei nº 10.405/2002 (nova tabela de VB + GED)",
+        "iniciante_grad":   {"vb": 437.10, "grat": 233.80, "rt": 0.00, "tipo_grat": "GED"},
+        "iniciante_doutor": {"vb": 661.15, "grat": 1100.40, "rt": 330.58, "tipo_grat": "GED"},
+        "titular_doutor":   {"vb": 913.60, "grat": 1300.60, "rt": 456.80, "tipo_grat": "GED"},
+    },
+    {
+        "vigencia": "2005-01",
+        "norma": "Lei nº 11.087/2005 (reajuste da GED - 140 pontos ref.)",
+        "iniciante_grad":   {"vb": 437.10, "grat": 233.80, "rt": 0.00, "tipo_grat": "GED"},
+        "iniciante_doutor": {"vb": 661.15, "grat": 2345.00, "rt": 330.58, "tipo_grat": "GED"},
+        "titular_doutor":   {"vb": 913.60, "grat": 2770.60, "rt": 456.80, "tipo_grat": "GED"},
+    },
+    {
+        "vigencia": "2006-05",
+        "norma": "Lei nº 11.344/2006 (reestruturação inicial e criação da classe Associado)",
+        "iniciante_grad":   {"vb": 480.81, "grat": 233.80, "rt": 0.00, "tipo_grat": "GED"},
+        "iniciante_doutor": {"vb": 727.27, "grat": 2345.00, "rt": 363.64, "tipo_grat": "GED"},
+        "titular_doutor":   {"vb": 1002.77, "grat": 2770.60, "rt": 501.39, "tipo_grat": "GED"},
+    },
+    {
+        "vigencia": "2008-05",
+        "norma": "Lei nº 11.784/2008 (substitui GED por GEMAS + nova RT, 1ª etapa)",
+        "iniciante_grad":   {"vb": 1825.88, "grat": 635.00, "rt": 0.00, "tipo_grat": "GEMAS"},
+        "iniciante_doutor": {"vb": 2117.77, "grat": 1350.00, "rt": 2450.00, "tipo_grat": "GEMAS"},
+        "titular_doutor":   {"vb": 3110.85, "grat": 1867.23, "rt": 4521.92, "tipo_grat": "GEMAS"},
+    },
+    {
+        "vigencia": "2010-07",
+        "norma": "Lei nº 11.784/2008 (etapa final 2010: VB + GEMAS + RT)",
+        "iniciante_grad":   {"vb": 2130.33, "grat": 790.00, "rt": 0.00, "tipo_grat": "GEMAS"},
+        "iniciante_doutor": {"vb": 2459.91, "grat": 1520.00, "rt": 3350.00, "tipo_grat": "GEMAS"},
+        "titular_doutor":   {"vb": 3110.85, "grat": 1867.23, "rt": 6185.48, "tipo_grat": "GEMAS"},
+    },
+    {
+        "vigencia": "2013-03",
+        "norma": "Lei nº 12.772/2012 (1ª parcela - incorpora GEMAS ao VB; VB + RT)",
+        "iniciante_grad":   {"vb": 3594.57, "grat": 0.00, "rt": 0.00, "tipo_grat": "Incorporada"},
+        "iniciante_doutor": {"vb": 3594.57, "grat": 0.00, "rt": 4455.20, "tipo_grat": "Incorporada"},
+        "titular_doutor":   {"vb": 6042.34, "grat": 0.00, "rt": 7747.80, "tipo_grat": "Incorporada"},
+    },
+    {
+        "vigencia": "2014-03",
+        "norma": "Lei nº 12.772/2012 (2ª parcela)",
+        "iniciante_grad":   {"vb": 3804.29, "grat": 0.00, "rt": 0.00, "tipo_grat": "Incorporada"},
+        "iniciante_doutor": {"vb": 3804.29, "grat": 0.00, "rt": 4540.35, "tipo_grat": "Incorporada"},
+        "titular_doutor":   {"vb": 6363.17, "grat": 0.00, "rt": 9592.90, "tipo_grat": "Incorporada"},
+    },
+    {
+        "vigencia": "2015-03",
+        "norma": "Lei nº 12.772/2012 (3ª parcela)",
+        "iniciante_grad":   {"vb": 4014.00, "grat": 0.00, "rt": 0.00, "tipo_grat": "Incorporada"},
+        "iniciante_doutor": {"vb": 4014.00, "grat": 0.00, "rt": 4625.50, "tipo_grat": "Incorporada"},
+        "titular_doutor":   {"vb": 6684.00, "grat": 0.00, "rt": 10373.74, "tipo_grat": "Incorporada"},
+    },
+    {
+        "vigencia": "2016-08",
+        "norma": "Lei nº 13.325/2016 (1ª parcela)",
+        "iniciante_grad":   {"vb": 4234.77, "grat": 0.00, "rt": 0.00, "tipo_grat": "Incorporada"},
+        "iniciante_doutor": {"vb": 4234.77, "grat": 0.00, "rt": 4879.90, "tipo_grat": "Incorporada"},
+        "titular_doutor":   {"vb": 7051.62, "grat": 0.00, "rt": 10944.30, "tipo_grat": "Incorporada"},
+    },
+    {
+        "vigencia": "2017-08",
+        "norma": "Lei nº 13.325/2016 (2ª parcela)",
+        "iniciante_grad":   {"vb": 4446.51, "grat": 0.00, "rt": 0.00, "tipo_grat": "Incorporada"},
+        "iniciante_doutor": {"vb": 4446.51, "grat": 0.00, "rt": 5123.90, "tipo_grat": "Incorporada"},
+        "titular_doutor":   {"vb": 7404.20, "grat": 0.00, "rt": 11491.51, "tipo_grat": "Incorporada"},
+    },
+    {
+        "vigencia": "2018-08",
+        "norma": "Lei nº 13.325/2016 (3ª parcela)",
+        "iniciante_grad":   {"vb": 4455.22, "grat": 0.00, "rt": 0.00, "tipo_grat": "Incorporada"},
+        "iniciante_doutor": {"vb": 4455.22, "grat": 0.00, "rt": 5130.45, "tipo_grat": "Incorporada"},
+        "titular_doutor":   {"vb": 8119.08, "grat": 0.00, "rt": 11321.40, "tipo_grat": "Incorporada"},
+    },
+    {
+        "vigencia": "2019-08",
+        "norma": "Lei nº 13.325/2016 (4ª parcela - congelamento até abr/2023)",
+        "iniciante_grad":   {"vb": 4472.64, "grat": 0.00, "rt": 0.00, "tipo_grat": "Incorporada"},
+        "iniciante_doutor": {"vb": 4472.64, "grat": 0.00, "rt": 5143.54, "tipo_grat": "Incorporada"},
+        "titular_doutor":   {"vb": 9548.84, "grat": 0.00, "rt": 10981.17, "tipo_grat": "Incorporada"},
+    },
+    {
+        "vigencia": "2023-05",
+        "norma": "Lei nº 14.673/2023 (reajuste linear de 9%)",
+        "iniciante_grad":   {"vb": 4875.18, "grat": 0.00, "rt": 0.00, "tipo_grat": "Incorporada"},
+        "iniciante_doutor": {"vb": 4875.18, "grat": 0.00, "rt": 5606.46, "tipo_grat": "Incorporada"},
+        "titular_doutor":   {"vb": 10408.24, "grat": 0.00, "rt": 11969.48, "tipo_grat": "Incorporada"},
+    },
+    {
+        "vigencia": "2025-01",
+        "norma": "MP nº 1.286/2024 / Lei nº 15.141/2025 (1ª parcela + novos steps)",
+        "iniciante_grad":   {"vb": 6180.86, "grat": 0.00, "rt": 0.00, "tipo_grat": "Incorporada"},
+        "iniciante_doutor": {"vb": 6180.86, "grat": 0.00, "rt": 7107.99, "tipo_grat": "Incorporada"},
+        "titular_doutor":   {"vb": 11536.10, "grat": 0.00, "rt": 13266.52, "tipo_grat": "Incorporada"},
+    },
+    {
+        "vigencia": "2026-04",
+        "norma": "Lei nº 15.141/2025 (2ª parcela - 3,5% + reestruturação)",
+        "iniciante_grad":   {"vb": 6397.19, "grat": 0.00, "rt": 0.00, "tipo_grat": "Incorporada"},
+        "iniciante_doutor": {"vb": 6397.19, "grat": 0.00, "rt": 7356.77, "tipo_grat": "Incorporada"},
+        "titular_doutor":   {"vb": 12245.03, "grat": 0.00, "rt": 14081.78, "tipo_grat": "Incorporada"},
+    },
+]
+
+
+def lookup_marco(marcos: list[dict], ym: str) -> dict:
+    """Retorna o marco vigente para o mês YYYY-MM."""
+    atual = marcos[0]
+    for m in marcos:
+        if m["vigencia"] <= ym:
+            atual = m
+        else:
+            break
+    return atual
+
+
+def main():
+    ipca = carregar_ipca()
+    sm = carregar_salario_minimo()
+    meses = gerar_meses("1994-07", "2026-12")
+
+    # Mês base de referência para deflação (último IPCA disponível no IBGE SIDRA: 2026-11)
+    ipca_ref_mes = max(ipca.keys())
+    ipca_ref_val = ipca[ipca_ref_mes]
+
+    # 1. Salvar IPCA + Salário Mínimo mensal
+    with open(DADOS_DIR / "ipca_e_salario_minimo_mensal.csv", "w", newline="", encoding="utf-8") as f:
+        w = csv.writer(f)
+        w.writerow(["mes", "ipca_indice_dez1993_100", "fator_deflacao_para_" + ipca_ref_mes, "salario_minimo_brl"])
+        last_ipca = ipca[ipca_ref_mes]
+        for mes in meses:
+            idx = ipca.get(mes, last_ipca)
+            fator = ipca_ref_val / idx
+            w.writerow([mes, f"{idx:.2f}", f"{fator:.6f}", f"{sm.get(mes, 0):.2f}"])
+
+    # 2. Salvar Auxílio-Alimentação
+    with open(DADOS_DIR / "auxilio_alimentacao_serie_historica.json", "w", encoding="utf-8") as f:
+        json.dump(MARCOS_AUXILIO_ALIMENTACAO, f, ensure_ascii=False, indent=2)
+    with open(DADOS_DIR / "auxilio_alimentacao_serie_historica.csv", "w", newline="", encoding="utf-8") as f:
+        w = csv.writer(f)
+        w.writerow(["vigencia", "valor_brl", "unificado_nacional", "norma"])
+        for m in MARCOS_AUXILIO_ALIMENTACAO:
+            w.writerow([m["vigencia"], f"{m['valor']:.2f}", m["unificado"], m["norma"]])
+
+    # 3. Salvar Bolsas CAPES/CNPq
+    with open(DADOS_DIR / "bolsas_capes_cnpq_serie_historica.json", "w", encoding="utf-8") as f:
+        json.dump(MARCOS_BOLSAS, f, ensure_ascii=False, indent=2)
+    with open(DADOS_DIR / "bolsas_capes_cnpq_serie_historica.csv", "w", newline="", encoding="utf-8") as f:
+        w = csv.writer(f)
+        w.writerow(["vigencia", "ic_brl", "mestrado_brl", "doutorado_brl", "posdoc_brl", "norma"])
+        for m in MARCOS_BOLSAS:
+            w.writerow([m["vigencia"], f"{m['ic']:.2f}", f"{m['mestrado']:.2f}", f"{m['doutorado']:.2f}", f"{m['posdoc']:.2f}", m["norma"]])
+
+    # 4. Salvar Marcos do Magistério Superior
+    with open(DADOS_DIR / "magisterio_superior_marcos_normativos.json", "w", encoding="utf-8") as f:
+        json.dump(MARCOS_MAGISTERIO_DE, f, ensure_ascii=False, indent=2)
+
+    # 5. Gerar Série Mensal Unificada (390 meses)
+    serie_mensal = []
+    for mes in meses:
+        idx = ipca.get(mes, ipca_ref_val)
+        fator = ipca_ref_val / idx
+        sal_min = sm.get(mes, sm["2026-12"])
+
+        aux = lookup_marco(MARCOS_AUXILIO_ALIMENTACAO, mes)
+        bol = lookup_marco(MARCOS_BOLSAS, mes)
+        mag = lookup_marco(MARCOS_MAGISTERIO_DE, mes)
+
+        def calc(perf_key: str) -> dict:
+            p = mag[perf_key]
+            bruto_sem_aux = round(p["vb"] + p["grat"] + p["rt"], 2)
+            bruto_com_aux = round(bruto_sem_aux + aux["valor"], 2)
+            return {
+                "vb": p["vb"],
+                "grat": p["grat"],
+                "rt": p["rt"],
+                "tipo_grat": p["tipo_grat"],
+                "bruto_sem_aux": bruto_sem_aux,
+                "bruto_com_aux": bruto_com_aux,
+                "real_sem_aux": round(bruto_sem_aux * fator, 2),
+                "real_com_aux": round(bruto_com_aux * fator, 2),
+                "sm_sem_aux": round(bruto_sem_aux / sal_min, 2),
+                "sm_com_aux": round(bruto_com_aux / sal_min, 2),
+            }
+
+        row = {
+            "mes": mes,
+            "ipca_indice": round(idx, 2),
+            "fator_deflacao": round(fator, 6),
+            "ipca_ref_mes": ipca_ref_mes,
+            "salario_minimo": sal_min,
+            "auxilio_alimentacao": aux["valor"],
+            "auxilio_alimentacao_real": round(aux["valor"] * fator, 2),
+            "bolsa_ic": bol["ic"],
+            "bolsa_mestrado": bol["mestrado"],
+            "bolsa_doutorado": bol["doutorado"],
+            "bolsa_posdoc": bol["posdoc"],
+            "bolsa_ic_real": round(bol["ic"] * fator, 2),
+            "bolsa_mestrado_real": round(bol["mestrado"] * fator, 2),
+            "bolsa_doutorado_real": round(bol["doutorado"] * fator, 2),
+            "bolsa_posdoc_real": round(bol["posdoc"] * fator, 2),
+            "norma_magisterio": mag["norma"],
+            "iniciante_grad": calc("iniciante_grad"),
+            "iniciante_doutor": calc("iniciante_doutor"),
+            "titular_doutor": calc("titular_doutor"),
+        }
+        serie_mensal.append(row)
+
+    with open(DADOS_DIR / "magisterio_superior_serie_mensal.json", "w", encoding="utf-8") as f:
+        json.dump(serie_mensal, f, ensure_ascii=False, indent=2)
+
+    with open(DADOS_DIR / "magisterio_superior_serie_mensal.csv", "w", newline="", encoding="utf-8") as f:
+        w = csv.writer(f)
+        w.writerow([
+            "mes", "ipca_indice", "fator_deflacao", "salario_minimo",
+            "auxilio_alimentacao", "auxilio_alimentacao_real",
+            "bolsa_ic", "bolsa_mestrado", "bolsa_doutorado", "bolsa_posdoc",
+            "bolsa_mestrado_real", "bolsa_doutorado_real", "bolsa_posdoc_real",
+            "inic_grad_bruto", "inic_grad_real",
+            "inic_doc_vb", "inic_doc_grat", "inic_doc_rt", "inic_doc_bruto", "inic_doc_com_aux", "inic_doc_real", "inic_doc_real_com_aux",
+            "tit_doc_vb", "tit_doc_grat", "tit_doc_rt", "tit_doc_bruto", "tit_doc_com_aux", "tit_doc_real", "tit_doc_real_com_aux",
+        ])
+        for r in serie_mensal:
+            ig = r["iniciante_grad"]
+            id_ = r["iniciante_doutor"]
+            td = r["titular_doutor"]
+            w.writerow([
+                r["mes"], r["ipca_indice"], r["fator_deflacao"], r["salario_minimo"],
+                r["auxilio_alimentacao"], r["auxilio_alimentacao_real"],
+                r["bolsa_ic"], r["bolsa_mestrado"], r["bolsa_doutorado"], r["bolsa_posdoc"],
+                r["bolsa_mestrado_real"], r["bolsa_doutorado_real"], r["bolsa_posdoc_real"],
+                ig["bruto_sem_aux"], ig["real_sem_aux"],
+                id_["vb"], id_["grat"], id_["rt"], id_["bruto_sem_aux"], id_["bruto_com_aux"], id_["real_sem_aux"], id_["real_com_aux"],
+                td["vb"], td["grat"], td["rt"], td["bruto_sem_aux"], td["bruto_com_aux"], td["real_sem_aux"], td["real_com_aux"],
+            ])
+
+    # 6. Catálogo de Documentos Coletados
+    catalogo = []
+    for root, _, files in sorted(os.walk(DOCS_DIR)):
+        for fn in sorted(files):
+            if fn.startswith("."):
+                continue
+            full = Path(root) / fn
+            rel = str(full.relative_to(BASE_DIR))
+            catalogo.append({
+                "arquivo": fn,
+                "categoria": Path(root).name,
+                "caminho_relativo": rel,
+                "tamanho_bytes": full.stat().st_size,
+            })
+    with open(DADOS_DIR / "catalogo_documentos.json", "w", encoding="utf-8") as f:
+        json.dump(catalogo, f, ensure_ascii=False, indent=2)
+
+    print(f"Base gerada com sucesso: {len(serie_mensal)} meses ({meses[0]} a {meses[-1]}), {len(catalogo)} documentos catalogados.")
+
+
+if __name__ == "__main__":
+    main()

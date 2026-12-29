@@ -1,0 +1,11 @@
+vigencia,valor_brl,unificado_nacional,norma
+1994-07,79.20,False,Decreto nº 969/1993 e Decreto nº 1.181/1994 (média ref. IFES/DF)
+2001-08,95.00,False,Decreto nº 3.887/2001 (valores regionais por UF)
+2006-01,173.00,False,Portarias SRH/MP (média nacional pré-unificação)
+2010-02,304.00,True,"Portaria MP nº 42, de 09/02/2010 (unificação nacional)"
+2013-01,373.00,True,"Portaria MP nº 619, de 26/12/2012"
+2016-01,458.00,True,"Portaria MP nº 11, de 13/01/2016"
+2023-05,658.00,True,"Portaria MGI nº 977, de 24/03/2023"
+2024-05,1000.00,True,"Portaria MGI nº 2.797, de 29/04/2024"
+2025-12,1175.00,True,"Portaria MGI nº 9.888, de 06/11/2025"
+2026-04,1192.00,True,"Portaria MGI nº 2.756, de 31/03/2026"

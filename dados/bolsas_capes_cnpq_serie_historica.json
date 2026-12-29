@@ -1,0 +1,66 @@
+[
+  {
+    "vigencia": "1994-07",
+    "ic": 241.51,
+    "mestrado": 724.52,
+    "doutorado": 1072.89,
+    "posdoc": 1800.0,
+    "norma": "RN-029/1994 CNPq / Tabela CAPES pós-Plano Real (vinculação a Auxiliar/Assistente)"
+  },
+  {
+    "vigencia": "2004-03",
+    "ic": 241.51,
+    "mestrado": 855.0,
+    "doutorado": 1267.0,
+    "posdoc": 2200.0,
+    "norma": "Reajuste CNPq/CAPES 2004 (~18%)"
+  },
+  {
+    "vigencia": "2006-07",
+    "ic": 300.0,
+    "mestrado": 940.0,
+    "doutorado": 1394.0,
+    "posdoc": 2500.0,
+    "norma": "Reajuste CAPES/CNPq 2006 (~10%) e IC para R$ 300"
+  },
+  {
+    "vigencia": "2008-06",
+    "ic": 300.0,
+    "mestrado": 1200.0,
+    "doutorado": 1800.0,
+    "posdoc": 3300.0,
+    "norma": "Portaria CAPES nº 80, de 16/06/2008 e RN CNPq equivalente"
+  },
+  {
+    "vigencia": "2010-08",
+    "ic": 360.0,
+    "mestrado": 1200.0,
+    "doutorado": 1800.0,
+    "posdoc": 3300.0,
+    "norma": "Reajuste IC CNPq/PIBIC 2010"
+  },
+  {
+    "vigencia": "2012-07",
+    "ic": 400.0,
+    "mestrado": 1350.0,
+    "doutorado": 2000.0,
+    "posdoc": 3700.0,
+    "norma": "Portaria CAPES nº 96/2012 e RN CNPq nº 20/2012"
+  },
+  {
+    "vigencia": "2013-04",
+    "ic": 400.0,
+    "mestrado": 1500.0,
+    "doutorado": 2200.0,
+    "posdoc": 4100.0,
+    "norma": "Portaria Conjunta CAPES/CNPq nº 1, de 28/03/2013"
+  },
+  {
+    "vigencia": "2023-02",
+    "ic": 700.0,
+    "mestrado": 2100.0,
+    "doutorado": 3100.0,
+    "posdoc": 5200.0,
+    "norma": "Portaria CAPES nº 33, de 16/02/2023 e Portaria CNPq nº 1.237, de 17/02/2023"
+  }
+]

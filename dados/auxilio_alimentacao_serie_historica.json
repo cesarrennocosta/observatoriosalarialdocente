@@ -1,0 +1,62 @@
+[
+  {
+    "vigencia": "1994-07",
+    "valor": 79.2,
+    "norma": "Decreto nº 969/1993 e Decreto nº 1.181/1994 (média ref. IFES/DF)",
+    "unificado": false
+  },
+  {
+    "vigencia": "2001-08",
+    "valor": 95.0,
+    "norma": "Decreto nº 3.887/2001 (valores regionais por UF)",
+    "unificado": false
+  },
+  {
+    "vigencia": "2006-01",
+    "valor": 173.0,
+    "norma": "Portarias SRH/MP (média nacional pré-unificação)",
+    "unificado": false
+  },
+  {
+    "vigencia": "2010-02",
+    "valor": 304.0,
+    "norma": "Portaria MP nº 42, de 09/02/2010 (unificação nacional)",
+    "unificado": true
+  },
+  {
+    "vigencia": "2013-01",
+    "valor": 373.0,
+    "norma": "Portaria MP nº 619, de 26/12/2012",
+    "unificado": true
+  },
+  {
+    "vigencia": "2016-01",
+    "valor": 458.0,
+    "norma": "Portaria MP nº 11, de 13/01/2016",
+    "unificado": true
+  },
+  {
+    "vigencia": "2023-05",
+    "valor": 658.0,
+    "norma": "Portaria MGI nº 977, de 24/03/2023",
+    "unificado": true
+  },
+  {
+    "vigencia": "2024-05",
+    "valor": 1000.0,
+    "norma": "Portaria MGI nº 2.797, de 29/04/2024",
+    "unificado": true
+  },
+  {
+    "vigencia": "2025-12",
+    "valor": 1175.0,
+    "norma": "Portaria MGI nº 9.888, de 06/11/2025",
+    "unificado": true
+  },
+  {
+    "vigencia": "2026-04",
+    "valor": 1192.0,
+    "norma": "Portaria MGI nº 2.756, de 31/03/2026",
+    "unificado": true
+  }
+]

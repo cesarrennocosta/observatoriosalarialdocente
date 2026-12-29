@@ -1,0 +1,398 @@
+[
+  {
+    "vigencia": "1994-07",
+    "norma": "MP nº 583/1994 + Dec. nº 94.664/1987 + Lei Del. nº 13/1992 (GAE 160%)",
+    "iniciante_grad": {
+      "vb": 283.71,
+      "grat": 453.94,
+      "rt": 0.0,
+      "tipo_grat": "GAE"
+    },
+    "iniciante_doutor": {
+      "vb": 462.55,
+      "grat": 740.08,
+      "rt": 231.28,
+      "tipo_grat": "GAE"
+    },
+    "titular_doutor": {
+      "vb": 665.73,
+      "grat": 1065.16,
+      "rt": 332.86,
+      "tipo_grat": "GAE"
+    }
+  },
+  {
+    "vigencia": "1995-01",
+    "norma": "MP nº 1.151/1995 (reajuste geral de 22,07%)",
+    "iniciante_grad": {
+      "vb": 346.32,
+      "grat": 554.12,
+      "rt": 0.0,
+      "tipo_grat": "GAE"
+    },
+    "iniciante_doutor": {
+      "vb": 564.63,
+      "grat": 903.42,
+      "rt": 282.32,
+      "tipo_grat": "GAE"
+    },
+    "titular_doutor": {
+      "vb": 812.65,
+      "grat": 1300.24,
+      "rt": 406.33,
+      "tipo_grat": "GAE"
+    }
+  },
+  {
+    "vigencia": "1998-07",
+    "norma": "Lei nº 9.678/1998 (substitui GAE pela GED - 140 pontos ref.)",
+    "iniciante_grad": {
+      "vb": 346.32,
+      "grat": 233.8,
+      "rt": 0.0,
+      "tipo_grat": "GED"
+    },
+    "iniciante_doutor": {
+      "vb": 564.63,
+      "grat": 1100.4,
+      "rt": 282.32,
+      "tipo_grat": "GED"
+    },
+    "titular_doutor": {
+      "vb": 812.65,
+      "grat": 1300.6,
+      "rt": 406.33,
+      "tipo_grat": "GED"
+    }
+  },
+  {
+    "vigencia": "2002-01",
+    "norma": "Lei nº 10.405/2002 (nova tabela de VB + GED)",
+    "iniciante_grad": {
+      "vb": 437.1,
+      "grat": 233.8,
+      "rt": 0.0,
+      "tipo_grat": "GED"
+    },
+    "iniciante_doutor": {
+      "vb": 661.15,
+      "grat": 1100.4,
+      "rt": 330.58,
+      "tipo_grat": "GED"
+    },
+    "titular_doutor": {
+      "vb": 913.6,
+      "grat": 1300.6,
+      "rt": 456.8,
+      "tipo_grat": "GED"
+    }
+  },
+  {
+    "vigencia": "2005-01",
+    "norma": "Lei nº 11.087/2005 (reajuste da GED - 140 pontos ref.)",
+    "iniciante_grad": {
+      "vb": 437.1,
+      "grat": 233.8,
+      "rt": 0.0,
+      "tipo_grat": "GED"
+    },
+    "iniciante_doutor": {
+      "vb": 661.15,
+      "grat": 2345.0,
+      "rt": 330.58,
+      "tipo_grat": "GED"
+    },
+    "titular_doutor": {
+      "vb": 913.6,
+      "grat": 2770.6,
+      "rt": 456.8,
+      "tipo_grat": "GED"
+    }
+  },
+  {
+    "vigencia": "2006-05",
+    "norma": "Lei nº 11.344/2006 (reestruturação inicial e criação da classe Associado)",
+    "iniciante_grad": {
+      "vb": 480.81,
+      "grat": 233.8,
+      "rt": 0.0,
+      "tipo_grat": "GED"
+    },
+    "iniciante_doutor": {
+      "vb": 727.27,
+      "grat": 2345.0,
+      "rt": 363.64,
+      "tipo_grat": "GED"
+    },
+    "titular_doutor": {
+      "vb": 1002.77,
+      "grat": 2770.6,
+      "rt": 501.39,
+      "tipo_grat": "GED"
+    }
+  },
+  {
+    "vigencia": "2008-05",
+    "norma": "Lei nº 11.784/2008 (substitui GED por GEMAS + nova RT, 1ª etapa)",
+    "iniciante_grad": {
+      "vb": 1825.88,
+      "grat": 635.0,
+      "rt": 0.0,
+      "tipo_grat": "GEMAS"
+    },
+    "iniciante_doutor": {
+      "vb": 2117.77,
+      "grat": 1350.0,
+      "rt": 2450.0,
+      "tipo_grat": "GEMAS"
+    },
+    "titular_doutor": {
+      "vb": 3110.85,
+      "grat": 1867.23,
+      "rt": 4521.92,
+      "tipo_grat": "GEMAS"
+    }
+  },
+  {
+    "vigencia": "2010-07",
+    "norma": "Lei nº 11.784/2008 (etapa final 2010: VB + GEMAS + RT)",
+    "iniciante_grad": {
+      "vb": 2130.33,
+      "grat": 790.0,
+      "rt": 0.0,
+      "tipo_grat": "GEMAS"
+    },
+    "iniciante_doutor": {
+      "vb": 2459.91,
+      "grat": 1520.0,
+      "rt": 3350.0,
+      "tipo_grat": "GEMAS"
+    },
+    "titular_doutor": {
+      "vb": 3110.85,
+      "grat": 1867.23,
+      "rt": 6185.48,
+      "tipo_grat": "GEMAS"
+    }
+  },
+  {
+    "vigencia": "2013-03",
+    "norma": "Lei nº 12.772/2012 (1ª parcela - incorpora GEMAS ao VB; VB + RT)",
+    "iniciante_grad": {
+      "vb": 3594.57,
+      "grat": 0.0,
+      "rt": 0.0,
+      "tipo_grat": "Incorporada"
+    },
+    "iniciante_doutor": {
+      "vb": 3594.57,
+      "grat": 0.0,
+      "rt": 4455.2,
+      "tipo_grat": "Incorporada"
+    },
+    "titular_doutor": {
+      "vb": 6042.34,
+      "grat": 0.0,
+      "rt": 7747.8,
+      "tipo_grat": "Incorporada"
+    }
+  },
+  {
+    "vigencia": "2014-03",
+    "norma": "Lei nº 12.772/2012 (2ª parcela)",
+    "iniciante_grad": {
+      "vb": 3804.29,
+      "grat": 0.0,
+      "rt": 0.0,
+      "tipo_grat": "Incorporada"
+    },
+    "iniciante_doutor": {
+      "vb": 3804.29,
+      "grat": 0.0,
+      "rt": 4540.35,
+      "tipo_grat": "Incorporada"
+    },
+    "titular_doutor": {
+      "vb": 6363.17,
+      "grat": 0.0,
+      "rt": 9592.9,
+      "tipo_grat": "Incorporada"
+    }
+  },
+  {
+    "vigencia": "2015-03",
+    "norma": "Lei nº 12.772/2012 (3ª parcela)",
+    "iniciante_grad": {
+      "vb": 4014.0,
+      "grat": 0.0,
+      "rt": 0.0,
+      "tipo_grat": "Incorporada"
+    },
+    "iniciante_doutor": {
+      "vb": 4014.0,
+      "grat": 0.0,
+      "rt": 4625.5,
+      "tipo_grat": "Incorporada"
+    },
+    "titular_doutor": {
+      "vb": 6684.0,
+      "grat": 0.0,
+      "rt": 10373.74,
+      "tipo_grat": "Incorporada"
+    }
+  },
+  {
+    "vigencia": "2016-08",
+    "norma": "Lei nº 13.325/2016 (1ª parcela)",
+    "iniciante_grad": {
+      "vb": 4234.77,
+      "grat": 0.0,
+      "rt": 0.0,
+      "tipo_grat": "Incorporada"
+    },
+    "iniciante_doutor": {
+      "vb": 4234.77,
+      "grat": 0.0,
+      "rt": 4879.9,
+      "tipo_grat": "Incorporada"
+    },
+    "titular_doutor": {
+      "vb": 7051.62,
+      "grat": 0.0,
+      "rt": 10944.3,
+      "tipo_grat": "Incorporada"
+    }
+  },
+  {
+    "vigencia": "2017-08",
+    "norma": "Lei nº 13.325/2016 (2ª parcela)",
+    "iniciante_grad": {
+      "vb": 4446.51,
+      "grat": 0.0,
+      "rt": 0.0,
+      "tipo_grat": "Incorporada"
+    },
+    "iniciante_doutor": {
+      "vb": 4446.51,
+      "grat": 0.0,
+      "rt": 5123.9,
+      "tipo_grat": "Incorporada"
+    },
+    "titular_doutor": {
+      "vb": 7404.2,
+      "grat": 0.0,
+      "rt": 11491.51,
+      "tipo_grat": "Incorporada"
+    }
+  },
+  {
+    "vigencia": "2018-08",
+    "norma": "Lei nº 13.325/2016 (3ª parcela)",
+    "iniciante_grad": {
+      "vb": 4455.22,
+      "grat": 0.0,
+      "rt": 0.0,
+      "tipo_grat": "Incorporada"
+    },
+    "iniciante_doutor": {
+      "vb": 4455.22,
+      "grat": 0.0,
+      "rt": 5130.45,
+      "tipo_grat": "Incorporada"
+    },
+    "titular_doutor": {
+      "vb": 8119.08,
+      "grat": 0.0,
+      "rt": 11321.4,
+      "tipo_grat": "Incorporada"
+    }
+  },
+  {
+    "vigencia": "2019-08",
+    "norma": "Lei nº 13.325/2016 (4ª parcela - congelamento até abr/2023)",
+    "iniciante_grad": {
+      "vb": 4472.64,
+      "grat": 0.0,
+      "rt": 0.0,
+      "tipo_grat": "Incorporada"
+    },
+    "iniciante_doutor": {
+      "vb": 4472.64,
+      "grat": 0.0,
+      "rt": 5143.54,
+      "tipo_grat": "Incorporada"
+    },
+    "titular_doutor": {
+      "vb": 9548.84,
+      "grat": 0.0,
+      "rt": 10981.17,
+      "tipo_grat": "Incorporada"
+    }
+  },
+  {
+    "vigencia": "2023-05",
+    "norma": "Lei nº 14.673/2023 (reajuste linear de 9%)",
+    "iniciante_grad": {
+      "vb": 4875.18,
+      "grat": 0.0,
+      "rt": 0.0,
+      "tipo_grat": "Incorporada"
+    },
+    "iniciante_doutor": {
+      "vb": 4875.18,
+      "grat": 0.0,
+      "rt": 5606.46,
+      "tipo_grat": "Incorporada"
+    },
+    "titular_doutor": {
+      "vb": 10408.24,
+      "grat": 0.0,
+      "rt": 11969.48,
+      "tipo_grat": "Incorporada"
+    }
+  },
+  {
+    "vigencia": "2025-01",
+    "norma": "MP nº 1.286/2024 / Lei nº 15.141/2025 (1ª parcela + novos steps)",
+    "iniciante_grad": {
+      "vb": 6180.86,
+      "grat": 0.0,
+      "rt": 0.0,
+      "tipo_grat": "Incorporada"
+    },
+    "iniciante_doutor": {
+      "vb": 6180.86,
+      "grat": 0.0,
+      "rt": 7107.99,
+      "tipo_grat": "Incorporada"
+    },
+    "titular_doutor": {
+      "vb": 11536.1,
+      "grat": 0.0,
+      "rt": 13266.52,
+      "tipo_grat": "Incorporada"
+    }
+  },
+  {
+    "vigencia": "2026-04",
+    "norma": "Lei nº 15.141/2025 (2ª parcela - 3,5% + reestruturação)",
+    "iniciante_grad": {
+      "vb": 6397.19,
+      "grat": 0.0,
+      "rt": 0.0,
+      "tipo_grat": "Incorporada"
+    },
+    "iniciante_doutor": {
+      "vb": 6397.19,
+      "grat": 0.0,
+      "rt": 7356.77,
+      "tipo_grat": "Incorporada"
+    },
+    "titular_doutor": {
+      "vb": 12245.03,
+      "grat": 0.0,
+      "rt": 14081.78,
+      "tipo_grat": "Incorporada"
+    }
+  }
+]
