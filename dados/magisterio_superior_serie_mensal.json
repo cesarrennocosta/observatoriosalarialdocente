@@ -51,7 +51,8 @@
       "real_com_aux": 18095.58,
       "sm_sem_aux": 31.85,
       "sm_com_aux": 33.08
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "1994-08",
@@ -105,7 +106,8 @@
       "real_com_aux": 17765.08,
       "sm_sem_aux": 31.85,
       "sm_com_aux": 33.08
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "1994-09",
@@ -159,7 +161,8 @@
       "real_com_aux": 17497.45,
       "sm_sem_aux": 29.48,
       "sm_com_aux": 30.61
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "1994-10",
@@ -213,7 +216,8 @@
       "real_com_aux": 17050.68,
       "sm_sem_aux": 29.48,
       "sm_com_aux": 30.61
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "1994-11",
@@ -267,7 +271,8 @@
       "real_com_aux": 16584.73,
       "sm_sem_aux": 29.48,
       "sm_com_aux": 30.61
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "1994-12",
@@ -321,7 +326,8 @@
       "real_com_aux": 16305.89,
       "sm_sem_aux": 29.48,
       "sm_com_aux": 30.61
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "1995-01",
@@ -375,7 +381,8 @@
       "real_com_aux": 19441.1,
       "sm_sem_aux": 35.99,
       "sm_com_aux": 37.12
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "1995-02",
@@ -429,7 +436,8 @@
       "real_com_aux": 19244.87,
       "sm_sem_aux": 35.99,
       "sm_com_aux": 37.12
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "1995-03",
@@ -483,7 +491,8 @@
       "real_com_aux": 18951.07,
       "sm_sem_aux": 35.99,
       "sm_com_aux": 37.12
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "1995-04",
@@ -537,7 +546,8 @@
       "real_com_aux": 18501.47,
       "sm_sem_aux": 35.99,
       "sm_com_aux": 37.12
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "1995-05",
@@ -591,7 +601,8 @@
       "real_com_aux": 18020.37,
       "sm_sem_aux": 25.19,
       "sm_com_aux": 25.98
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "1995-06",
@@ -645,7 +656,8 @@
       "real_com_aux": 17622.18,
       "sm_sem_aux": 25.19,
       "sm_com_aux": 25.98
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "1995-07",
@@ -699,7 +711,8 @@
       "real_com_aux": 17215.95,
       "sm_sem_aux": 25.19,
       "sm_com_aux": 25.98
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "1995-08",
@@ -753,7 +766,8 @@
       "real_com_aux": 17047.13,
       "sm_sem_aux": 25.19,
       "sm_com_aux": 25.98
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "1995-09",
@@ -807,7 +821,8 @@
       "real_com_aux": 16880.04,
       "sm_sem_aux": 25.19,
       "sm_com_aux": 25.98
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "1995-10",
@@ -861,7 +876,8 @@
       "real_com_aux": 16645.3,
       "sm_sem_aux": 25.19,
       "sm_com_aux": 25.98
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "1995-11",
@@ -915,7 +931,8 @@
       "real_com_aux": 16404.14,
       "sm_sem_aux": 25.19,
       "sm_com_aux": 25.98
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "1995-12",
@@ -969,7 +986,8 @@
       "real_com_aux": 16152.19,
       "sm_sem_aux": 25.19,
       "sm_com_aux": 25.98
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "1996-01",
@@ -1023,7 +1041,8 @@
       "real_com_aux": 15938.65,
       "sm_sem_aux": 25.19,
       "sm_com_aux": 25.98
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "1996-02",
@@ -1077,7 +1096,8 @@
       "real_com_aux": 15776.12,
       "sm_sem_aux": 25.19,
       "sm_com_aux": 25.98
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "1996-03",
@@ -1131,7 +1151,8 @@
       "real_com_aux": 15721.08,
       "sm_sem_aux": 25.19,
       "sm_com_aux": 25.98
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "1996-04",
@@ -1185,7 +1206,8 @@
       "real_com_aux": 15525.42,
       "sm_sem_aux": 25.19,
       "sm_com_aux": 25.98
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "1996-05",
@@ -1239,7 +1261,8 @@
       "real_com_aux": 15338.32,
       "sm_sem_aux": 22.49,
       "sm_com_aux": 23.2
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "1996-06",
@@ -1293,7 +1316,8 @@
       "real_com_aux": 15157.97,
       "sm_sem_aux": 22.49,
       "sm_com_aux": 23.2
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "1996-07",
@@ -1347,7 +1371,8 @@
       "real_com_aux": 14991.52,
       "sm_sem_aux": 22.49,
       "sm_com_aux": 23.2
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "1996-08",
@@ -1401,7 +1426,8 @@
       "real_com_aux": 14925.83,
       "sm_sem_aux": 22.49,
       "sm_com_aux": 23.2
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "1996-09",
@@ -1455,7 +1481,8 @@
       "real_com_aux": 14903.47,
       "sm_sem_aux": 22.49,
       "sm_com_aux": 23.2
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "1996-10",
@@ -1509,7 +1536,8 @@
       "real_com_aux": 14858.85,
       "sm_sem_aux": 22.49,
       "sm_com_aux": 23.2
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "1996-11",
@@ -1563,7 +1591,8 @@
       "real_com_aux": 14811.43,
       "sm_sem_aux": 22.49,
       "sm_com_aux": 23.2
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "1996-12",
@@ -1617,7 +1646,8 @@
       "real_com_aux": 14742.11,
       "sm_sem_aux": 22.49,
       "sm_com_aux": 23.2
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "1997-01",
@@ -1671,7 +1701,8 @@
       "real_com_aux": 14570.14,
       "sm_sem_aux": 22.49,
       "sm_com_aux": 23.2
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "1997-02",
@@ -1725,7 +1756,8 @@
       "real_com_aux": 14497.62,
       "sm_sem_aux": 22.49,
       "sm_com_aux": 23.2
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "1997-03",
@@ -1779,7 +1811,8 @@
       "real_com_aux": 14424.06,
       "sm_sem_aux": 22.49,
       "sm_com_aux": 23.2
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "1997-04",
@@ -1833,7 +1866,8 @@
       "real_com_aux": 14298.24,
       "sm_sem_aux": 22.49,
       "sm_com_aux": 23.2
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "1997-05",
@@ -1887,7 +1921,8 @@
       "real_com_aux": 14239.89,
       "sm_sem_aux": 20.99,
       "sm_com_aux": 21.65
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "1997-06",
@@ -1941,7 +1976,8 @@
       "real_com_aux": 14163.42,
       "sm_sem_aux": 20.99,
       "sm_com_aux": 21.65
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "1997-07",
@@ -1995,7 +2031,8 @@
       "real_com_aux": 14132.34,
       "sm_sem_aux": 20.99,
       "sm_com_aux": 21.65
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "1997-08",
@@ -2049,7 +2086,8 @@
       "real_com_aux": 14135.12,
       "sm_sem_aux": 20.99,
       "sm_com_aux": 21.65
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "1997-09",
@@ -2103,7 +2141,8 @@
       "real_com_aux": 14126.68,
       "sm_sem_aux": 20.99,
       "sm_com_aux": 21.65
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "1997-10",
@@ -2157,7 +2196,8 @@
       "real_com_aux": 14094.28,
       "sm_sem_aux": 20.99,
       "sm_com_aux": 21.65
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "1997-11",
@@ -2211,7 +2251,8 @@
       "real_com_aux": 14070.4,
       "sm_sem_aux": 20.99,
       "sm_com_aux": 21.65
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "1997-12",
@@ -2265,7 +2306,8 @@
       "real_com_aux": 14010.18,
       "sm_sem_aux": 20.99,
       "sm_com_aux": 21.65
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "1998-01",
@@ -2319,7 +2361,8 @@
       "real_com_aux": 13911.45,
       "sm_sem_aux": 20.99,
       "sm_com_aux": 21.65
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "1998-02",
@@ -2373,7 +2416,8 @@
       "real_com_aux": 13847.71,
       "sm_sem_aux": 20.99,
       "sm_com_aux": 21.65
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "1998-03",
@@ -2427,7 +2471,8 @@
       "real_com_aux": 13800.83,
       "sm_sem_aux": 20.99,
       "sm_com_aux": 21.65
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "1998-04",
@@ -2481,7 +2526,8 @@
       "real_com_aux": 13767.83,
       "sm_sem_aux": 20.99,
       "sm_com_aux": 21.65
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "1998-05",
@@ -2535,7 +2581,8 @@
       "real_com_aux": 13699.32,
       "sm_sem_aux": 19.38,
       "sm_com_aux": 19.99
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "1998-06",
@@ -2589,7 +2636,8 @@
       "real_com_aux": 13696.61,
       "sm_sem_aux": 19.38,
       "sm_com_aux": 19.99
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "1998-07",
@@ -2643,7 +2691,8 @@
       "real_com_aux": 13714.96,
       "sm_sem_aux": 19.38,
       "sm_com_aux": 19.99
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "1998-08",
@@ -2697,7 +2746,8 @@
       "real_com_aux": 13785.22,
       "sm_sem_aux": 19.38,
       "sm_com_aux": 19.99
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "1998-09",
@@ -2751,7 +2801,8 @@
       "real_com_aux": 13815.64,
       "sm_sem_aux": 19.38,
       "sm_com_aux": 19.99
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "1998-10",
@@ -2805,7 +2856,8 @@
       "real_com_aux": 13812.89,
       "sm_sem_aux": 19.38,
       "sm_com_aux": 19.99
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "1998-11",
@@ -2859,7 +2911,8 @@
       "real_com_aux": 13829.52,
       "sm_sem_aux": 19.38,
       "sm_com_aux": 19.99
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "1998-12",
@@ -2913,7 +2966,8 @@
       "real_com_aux": 13784.0,
       "sm_sem_aux": 19.38,
       "sm_com_aux": 19.99
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "1999-01",
@@ -2967,7 +3021,8 @@
       "real_com_aux": 13688.15,
       "sm_sem_aux": 19.38,
       "sm_com_aux": 19.99
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "1999-02",
@@ -3021,7 +3076,8 @@
       "real_com_aux": 13545.91,
       "sm_sem_aux": 19.38,
       "sm_com_aux": 19.99
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "1999-03",
@@ -3075,7 +3131,8 @@
       "real_com_aux": 13398.54,
       "sm_sem_aux": 19.38,
       "sm_com_aux": 19.99
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "1999-04",
@@ -3129,7 +3186,8 @@
       "real_com_aux": 13323.93,
       "sm_sem_aux": 19.38,
       "sm_com_aux": 19.99
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "1999-05",
@@ -3183,7 +3241,8 @@
       "real_com_aux": 13284.04,
       "sm_sem_aux": 18.53,
       "sm_com_aux": 19.11
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "1999-06",
@@ -3237,7 +3296,8 @@
       "real_com_aux": 13258.9,
       "sm_sem_aux": 18.53,
       "sm_com_aux": 19.11
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "1999-07",
@@ -3291,7 +3351,8 @@
       "real_com_aux": 13115.96,
       "sm_sem_aux": 18.53,
       "sm_com_aux": 19.11
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "1999-08",
@@ -3345,7 +3406,8 @@
       "real_com_aux": 13042.94,
       "sm_sem_aux": 18.53,
       "sm_com_aux": 19.11
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "1999-09",
@@ -3399,7 +3461,8 @@
       "real_com_aux": 13002.61,
       "sm_sem_aux": 18.53,
       "sm_com_aux": 19.11
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "1999-10",
@@ -3453,7 +3516,8 @@
       "real_com_aux": 12849.66,
       "sm_sem_aux": 18.53,
       "sm_com_aux": 19.11
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "1999-11",
@@ -3507,7 +3571,8 @@
       "real_com_aux": 12728.74,
       "sm_sem_aux": 18.53,
       "sm_com_aux": 19.11
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "1999-12",
@@ -3561,7 +3626,8 @@
       "real_com_aux": 12652.86,
       "sm_sem_aux": 18.53,
       "sm_com_aux": 19.11
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2000-01",
@@ -3615,7 +3681,8 @@
       "real_com_aux": 12574.89,
       "sm_sem_aux": 18.53,
       "sm_com_aux": 19.11
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2000-02",
@@ -3669,7 +3736,8 @@
       "real_com_aux": 12558.54,
       "sm_sem_aux": 18.53,
       "sm_com_aux": 19.11
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2000-03",
@@ -3723,7 +3791,8 @@
       "real_com_aux": 12530.98,
       "sm_sem_aux": 18.53,
       "sm_com_aux": 19.11
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2000-04",
@@ -3777,7 +3846,8 @@
       "real_com_aux": 12478.55,
       "sm_sem_aux": 16.69,
       "sm_com_aux": 17.21
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2000-05",
@@ -3831,7 +3901,8 @@
       "real_com_aux": 12477.31,
       "sm_sem_aux": 16.69,
       "sm_com_aux": 17.21
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2000-06",
@@ -3885,7 +3956,8 @@
       "real_com_aux": 12448.64,
       "sm_sem_aux": 16.69,
       "sm_com_aux": 17.21
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2000-07",
@@ -3939,7 +4011,8 @@
       "real_com_aux": 12251.36,
       "sm_sem_aux": 16.69,
       "sm_com_aux": 17.21
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2000-08",
@@ -3993,7 +4066,8 @@
       "real_com_aux": 12092.96,
       "sm_sem_aux": 16.69,
       "sm_com_aux": 17.21
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2000-09",
@@ -4047,7 +4121,8 @@
       "real_com_aux": 12065.23,
       "sm_sem_aux": 16.69,
       "sm_com_aux": 17.21
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2000-10",
@@ -4101,7 +4176,8 @@
       "real_com_aux": 12048.38,
       "sm_sem_aux": 16.69,
       "sm_com_aux": 17.21
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2000-11",
@@ -4155,7 +4231,8 @@
       "real_com_aux": 12009.93,
       "sm_sem_aux": 16.69,
       "sm_com_aux": 17.21
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2000-12",
@@ -4209,7 +4286,8 @@
       "real_com_aux": 11939.52,
       "sm_sem_aux": 16.69,
       "sm_com_aux": 17.21
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2001-01",
@@ -4263,7 +4341,8 @@
       "real_com_aux": 11871.82,
       "sm_sem_aux": 16.69,
       "sm_com_aux": 17.21
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2001-02",
@@ -4317,7 +4396,8 @@
       "real_com_aux": 11817.45,
       "sm_sem_aux": 16.69,
       "sm_com_aux": 17.21
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2001-03",
@@ -4371,7 +4451,8 @@
       "real_com_aux": 11772.73,
       "sm_sem_aux": 16.69,
       "sm_com_aux": 17.21
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2001-04",
@@ -4425,7 +4506,8 @@
       "real_com_aux": 11704.86,
       "sm_sem_aux": 14.0,
       "sm_com_aux": 14.44
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2001-05",
@@ -4479,7 +4561,8 @@
       "real_com_aux": 11657.07,
       "sm_sem_aux": 14.0,
       "sm_com_aux": 14.44
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2001-06",
@@ -4533,7 +4616,8 @@
       "real_com_aux": 11596.74,
       "sm_sem_aux": 14.0,
       "sm_com_aux": 14.44
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2001-07",
@@ -4587,7 +4671,8 @@
       "real_com_aux": 11444.54,
       "sm_sem_aux": 14.0,
       "sm_com_aux": 14.44
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2001-08",
@@ -4641,7 +4726,8 @@
       "real_com_aux": 11434.11,
       "sm_sem_aux": 14.0,
       "sm_com_aux": 14.53
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2001-09",
@@ -4695,7 +4781,8 @@
       "real_com_aux": 11402.2,
       "sm_sem_aux": 14.0,
       "sm_com_aux": 14.53
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2001-10",
@@ -4749,7 +4836,8 @@
       "real_com_aux": 11308.34,
       "sm_sem_aux": 14.0,
       "sm_com_aux": 14.53
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2001-11",
@@ -4803,7 +4891,8 @@
       "real_com_aux": 11228.59,
       "sm_sem_aux": 14.0,
       "sm_com_aux": 14.53
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2001-12",
@@ -4857,7 +4946,8 @@
       "real_com_aux": 11156.06,
       "sm_sem_aux": 14.0,
       "sm_com_aux": 14.53
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2002-01",
@@ -4911,7 +5001,8 @@
       "real_com_aux": 11741.06,
       "sm_sem_aux": 14.84,
       "sm_com_aux": 15.37
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2002-02",
@@ -4965,7 +5056,8 @@
       "real_com_aux": 11698.94,
       "sm_sem_aux": 14.84,
       "sm_com_aux": 15.37
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2002-03",
@@ -5019,7 +5111,8 @@
       "real_com_aux": 11629.18,
       "sm_sem_aux": 14.84,
       "sm_com_aux": 15.37
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2002-04",
@@ -5073,7 +5166,8 @@
       "real_com_aux": 11536.87,
       "sm_sem_aux": 13.36,
       "sm_com_aux": 13.83
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2002-05",
@@ -5127,7 +5221,8 @@
       "real_com_aux": 11512.71,
       "sm_sem_aux": 13.36,
       "sm_com_aux": 13.83
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2002-06",
@@ -5181,7 +5276,8 @@
       "real_com_aux": 11464.59,
       "sm_sem_aux": 13.36,
       "sm_com_aux": 13.83
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2002-07",
@@ -5235,7 +5331,8 @@
       "real_com_aux": 11329.74,
       "sm_sem_aux": 13.36,
       "sm_com_aux": 13.83
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2002-08",
@@ -5289,7 +5386,8 @@
       "real_com_aux": 11256.59,
       "sm_sem_aux": 13.36,
       "sm_com_aux": 13.83
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2002-09",
@@ -5343,7 +5441,8 @@
       "real_com_aux": 11176.15,
       "sm_sem_aux": 13.36,
       "sm_com_aux": 13.83
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2002-10",
@@ -5397,7 +5496,8 @@
       "real_com_aux": 11031.61,
       "sm_sem_aux": 13.36,
       "sm_com_aux": 13.83
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2002-11",
@@ -5451,7 +5551,8 @@
       "real_com_aux": 10708.2,
       "sm_sem_aux": 13.36,
       "sm_com_aux": 13.83
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2002-12",
@@ -5505,7 +5606,8 @@
       "real_com_aux": 10487.97,
       "sm_sem_aux": 13.36,
       "sm_com_aux": 13.83
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2003-01",
@@ -5559,7 +5661,8 @@
       "real_com_aux": 10257.16,
       "sm_sem_aux": 13.36,
       "sm_com_aux": 13.83
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2003-02",
@@ -5613,7 +5716,8 @@
       "real_com_aux": 10098.59,
       "sm_sem_aux": 13.36,
       "sm_com_aux": 13.83
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2003-03",
@@ -5667,7 +5771,8 @@
       "real_com_aux": 9975.87,
       "sm_sem_aux": 13.36,
       "sm_com_aux": 13.83
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2003-04",
@@ -5721,7 +5826,8 @@
       "real_com_aux": 9880.04,
       "sm_sem_aux": 11.13,
       "sm_com_aux": 11.53
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2003-05",
@@ -5775,7 +5881,8 @@
       "real_com_aux": 9820.13,
       "sm_sem_aux": 11.13,
       "sm_com_aux": 11.53
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2003-06",
@@ -5829,7 +5936,8 @@
       "real_com_aux": 9834.89,
       "sm_sem_aux": 11.13,
       "sm_com_aux": 11.53
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2003-07",
@@ -5883,7 +5991,8 @@
       "real_com_aux": 9815.27,
       "sm_sem_aux": 11.13,
       "sm_com_aux": 11.53
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2003-08",
@@ -5937,7 +6046,8 @@
       "real_com_aux": 9782.01,
       "sm_sem_aux": 11.13,
       "sm_com_aux": 11.53
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2003-09",
@@ -5991,7 +6101,8 @@
       "real_com_aux": 9706.29,
       "sm_sem_aux": 11.13,
       "sm_com_aux": 11.53
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2003-10",
@@ -6045,7 +6156,8 @@
       "real_com_aux": 9678.23,
       "sm_sem_aux": 11.13,
       "sm_com_aux": 11.53
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2003-11",
@@ -6099,7 +6211,8 @@
       "real_com_aux": 9645.42,
       "sm_sem_aux": 11.13,
       "sm_com_aux": 11.53
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2003-12",
@@ -6153,7 +6266,8 @@
       "real_com_aux": 9595.54,
       "sm_sem_aux": 11.13,
       "sm_com_aux": 11.53
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2004-01",
@@ -6207,7 +6321,8 @@
       "real_com_aux": 9523.18,
       "sm_sem_aux": 11.13,
       "sm_com_aux": 11.53
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2004-02",
@@ -6261,7 +6376,8 @@
       "real_com_aux": 9465.45,
       "sm_sem_aux": 11.13,
       "sm_com_aux": 11.53
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2004-03",
@@ -6315,7 +6431,8 @@
       "real_com_aux": 9421.19,
       "sm_sem_aux": 11.13,
       "sm_com_aux": 11.53
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2004-04",
@@ -6369,7 +6486,8 @@
       "real_com_aux": 9386.46,
       "sm_sem_aux": 11.13,
       "sm_com_aux": 11.53
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2004-05",
@@ -6423,7 +6541,8 @@
       "real_com_aux": 9338.85,
       "sm_sem_aux": 10.27,
       "sm_com_aux": 10.64
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2004-06",
@@ -6477,7 +6596,8 @@
       "real_com_aux": 9273.03,
       "sm_sem_aux": 10.27,
       "sm_com_aux": 10.64
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2004-07",
@@ -6531,7 +6651,8 @@
       "real_com_aux": 9189.42,
       "sm_sem_aux": 10.27,
       "sm_com_aux": 10.64
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2004-08",
@@ -6585,7 +6706,8 @@
       "real_com_aux": 9126.46,
       "sm_sem_aux": 10.27,
       "sm_com_aux": 10.64
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2004-09",
@@ -6639,7 +6761,8 @@
       "real_com_aux": 9096.43,
       "sm_sem_aux": 10.27,
       "sm_com_aux": 10.64
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2004-10",
@@ -6693,7 +6816,8 @@
       "real_com_aux": 9056.57,
       "sm_sem_aux": 10.27,
       "sm_com_aux": 10.64
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2004-11",
@@ -6747,7 +6871,8 @@
       "real_com_aux": 8994.5,
       "sm_sem_aux": 10.27,
       "sm_com_aux": 10.64
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2004-12",
@@ -6801,7 +6926,8 @@
       "real_com_aux": 8917.83,
       "sm_sem_aux": 10.27,
       "sm_com_aux": 10.64
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2005-01",
@@ -6855,7 +6981,8 @@
       "real_com_aux": 13578.5,
       "sm_sem_aux": 15.93,
       "sm_com_aux": 16.29
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2005-02",
@@ -6909,7 +7036,8 @@
       "real_com_aux": 13498.84,
       "sm_sem_aux": 15.93,
       "sm_com_aux": 16.29
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2005-03",
@@ -6963,7 +7091,8 @@
       "real_com_aux": 13417.02,
       "sm_sem_aux": 15.93,
       "sm_com_aux": 16.29
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2005-04",
@@ -7017,7 +7146,8 @@
       "real_com_aux": 13301.32,
       "sm_sem_aux": 15.93,
       "sm_com_aux": 16.29
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2005-05",
@@ -7071,7 +7201,8 @@
       "real_com_aux": 13236.46,
       "sm_sem_aux": 13.8,
       "sm_com_aux": 14.12
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2005-06",
@@ -7125,7 +7256,8 @@
       "real_com_aux": 13239.13,
       "sm_sem_aux": 13.8,
       "sm_com_aux": 14.12
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2005-07",
@@ -7179,7 +7311,8 @@
       "real_com_aux": 13206.1,
       "sm_sem_aux": 13.8,
       "sm_com_aux": 14.12
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2005-08",
@@ -7233,7 +7366,8 @@
       "real_com_aux": 13183.68,
       "sm_sem_aux": 13.8,
       "sm_com_aux": 14.12
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2005-09",
@@ -7287,7 +7421,8 @@
       "real_com_aux": 13137.68,
       "sm_sem_aux": 13.8,
       "sm_com_aux": 14.12
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2005-10",
@@ -7341,7 +7476,8 @@
       "real_com_aux": 13039.9,
       "sm_sem_aux": 13.8,
       "sm_com_aux": 14.12
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2005-11",
@@ -7395,7 +7531,8 @@
       "real_com_aux": 12968.57,
       "sm_sem_aux": 13.8,
       "sm_com_aux": 14.12
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2005-12",
@@ -7449,7 +7586,8 @@
       "real_com_aux": 12922.07,
       "sm_sem_aux": 13.8,
       "sm_com_aux": 14.12
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2006-01",
@@ -7503,7 +7641,8 @@
       "real_com_aux": 13082.82,
       "sm_sem_aux": 13.8,
       "sm_com_aux": 14.38
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2006-02",
@@ -7557,7 +7696,8 @@
       "real_com_aux": 13029.38,
       "sm_sem_aux": 13.8,
       "sm_com_aux": 14.38
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2006-03",
@@ -7611,7 +7751,8 @@
       "real_com_aux": 12973.6,
       "sm_sem_aux": 13.8,
       "sm_com_aux": 14.38
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2006-04",
@@ -7665,7 +7806,8 @@
       "real_com_aux": 12946.42,
       "sm_sem_aux": 11.83,
       "sm_com_aux": 12.33
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2006-05",
@@ -7719,7 +7861,8 @@
       "real_com_aux": 13334.49,
       "sm_sem_aux": 12.21,
       "sm_com_aux": 12.71
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2006-06",
@@ -7773,7 +7916,8 @@
       "real_com_aux": 13362.56,
       "sm_sem_aux": 12.21,
       "sm_com_aux": 12.71
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2006-07",
@@ -7827,7 +7971,8 @@
       "real_com_aux": 13337.23,
       "sm_sem_aux": 12.21,
       "sm_com_aux": 12.71
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2006-08",
@@ -7881,7 +8026,8 @@
       "real_com_aux": 13330.56,
       "sm_sem_aux": 12.21,
       "sm_com_aux": 12.71
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2006-09",
@@ -7935,7 +8081,8 @@
       "real_com_aux": 13302.62,
       "sm_sem_aux": 12.21,
       "sm_com_aux": 12.71
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2006-10",
@@ -7989,7 +8136,8 @@
       "real_com_aux": 13258.89,
       "sm_sem_aux": 12.21,
       "sm_com_aux": 12.71
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2006-11",
@@ -8043,7 +8191,8 @@
       "real_com_aux": 13217.93,
       "sm_sem_aux": 12.21,
       "sm_com_aux": 12.71
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2006-12",
@@ -8097,7 +8246,8 @@
       "real_com_aux": 13154.79,
       "sm_sem_aux": 12.21,
       "sm_com_aux": 12.71
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2007-01",
@@ -8151,7 +8301,8 @@
       "real_com_aux": 13097.15,
       "sm_sem_aux": 12.21,
       "sm_com_aux": 12.71
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2007-02",
@@ -8205,7 +8356,8 @@
       "real_com_aux": 13039.76,
       "sm_sem_aux": 12.21,
       "sm_com_aux": 12.71
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2007-03",
@@ -8259,7 +8411,8 @@
       "real_com_aux": 12991.69,
       "sm_sem_aux": 12.21,
       "sm_com_aux": 12.71
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2007-04",
@@ -8313,7 +8466,8 @@
       "real_com_aux": 12959.29,
       "sm_sem_aux": 11.25,
       "sm_com_aux": 11.7
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2007-05",
@@ -8367,7 +8521,8 @@
       "real_com_aux": 12923.12,
       "sm_sem_aux": 11.25,
       "sm_com_aux": 11.7
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2007-06",
@@ -8421,7 +8576,8 @@
       "real_com_aux": 12887.05,
       "sm_sem_aux": 11.25,
       "sm_com_aux": 11.7
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2007-07",
@@ -8475,7 +8631,8 @@
       "real_com_aux": 12856.18,
       "sm_sem_aux": 11.25,
       "sm_com_aux": 11.7
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2007-08",
@@ -8529,7 +8686,8 @@
       "real_com_aux": 12796.02,
       "sm_sem_aux": 11.25,
       "sm_com_aux": 11.7
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2007-09",
@@ -8583,7 +8741,8 @@
       "real_com_aux": 12773.03,
       "sm_sem_aux": 11.25,
       "sm_com_aux": 11.7
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2007-10",
@@ -8637,7 +8796,8 @@
       "real_com_aux": 12734.82,
       "sm_sem_aux": 11.25,
       "sm_com_aux": 11.7
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2007-11",
@@ -8691,7 +8851,8 @@
       "real_com_aux": 12686.63,
       "sm_sem_aux": 11.25,
       "sm_com_aux": 11.7
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2007-12",
@@ -8745,7 +8906,8 @@
       "real_com_aux": 12593.42,
       "sm_sem_aux": 11.25,
       "sm_com_aux": 11.7
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2008-01",
@@ -8799,7 +8961,8 @@
       "real_com_aux": 12525.79,
       "sm_sem_aux": 11.25,
       "sm_com_aux": 11.7
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2008-02",
@@ -8853,7 +9016,8 @@
       "real_com_aux": 12464.7,
       "sm_sem_aux": 11.25,
       "sm_com_aux": 11.7
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2008-03",
@@ -8907,7 +9071,8 @@
       "real_com_aux": 12405.14,
       "sm_sem_aux": 10.3,
       "sm_com_aux": 10.72
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2008-04",
@@ -8961,7 +9126,8 @@
       "real_com_aux": 12337.29,
       "sm_sem_aux": 10.3,
       "sm_com_aux": 10.72
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2008-05",
@@ -9015,7 +9181,8 @@
       "real_com_aux": 26620.85,
       "sm_sem_aux": 22.89,
       "sm_com_aux": 23.31
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2008-06",
@@ -9069,7 +9236,8 @@
       "real_com_aux": 26425.27,
       "sm_sem_aux": 22.89,
       "sm_com_aux": 23.31
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2008-07",
@@ -9123,7 +9291,8 @@
       "real_com_aux": 26286.0,
       "sm_sem_aux": 22.89,
       "sm_com_aux": 23.31
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2008-08",
@@ -9177,7 +9346,8 @@
       "real_com_aux": 26212.6,
       "sm_sem_aux": 22.89,
       "sm_com_aux": 23.31
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2008-09",
@@ -9231,7 +9401,8 @@
       "real_com_aux": 26144.63,
       "sm_sem_aux": 22.89,
       "sm_com_aux": 23.31
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2008-10",
@@ -9285,7 +9456,8 @@
       "real_com_aux": 26027.48,
       "sm_sem_aux": 22.89,
       "sm_com_aux": 23.31
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2008-11",
@@ -9339,7 +9511,8 @@
       "real_com_aux": 25934.1,
       "sm_sem_aux": 22.89,
       "sm_com_aux": 23.31
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2008-12",
@@ -9393,7 +9566,8 @@
       "real_com_aux": 25861.66,
       "sm_sem_aux": 22.89,
       "sm_com_aux": 23.31
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2009-01",
@@ -9447,7 +9621,8 @@
       "real_com_aux": 25738.17,
       "sm_sem_aux": 22.89,
       "sm_com_aux": 23.31
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2009-02",
@@ -9501,7 +9676,8 @@
       "real_com_aux": 25597.36,
       "sm_sem_aux": 20.43,
       "sm_com_aux": 20.8
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2009-03",
@@ -9555,7 +9731,8 @@
       "real_com_aux": 25546.32,
       "sm_sem_aux": 20.43,
       "sm_com_aux": 20.8
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2009-04",
@@ -9609,7 +9786,8 @@
       "real_com_aux": 25424.25,
       "sm_sem_aux": 20.43,
       "sm_com_aux": 20.8
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2009-05",
@@ -9663,7 +9841,8 @@
       "real_com_aux": 25305.32,
       "sm_sem_aux": 20.43,
       "sm_com_aux": 20.8
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2009-06",
@@ -9717,7 +9896,8 @@
       "real_com_aux": 25214.58,
       "sm_sem_aux": 20.43,
       "sm_com_aux": 20.8
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2009-07",
@@ -9771,7 +9951,8 @@
       "real_com_aux": 25154.22,
       "sm_sem_aux": 20.43,
       "sm_com_aux": 20.8
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2009-08",
@@ -9825,7 +10006,8 @@
       "real_com_aux": 25116.55,
       "sm_sem_aux": 20.43,
       "sm_com_aux": 20.8
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2009-09",
@@ -9879,7 +10061,8 @@
       "real_com_aux": 25056.41,
       "sm_sem_aux": 20.43,
       "sm_com_aux": 20.8
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2009-10",
@@ -9933,7 +10116,8 @@
       "real_com_aux": 24986.45,
       "sm_sem_aux": 20.43,
       "sm_com_aux": 20.8
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2009-11",
@@ -9987,7 +10171,8 @@
       "real_com_aux": 24884.39,
       "sm_sem_aux": 20.43,
       "sm_com_aux": 20.8
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2009-12",
@@ -10041,7 +10226,8 @@
       "real_com_aux": 24792.69,
       "sm_sem_aux": 20.43,
       "sm_com_aux": 20.8
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2010-01",
@@ -10095,7 +10281,8 @@
       "real_com_aux": 24608.14,
       "sm_sem_aux": 18.63,
       "sm_com_aux": 18.97
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2010-02",
@@ -10149,7 +10336,8 @@
       "real_com_aux": 24748.4,
       "sm_sem_aux": 18.63,
       "sm_com_aux": 19.22
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2010-03",
@@ -10203,7 +10391,8 @@
       "real_com_aux": 24620.4,
       "sm_sem_aux": 18.63,
       "sm_com_aux": 19.22
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2010-04",
@@ -10257,7 +10446,8 @@
       "real_com_aux": 24480.82,
       "sm_sem_aux": 18.63,
       "sm_com_aux": 19.22
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2010-05",
@@ -10311,7 +10501,8 @@
       "real_com_aux": 24375.99,
       "sm_sem_aux": 18.63,
       "sm_com_aux": 19.22
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2010-06",
@@ -10365,7 +10556,8 @@
       "real_com_aux": 24375.99,
       "sm_sem_aux": 18.63,
       "sm_com_aux": 19.22
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2010-07",
@@ -10419,7 +10611,8 @@
       "real_com_aux": 28509.31,
       "sm_sem_aux": 21.89,
       "sm_com_aux": 22.49
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2010-08",
@@ -10473,7 +10666,8 @@
       "real_com_aux": 28497.95,
       "sm_sem_aux": 21.89,
       "sm_com_aux": 22.49
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2010-09",
@@ -10527,7 +10721,8 @@
       "real_com_aux": 28370.33,
       "sm_sem_aux": 21.89,
       "sm_com_aux": 22.49
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2010-10",
@@ -10581,7 +10776,8 @@
       "real_com_aux": 28159.12,
       "sm_sem_aux": 21.89,
       "sm_com_aux": 22.49
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2010-11",
@@ -10635,7 +10831,8 @@
       "real_com_aux": 27927.34,
       "sm_sem_aux": 21.89,
       "sm_com_aux": 22.49
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2010-12",
@@ -10689,7 +10886,8 @@
       "real_com_aux": 27752.49,
       "sm_sem_aux": 21.89,
       "sm_com_aux": 22.49
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2011-01",
@@ -10743,7 +10941,8 @@
       "real_com_aux": 27524.0,
       "sm_sem_aux": 20.67,
       "sm_com_aux": 21.24
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2011-02",
@@ -10797,7 +10996,8 @@
       "real_com_aux": 27305.55,
       "sm_sem_aux": 20.67,
       "sm_com_aux": 21.24
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2011-03",
@@ -10851,7 +11051,8 @@
       "real_com_aux": 27091.54,
       "sm_sem_aux": 20.48,
       "sm_com_aux": 21.04
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2011-04",
@@ -10905,7 +11106,8 @@
       "real_com_aux": 26884.51,
       "sm_sem_aux": 20.48,
       "sm_com_aux": 21.04
-    }
+    },
+    "paulistas_rdidp": null
   },
   {
     "mes": "2011-05",
@@ -10959,6 +11161,12 @@
       "real_com_aux": 26758.71,
       "sm_sem_aux": 20.48,
       "sm_com_aux": 21.04
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 7940.16,
+      "ms6": 11802.81,
+      "ms3_1_real": 18527.78,
+      "ms6_real": 27540.99
     }
   },
   {
@@ -11013,6 +11221,12 @@
       "real_com_aux": 26718.65,
       "sm_sem_aux": 20.48,
       "sm_com_aux": 21.04
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 7940.16,
+      "ms6": 11802.81,
+      "ms3_1_real": 18500.04,
+      "ms6_real": 27499.76
     }
   },
   {
@@ -11067,6 +11281,12 @@
       "real_com_aux": 26675.98,
       "sm_sem_aux": 20.48,
       "sm_com_aux": 21.04
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 7940.16,
+      "ms6": 11802.81,
+      "ms3_1_real": 18470.5,
+      "ms6_real": 27455.84
     }
   },
   {
@@ -11121,6 +11341,12 @@
       "real_com_aux": 26577.66,
       "sm_sem_aux": 20.48,
       "sm_com_aux": 21.04
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 7940.16,
+      "ms6": 11802.81,
+      "ms3_1_real": 18402.42,
+      "ms6_real": 27354.65
     }
   },
   {
@@ -11175,6 +11401,12 @@
       "real_com_aux": 26437.51,
       "sm_sem_aux": 20.48,
       "sm_com_aux": 21.04
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 7940.16,
+      "ms6": 11802.81,
+      "ms3_1_real": 18305.38,
+      "ms6_real": 27210.41
     }
   },
   {
@@ -11229,6 +11461,12 @@
       "real_com_aux": 26324.29,
       "sm_sem_aux": 20.48,
       "sm_com_aux": 21.04
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 7940.16,
+      "ms6": 11802.81,
+      "ms3_1_real": 18226.99,
+      "ms6_real": 27093.87
     }
   },
   {
@@ -11283,6 +11521,12 @@
       "real_com_aux": 26188.11,
       "sm_sem_aux": 20.48,
       "sm_com_aux": 21.04
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 7940.16,
+      "ms6": 11802.81,
+      "ms3_1_real": 18132.7,
+      "ms6_real": 26953.71
     }
   },
   {
@@ -11337,6 +11581,12 @@
       "real_com_aux": 26057.85,
       "sm_sem_aux": 20.48,
       "sm_com_aux": 21.04
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 7940.16,
+      "ms6": 11802.81,
+      "ms3_1_real": 18042.51,
+      "ms6_real": 26819.64
     }
   },
   {
@@ -11391,6 +11641,12 @@
       "real_com_aux": 25912.75,
       "sm_sem_aux": 17.95,
       "sm_com_aux": 18.44
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 7940.16,
+      "ms6": 11802.81,
+      "ms3_1_real": 17942.03,
+      "ms6_real": 26670.3
     }
   },
   {
@@ -11445,6 +11701,12 @@
       "real_com_aux": 25796.68,
       "sm_sem_aux": 17.95,
       "sm_com_aux": 18.44
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 7940.16,
+      "ms6": 11802.81,
+      "ms3_1_real": 17861.67,
+      "ms6_real": 26550.84
     }
   },
   {
@@ -11499,6 +11761,12 @@
       "real_com_aux": 25742.62,
       "sm_sem_aux": 17.95,
       "sm_com_aux": 18.44
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 7940.16,
+      "ms6": 11802.81,
+      "ms3_1_real": 17824.24,
+      "ms6_real": 26495.2
     }
   },
   {
@@ -11553,6 +11821,12 @@
       "real_com_aux": 25578.92,
       "sm_sem_aux": 17.95,
       "sm_com_aux": 18.44
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 7940.16,
+      "ms6": 11802.81,
+      "ms3_1_real": 17710.89,
+      "ms6_real": 26326.71
     }
   },
   {
@@ -11607,6 +11881,12 @@
       "real_com_aux": 25487.19,
       "sm_sem_aux": 17.95,
       "sm_com_aux": 18.44
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 8715.12,
+      "ms6": 12527.42,
+      "ms3_1_real": 19369.76,
+      "ms6_real": 27842.78
     }
   },
   {
@@ -11661,6 +11941,12 @@
       "real_com_aux": 25466.85,
       "sm_sem_aux": 17.95,
       "sm_com_aux": 18.44
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 8715.12,
+      "ms6": 12527.42,
+      "ms3_1_real": 19354.3,
+      "ms6_real": 27820.55
     }
   },
   {
@@ -11715,6 +12001,12 @@
       "real_com_aux": 25357.78,
       "sm_sem_aux": 17.95,
       "sm_com_aux": 18.44
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 8715.12,
+      "ms6": 12527.42,
+      "ms3_1_real": 19271.41,
+      "ms6_real": 27701.4
     }
   },
   {
@@ -11769,6 +12061,12 @@
       "real_com_aux": 25254.24,
       "sm_sem_aux": 17.95,
       "sm_com_aux": 18.44
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 8715.12,
+      "ms6": 12527.42,
+      "ms3_1_real": 19192.72,
+      "ms6_real": 27588.3
     }
   },
   {
@@ -11823,6 +12121,12 @@
       "real_com_aux": 25111.09,
       "sm_sem_aux": 17.95,
       "sm_com_aux": 18.44
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 8715.12,
+      "ms6": 12527.42,
+      "ms3_1_real": 19083.94,
+      "ms6_real": 27431.92
     }
   },
   {
@@ -11877,6 +12181,12 @@
       "real_com_aux": 24963.8,
       "sm_sem_aux": 17.95,
       "sm_com_aux": 18.44
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 8715.12,
+      "ms6": 12527.42,
+      "ms3_1_real": 18972.0,
+      "ms6_real": 27271.02
     }
   },
   {
@@ -11931,6 +12241,12 @@
       "real_com_aux": 24814.89,
       "sm_sem_aux": 17.95,
       "sm_com_aux": 18.44
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 8715.12,
+      "ms6": 12527.42,
+      "ms3_1_real": 18858.83,
+      "ms6_real": 27108.35
     }
   },
   {
@@ -11985,6 +12301,12 @@
       "real_com_aux": 24620.37,
       "sm_sem_aux": 17.95,
       "sm_com_aux": 18.44
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 8715.12,
+      "ms6": 12527.42,
+      "ms3_1_real": 18711.0,
+      "ms6_real": 26895.84
     }
   },
   {
@@ -12039,6 +12361,12 @@
       "real_com_aux": 24557.32,
       "sm_sem_aux": 16.47,
       "sm_com_aux": 17.02
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 8715.12,
+      "ms6": 12955.23,
+      "ms3_1_real": 18551.46,
+      "ms6_real": 27577.18
     }
   },
   {
@@ -12093,6 +12421,12 @@
       "real_com_aux": 24410.86,
       "sm_sem_aux": 16.47,
       "sm_com_aux": 17.02
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 8715.12,
+      "ms6": 12955.23,
+      "ms3_1_real": 18440.82,
+      "ms6_real": 27412.71
     }
   },
   {
@@ -12147,6 +12481,12 @@
       "real_com_aux": 29828.4,
       "sm_sem_aux": 20.34,
       "sm_com_aux": 20.89
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 8715.12,
+      "ms6": 12955.23,
+      "ms3_1_real": 18354.55,
+      "ms6_real": 27284.47
     }
   },
   {
@@ -12201,6 +12541,12 @@
       "real_com_aux": 29665.22,
       "sm_sem_aux": 20.34,
       "sm_com_aux": 20.89
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 8715.12,
+      "ms6": 12955.23,
+      "ms3_1_real": 18254.14,
+      "ms6_real": 27135.21
     }
   },
   {
@@ -12255,6 +12601,12 @@
       "real_com_aux": 29555.89,
       "sm_sem_aux": 20.34,
       "sm_com_aux": 20.89
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 9184.94,
+      "ms6": 13653.62,
+      "ms3_1_real": 19167.29,
+      "ms6_real": 28492.61
     }
   },
   {
@@ -12309,6 +12661,12 @@
       "real_com_aux": 29479.21,
       "sm_sem_aux": 20.34,
       "sm_com_aux": 20.89
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 9184.94,
+      "ms6": 13653.62,
+      "ms3_1_real": 19117.57,
+      "ms6_real": 28418.7
     }
   },
   {
@@ -12363,6 +12721,12 @@
       "real_com_aux": 29470.41,
       "sm_sem_aux": 20.34,
       "sm_com_aux": 20.89
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 9184.94,
+      "ms6": 13653.62,
+      "ms3_1_real": 19111.86,
+      "ms6_real": 28410.21
     }
   },
   {
@@ -12417,6 +12781,12 @@
       "real_com_aux": 29399.86,
       "sm_sem_aux": 20.34,
       "sm_com_aux": 20.89
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 9184.94,
+      "ms6": 13653.62,
+      "ms3_1_real": 19066.11,
+      "ms6_real": 28342.2
     }
   },
   {
@@ -12471,6 +12841,12 @@
       "real_com_aux": 29297.32,
       "sm_sem_aux": 20.34,
       "sm_com_aux": 20.89
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 9184.94,
+      "ms6": 13653.62,
+      "ms3_1_real": 18999.61,
+      "ms6_real": 28243.35
     }
   },
   {
@@ -12525,6 +12901,12 @@
       "real_com_aux": 29131.29,
       "sm_sem_aux": 20.34,
       "sm_com_aux": 20.89
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 9184.94,
+      "ms6": 13653.62,
+      "ms3_1_real": 18891.94,
+      "ms6_real": 28083.29
     }
   },
   {
@@ -12579,6 +12961,12 @@
       "real_com_aux": 28974.79,
       "sm_sem_aux": 20.34,
       "sm_com_aux": 20.89
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 9184.94,
+      "ms6": 13653.62,
+      "ms3_1_real": 18790.45,
+      "ms6_real": 27932.42
     }
   },
   {
@@ -12633,6 +13021,12 @@
       "real_com_aux": 28710.67,
       "sm_sem_aux": 20.34,
       "sm_com_aux": 20.89
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 9184.94,
+      "ms6": 13653.62,
+      "ms3_1_real": 18619.16,
+      "ms6_real": 27677.8
     }
   },
   {
@@ -12687,6 +13081,12 @@
       "real_com_aux": 28553.66,
       "sm_sem_aux": 19.05,
       "sm_com_aux": 19.56
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 9184.94,
+      "ms6": 13653.62,
+      "ms3_1_real": 18517.34,
+      "ms6_real": 27526.44
     }
   },
   {
@@ -12741,6 +13141,12 @@
       "real_com_aux": 28358.0,
       "sm_sem_aux": 19.05,
       "sm_com_aux": 19.56
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 9184.94,
+      "ms6": 13653.62,
+      "ms3_1_real": 18390.45,
+      "ms6_real": 27337.81
     }
   },
   {
@@ -12795,6 +13201,12 @@
       "real_com_aux": 32396.64,
       "sm_sem_aux": 22.04,
       "sm_com_aux": 22.55
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 9184.94,
+      "ms6": 13653.62,
+      "ms3_1_real": 18222.79,
+      "ms6_real": 27088.59
     }
   },
   {
@@ -12849,6 +13261,12 @@
       "real_com_aux": 32181.02,
       "sm_sem_aux": 22.04,
       "sm_com_aux": 22.55
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 9184.94,
+      "ms6": 13653.62,
+      "ms3_1_real": 18101.51,
+      "ms6_real": 26908.29
     }
   },
   {
@@ -12903,6 +13321,12 @@
       "real_com_aux": 32033.69,
       "sm_sem_aux": 22.04,
       "sm_com_aux": 22.55
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 9184.94,
+      "ms6": 13653.62,
+      "ms3_1_real": 18018.63,
+      "ms6_real": 26785.1
     }
   },
   {
@@ -12957,6 +13381,12 @@
       "real_com_aux": 31906.07,
       "sm_sem_aux": 22.04,
       "sm_com_aux": 22.55
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 9184.94,
+      "ms6": 13653.62,
+      "ms3_1_real": 17946.85,
+      "ms6_real": 26678.39
     }
   },
   {
@@ -13011,6 +13441,12 @@
       "real_com_aux": 31902.84,
       "sm_sem_aux": 22.04,
       "sm_com_aux": 22.55
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 9184.94,
+      "ms6": 13653.62,
+      "ms3_1_real": 17945.03,
+      "ms6_real": 26675.69
     }
   },
   {
@@ -13065,6 +13501,12 @@
       "real_com_aux": 31823.26,
       "sm_sem_aux": 22.04,
       "sm_com_aux": 22.55
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 9184.94,
+      "ms6": 13653.62,
+      "ms3_1_real": 17900.27,
+      "ms6_real": 26609.15
     }
   },
   {
@@ -13119,6 +13561,12 @@
       "real_com_aux": 31642.9,
       "sm_sem_aux": 22.04,
       "sm_com_aux": 22.55
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 9420.91,
+      "ms6": 14004.4,
+      "ms3_1_real": 18256.09,
+      "ms6_real": 27138.1
     }
   },
   {
@@ -13173,6 +13621,12 @@
       "real_com_aux": 31510.58,
       "sm_sem_aux": 22.04,
       "sm_com_aux": 22.55
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 9420.91,
+      "ms6": 14004.4,
+      "ms3_1_real": 18179.75,
+      "ms6_real": 27024.61
     }
   },
   {
@@ -13227,6 +13681,12 @@
       "real_com_aux": 31350.7,
       "sm_sem_aux": 22.04,
       "sm_com_aux": 22.55
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 9420.91,
+      "ms6": 14004.4,
+      "ms3_1_real": 18087.5,
+      "ms6_real": 26887.49
     }
   },
   {
@@ -13281,6 +13741,12 @@
       "real_com_aux": 31108.07,
       "sm_sem_aux": 22.04,
       "sm_com_aux": 22.55
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 9663.03,
+      "ms6": 14364.32,
+      "ms3_1_real": 18408.78,
+      "ms6_real": 27365.08
     }
   },
   {
@@ -13335,6 +13801,12 @@
       "real_com_aux": 30727.07,
       "sm_sem_aux": 20.25,
       "sm_com_aux": 20.72
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 9663.03,
+      "ms6": 14364.32,
+      "ms3_1_real": 18183.32,
+      "ms6_real": 27029.92
     }
   },
   {
@@ -13389,6 +13861,12 @@
       "real_com_aux": 30356.75,
       "sm_sem_aux": 20.25,
       "sm_com_aux": 20.72
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 9663.03,
+      "ms6": 14364.32,
+      "ms3_1_real": 17964.17,
+      "ms6_real": 26704.16
     }
   },
   {
@@ -13443,6 +13921,12 @@
       "real_com_aux": 31982.63,
       "sm_sem_aux": 21.65,
       "sm_com_aux": 22.12
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 9663.03,
+      "ms6": 14364.32,
+      "ms3_1_real": 17730.12,
+      "ms6_real": 26356.24
     }
   },
   {
@@ -13497,6 +13981,12 @@
       "real_com_aux": 31757.14,
       "sm_sem_aux": 21.65,
       "sm_com_aux": 22.12
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 9663.03,
+      "ms6": 14364.32,
+      "ms3_1_real": 17605.12,
+      "ms6_real": 26170.42
     }
   },
   {
@@ -13551,6 +14041,12 @@
       "real_com_aux": 31523.9,
       "sm_sem_aux": 21.65,
       "sm_com_aux": 22.12
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 10049.62,
+      "ms6": 14938.99,
+      "ms3_1_real": 18174.97,
+      "ms6_real": 27017.51
     }
   },
   {
@@ -13605,6 +14101,12 @@
       "real_com_aux": 31276.77,
       "sm_sem_aux": 21.65,
       "sm_com_aux": 22.12
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 10049.62,
+      "ms6": 14938.99,
+      "ms3_1_real": 18032.49,
+      "ms6_real": 26805.71
     }
   },
   {
@@ -13659,6 +14161,12 @@
       "real_com_aux": 31084.08,
       "sm_sem_aux": 21.65,
       "sm_com_aux": 22.12
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 10049.62,
+      "ms6": 14938.99,
+      "ms3_1_real": 17921.4,
+      "ms6_real": 26640.57
     }
   },
   {
@@ -13713,6 +14221,12 @@
       "real_com_aux": 31015.86,
       "sm_sem_aux": 21.65,
       "sm_com_aux": 22.12
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 10049.62,
+      "ms6": 14938.99,
+      "ms3_1_real": 17882.06,
+      "ms6_real": 26582.1
     }
   },
   {
@@ -13767,6 +14281,12 @@
       "real_com_aux": 30849.29,
       "sm_sem_aux": 21.65,
       "sm_com_aux": 22.12
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 10049.62,
+      "ms6": 14938.99,
+      "ms3_1_real": 17786.03,
+      "ms6_real": 26439.34
     }
   },
   {
@@ -13821,6 +14341,12 @@
       "real_com_aux": 30598.42,
       "sm_sem_aux": 21.65,
       "sm_com_aux": 22.12
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 10360.07,
+      "ms6": 15400.48,
+      "ms3_1_real": 18186.36,
+      "ms6_real": 27034.44
     }
   },
   {
@@ -13875,6 +14401,12 @@
       "real_com_aux": 30292.46,
       "sm_sem_aux": 21.65,
       "sm_com_aux": 22.12
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 10360.07,
+      "ms6": 15400.48,
+      "ms3_1_real": 18004.52,
+      "ms6_real": 26764.12
     }
   },
   {
@@ -13929,6 +14461,12 @@
       "real_com_aux": 30004.45,
       "sm_sem_aux": 21.65,
       "sm_com_aux": 22.12
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 10360.07,
+      "ms6": 15400.48,
+      "ms3_1_real": 17833.33,
+      "ms6_real": 26509.66
     }
   },
   {
@@ -13983,6 +14521,12 @@
       "real_com_aux": 29772.67,
       "sm_sem_aux": 19.38,
       "sm_com_aux": 19.9
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 10360.07,
+      "ms6": 15400.48,
+      "ms3_1_real": 17609.7,
+      "ms6_real": 26177.22
     }
   },
   {
@@ -14037,6 +14581,12 @@
       "real_com_aux": 29507.12,
       "sm_sem_aux": 19.38,
       "sm_com_aux": 19.9
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 10360.07,
+      "ms6": 15400.48,
+      "ms3_1_real": 17452.64,
+      "ms6_real": 25943.74
     }
   },
   {
@@ -14091,6 +14641,12 @@
       "real_com_aux": 29380.8,
       "sm_sem_aux": 19.38,
       "sm_com_aux": 19.9
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 10360.07,
+      "ms6": 15400.48,
+      "ms3_1_real": 17377.92,
+      "ms6_real": 25832.67
     }
   },
   {
@@ -14145,6 +14701,12 @@
       "real_com_aux": 29202.64,
       "sm_sem_aux": 19.38,
       "sm_com_aux": 19.9
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 10360.07,
+      "ms6": 15400.48,
+      "ms3_1_real": 17272.55,
+      "ms6_real": 25676.03
     }
   },
   {
@@ -14199,6 +14761,12 @@
       "real_com_aux": 28976.65,
       "sm_sem_aux": 19.38,
       "sm_com_aux": 19.9
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 10670.76,
+      "ms6": 15862.33,
+      "ms3_1_real": 17652.86,
+      "ms6_real": 26241.38
     }
   },
   {
@@ -14253,6 +14821,12 @@
       "real_com_aux": 28875.61,
       "sm_sem_aux": 19.38,
       "sm_com_aux": 19.9
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 10670.76,
+      "ms6": 15862.33,
+      "ms3_1_real": 17591.3,
+      "ms6_real": 26149.88
     }
   },
   {
@@ -14307,6 +14881,12 @@
       "real_com_aux": 28726.21,
       "sm_sem_aux": 19.38,
       "sm_com_aux": 19.9
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 10670.76,
+      "ms6": 15862.33,
+      "ms3_1_real": 17500.29,
+      "ms6_real": 26014.58
     }
   },
   {
@@ -14361,6 +14941,12 @@
       "real_com_aux": 30132.27,
       "sm_sem_aux": 20.45,
       "sm_com_aux": 20.97
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 10670.76,
+      "ms6": 15862.33,
+      "ms3_1_real": 17423.62,
+      "ms6_real": 25900.62
     }
   },
   {
@@ -14415,6 +15001,12 @@
       "real_com_aux": 30108.18,
       "sm_sem_aux": 20.45,
       "sm_com_aux": 20.97
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 10670.76,
+      "ms6": 15862.33,
+      "ms3_1_real": 17409.69,
+      "ms6_real": 25879.91
     }
   },
   {
@@ -14469,6 +15061,12 @@
       "real_com_aux": 30030.07,
       "sm_sem_aux": 20.45,
       "sm_com_aux": 20.97
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 10670.76,
+      "ms6": 15862.33,
+      "ms3_1_real": 17364.53,
+      "ms6_real": 25812.77
     }
   },
   {
@@ -14523,6 +15121,12 @@
       "real_com_aux": 29976.08,
       "sm_sem_aux": 20.45,
       "sm_com_aux": 20.97
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 10670.76,
+      "ms6": 15862.33,
+      "ms3_1_real": 17333.31,
+      "ms6_real": 25766.37
     }
   },
   {
@@ -14577,6 +15181,12 @@
       "real_com_aux": 29886.45,
       "sm_sem_aux": 20.45,
       "sm_com_aux": 20.97
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 10670.76,
+      "ms6": 15862.33,
+      "ms3_1_real": 17281.48,
+      "ms6_real": 25689.32
     }
   },
   {
@@ -14631,6 +15241,12 @@
       "real_com_aux": 29773.29,
       "sm_sem_aux": 19.21,
       "sm_com_aux": 19.69
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 10670.76,
+      "ms6": 15862.33,
+      "ms3_1_real": 17216.05,
+      "ms6_real": 25592.06
     }
   },
   {
@@ -14685,6 +15301,12 @@
       "real_com_aux": 29675.36,
       "sm_sem_aux": 19.21,
       "sm_com_aux": 19.69
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 10670.76,
+      "ms6": 15862.33,
+      "ms3_1_real": 17159.43,
+      "ms6_real": 25507.88
     }
   },
   {
@@ -14739,6 +15361,12 @@
       "real_com_aux": 29601.39,
       "sm_sem_aux": 19.21,
       "sm_com_aux": 19.69
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 10670.76,
+      "ms6": 15862.33,
+      "ms3_1_real": 17116.65,
+      "ms6_real": 25444.29
     }
   },
   {
@@ -14793,6 +15421,12 @@
       "real_com_aux": 29560.0,
       "sm_sem_aux": 19.21,
       "sm_com_aux": 19.69
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 10670.76,
+      "ms6": 15862.33,
+      "ms3_1_real": 17092.72,
+      "ms6_real": 25408.72
     }
   },
   {
@@ -14847,6 +15481,12 @@
       "real_com_aux": 29468.64,
       "sm_sem_aux": 19.21,
       "sm_com_aux": 19.69
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 10670.76,
+      "ms6": 15862.33,
+      "ms3_1_real": 17039.89,
+      "ms6_real": 25330.19
     }
   },
   {
@@ -14901,6 +15541,12 @@
       "real_com_aux": 29536.58,
       "sm_sem_aux": 19.21,
       "sm_com_aux": 19.69
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 10670.76,
+      "ms6": 15862.33,
+      "ms3_1_real": 17079.17,
+      "ms6_real": 25388.58
     }
   },
   {
@@ -14955,6 +15601,12 @@
       "real_com_aux": 29465.84,
       "sm_sem_aux": 19.21,
       "sm_com_aux": 19.69
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 10670.76,
+      "ms6": 15862.33,
+      "ms3_1_real": 17038.27,
+      "ms6_real": 25327.78
     }
   },
   {
@@ -15009,6 +15661,12 @@
       "real_com_aux": 30843.98,
       "sm_sem_aux": 20.17,
       "sm_com_aux": 20.65
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 10670.76,
+      "ms6": 15862.33,
+      "ms3_1_real": 17005.97,
+      "ms6_real": 25279.77
     }
   },
   {
@@ -15063,6 +15721,12 @@
       "real_com_aux": 30794.74,
       "sm_sem_aux": 20.17,
       "sm_com_aux": 20.65
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 10670.76,
+      "ms6": 15862.33,
+      "ms3_1_real": 16978.82,
+      "ms6_real": 25239.41
     }
   },
   {
@@ -15117,6 +15781,12 @@
       "real_com_aux": 30665.91,
       "sm_sem_aux": 20.17,
       "sm_com_aux": 20.65
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 10670.76,
+      "ms6": 15862.33,
+      "ms3_1_real": 16907.8,
+      "ms6_real": 25133.83
     }
   },
   {
@@ -15171,6 +15841,12 @@
       "real_com_aux": 30580.27,
       "sm_sem_aux": 20.17,
       "sm_com_aux": 20.65
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 10670.76,
+      "ms6": 15862.33,
+      "ms3_1_real": 16860.58,
+      "ms6_real": 25063.64
     }
   },
   {
@@ -15225,6 +15901,12 @@
       "real_com_aux": 30446.29,
       "sm_sem_aux": 20.17,
       "sm_com_aux": 20.65
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 10670.76,
+      "ms6": 15862.33,
+      "ms3_1_real": 16786.71,
+      "ms6_real": 24953.83
     }
   },
   {
@@ -15279,6 +15961,12 @@
       "real_com_aux": 30358.24,
       "sm_sem_aux": 19.81,
       "sm_com_aux": 20.29
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 10670.76,
+      "ms6": 15862.33,
+      "ms3_1_real": 16738.16,
+      "ms6_real": 24881.66
     }
   },
   {
@@ -15333,6 +16021,12 @@
       "real_com_aux": 30261.39,
       "sm_sem_aux": 19.81,
       "sm_com_aux": 20.29
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 10670.76,
+      "ms6": 15862.33,
+      "ms3_1_real": 16684.76,
+      "ms6_real": 24802.28
     }
   },
   {
@@ -15387,6 +16081,12 @@
       "real_com_aux": 30234.19,
       "sm_sem_aux": 19.81,
       "sm_com_aux": 20.29
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 10670.76,
+      "ms6": 15862.33,
+      "ms3_1_real": 16669.77,
+      "ms6_real": 24779.99
     }
   },
   {
@@ -15441,6 +16141,12 @@
       "real_com_aux": 30167.84,
       "sm_sem_aux": 19.81,
       "sm_com_aux": 20.29
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 10670.76,
+      "ms6": 15862.33,
+      "ms3_1_real": 16633.18,
+      "ms6_real": 24725.6
     }
   },
   {
@@ -15495,6 +16201,12 @@
       "real_com_aux": 30047.63,
       "sm_sem_aux": 19.81,
       "sm_com_aux": 20.29
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 10830.94,
+      "ms6": 16100.43,
+      "ms3_1_real": 16815.59,
+      "ms6_real": 24996.75
     }
   },
   {
@@ -15549,6 +16261,12 @@
       "real_com_aux": 29673.74,
       "sm_sem_aux": 19.81,
       "sm_com_aux": 20.29
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 10830.94,
+      "ms6": 16100.43,
+      "ms3_1_real": 16606.35,
+      "ms6_real": 24685.7
     }
   },
   {
@@ -15603,6 +16321,12 @@
       "real_com_aux": 29576.12,
       "sm_sem_aux": 19.81,
       "sm_com_aux": 20.29
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 10830.94,
+      "ms6": 16100.43,
+      "ms3_1_real": 16551.72,
+      "ms6_real": 24604.49
     }
   },
   {
@@ -15657,6 +16381,12 @@
       "real_com_aux": 30435.99,
       "sm_sem_aux": 20.38,
       "sm_com_aux": 20.86
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 10830.94,
+      "ms6": 16100.43,
+      "ms3_1_real": 16566.61,
+      "ms6_real": 24626.63
     }
   },
   {
@@ -15711,6 +16441,12 @@
       "real_com_aux": 30290.6,
       "sm_sem_aux": 20.38,
       "sm_com_aux": 20.86
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 10830.94,
+      "ms6": 16100.43,
+      "ms3_1_real": 16487.48,
+      "ms6_real": 24509.0
     }
   },
   {
@@ -15765,6 +16501,12 @@
       "real_com_aux": 30154.93,
       "sm_sem_aux": 20.38,
       "sm_com_aux": 20.86
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 10830.94,
+      "ms6": 16100.43,
+      "ms3_1_real": 16413.63,
+      "ms6_real": 24399.22
     }
   },
   {
@@ -15819,6 +16561,12 @@
       "real_com_aux": 30218.4,
       "sm_sem_aux": 20.38,
       "sm_com_aux": 20.86
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 10830.94,
+      "ms6": 16100.43,
+      "ms3_1_real": 16448.18,
+      "ms6_real": 24450.57
     }
   },
   {
@@ -15873,6 +16621,12 @@
       "real_com_aux": 30173.14,
       "sm_sem_aux": 20.38,
       "sm_com_aux": 20.86
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 10830.94,
+      "ms6": 16100.43,
+      "ms3_1_real": 16423.54,
+      "ms6_real": 24413.95
     }
   },
   {
@@ -15927,6 +16681,12 @@
       "real_com_aux": 30076.9,
       "sm_sem_aux": 19.48,
       "sm_com_aux": 19.94
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 10830.94,
+      "ms6": 16100.43,
+      "ms3_1_real": 16371.16,
+      "ms6_real": 24336.08
     }
   },
   {
@@ -15981,6 +16741,12 @@
       "real_com_aux": 29948.14,
       "sm_sem_aux": 19.48,
       "sm_com_aux": 19.94
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 10830.94,
+      "ms6": 16100.43,
+      "ms3_1_real": 16301.07,
+      "ms6_real": 24231.9
     }
   },
   {
@@ -16035,6 +16801,12 @@
       "real_com_aux": 29725.22,
       "sm_sem_aux": 19.48,
       "sm_com_aux": 19.94
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 10830.94,
+      "ms6": 16100.43,
+      "ms3_1_real": 16179.73,
+      "ms6_real": 24051.52
     }
   },
   {
@@ -16089,6 +16861,12 @@
       "real_com_aux": 29556.75,
       "sm_sem_aux": 19.48,
       "sm_com_aux": 19.94
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 10830.94,
+      "ms6": 16100.43,
+      "ms3_1_real": 16088.03,
+      "ms6_real": 23915.21
     }
   },
   {
@@ -16143,6 +16921,12 @@
       "real_com_aux": 29518.37,
       "sm_sem_aux": 19.48,
       "sm_com_aux": 19.94
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 11069.17,
+      "ms6": 16454.57,
+      "ms3_1_real": 16420.54,
+      "ms6_real": 24409.51
     }
   },
   {
@@ -16197,6 +16981,12 @@
       "real_com_aux": 29515.43,
       "sm_sem_aux": 19.48,
       "sm_com_aux": 19.94
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 11069.17,
+      "ms6": 16454.57,
+      "ms3_1_real": 16418.91,
+      "ms6_real": 24407.07
     }
   },
   {
@@ -16251,6 +17041,12 @@
       "real_com_aux": 29459.44,
       "sm_sem_aux": 19.48,
       "sm_com_aux": 19.94
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 11069.17,
+      "ms6": 16454.57,
+      "ms3_1_real": 16387.76,
+      "ms6_real": 24360.78
     }
   },
   {
@@ -16305,6 +17101,12 @@
       "real_com_aux": 31038.31,
       "sm_sem_aux": 20.57,
       "sm_com_aux": 21.03
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 11069.17,
+      "ms6": 16454.57,
+      "ms3_1_real": 16369.74,
+      "ms6_real": 24333.99
     }
   },
   {
@@ -16359,6 +17161,12 @@
       "real_com_aux": 31050.72,
       "sm_sem_aux": 20.57,
       "sm_com_aux": 21.03
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 11069.17,
+      "ms6": 16454.57,
+      "ms3_1_real": 16376.29,
+      "ms6_real": 24343.72
     }
   },
   {
@@ -16413,6 +17221,12 @@
       "real_com_aux": 31019.69,
       "sm_sem_aux": 20.57,
       "sm_com_aux": 21.03
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 11069.17,
+      "ms6": 16454.57,
+      "ms3_1_real": 16359.92,
+      "ms6_real": 24319.39
     }
   },
   {
@@ -16467,6 +17281,12 @@
       "real_com_aux": 30862.28,
       "sm_sem_aux": 20.57,
       "sm_com_aux": 21.03
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 11069.17,
+      "ms6": 16454.57,
+      "ms3_1_real": 16276.9,
+      "ms6_real": 24195.99
     }
   },
   {
@@ -16521,6 +17341,12 @@
       "real_com_aux": 30511.38,
       "sm_sem_aux": 20.57,
       "sm_com_aux": 21.03
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 11069.17,
+      "ms6": 16454.57,
+      "ms3_1_real": 16091.84,
+      "ms6_real": 23920.88
     }
   },
   {
@@ -16575,6 +17401,12 @@
       "real_com_aux": 30447.46,
       "sm_sem_aux": 19.76,
       "sm_com_aux": 20.2
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 11069.17,
+      "ms6": 16454.57,
+      "ms3_1_real": 16058.13,
+      "ms6_real": 23870.77
     }
   },
   {
@@ -16629,6 +17461,12 @@
       "real_com_aux": 30371.52,
       "sm_sem_aux": 19.65,
       "sm_com_aux": 20.08
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 11069.17,
+      "ms6": 16454.57,
+      "ms3_1_real": 16018.08,
+      "ms6_real": 23811.23
     }
   },
   {
@@ -16683,6 +17521,12 @@
       "real_com_aux": 30350.28,
       "sm_sem_aux": 19.65,
       "sm_com_aux": 20.08
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 11069.17,
+      "ms6": 16454.57,
+      "ms3_1_real": 16006.88,
+      "ms6_real": 23794.58
     }
   },
   {
@@ -16737,6 +17581,12 @@
       "real_com_aux": 30444.66,
       "sm_sem_aux": 19.65,
       "sm_com_aux": 20.08
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 11069.17,
+      "ms6": 16454.57,
+      "ms3_1_real": 16056.65,
+      "ms6_real": 23868.57
     }
   },
   {
@@ -16791,6 +17641,12 @@
       "real_com_aux": 30560.79,
       "sm_sem_aux": 19.65,
       "sm_com_aux": 20.08
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 11069.17,
+      "ms6": 16454.57,
+      "ms3_1_real": 16117.89,
+      "ms6_real": 23959.61
     }
   },
   {
@@ -16845,6 +17701,12 @@
       "real_com_aux": 30481.54,
       "sm_sem_aux": 19.65,
       "sm_com_aux": 20.08
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 11069.17,
+      "ms6": 16454.57,
+      "ms3_1_real": 16076.1,
+      "ms6_real": 23897.48
     }
   },
   {
@@ -16899,6 +17761,12 @@
       "real_com_aux": 30372.2,
       "sm_sem_aux": 19.65,
       "sm_com_aux": 20.08
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 11069.17,
+      "ms6": 16454.57,
+      "ms3_1_real": 16018.44,
+      "ms6_real": 23811.77
     }
   },
   {
@@ -16953,6 +17821,12 @@
       "real_com_aux": 30299.47,
       "sm_sem_aux": 19.65,
       "sm_com_aux": 20.08
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 11069.17,
+      "ms6": 16454.57,
+      "ms3_1_real": 15980.08,
+      "ms6_real": 23754.74
     }
   },
   {
@@ -17007,6 +17881,12 @@
       "real_com_aux": 30106.77,
       "sm_sem_aux": 19.65,
       "sm_com_aux": 20.08
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 11069.17,
+      "ms6": 16454.57,
+      "ms3_1_real": 15878.45,
+      "ms6_real": 23603.67
     }
   },
   {
@@ -17061,6 +17941,12 @@
       "real_com_aux": 29850.06,
       "sm_sem_aux": 19.65,
       "sm_com_aux": 20.08
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 11069.17,
+      "ms6": 16454.57,
+      "ms3_1_real": 15743.05,
+      "ms6_real": 23402.4
     }
   },
   {
@@ -17115,6 +18001,12 @@
       "real_com_aux": 29586.73,
       "sm_sem_aux": 19.65,
       "sm_com_aux": 20.08
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 11069.17,
+      "ms6": 16454.57,
+      "ms3_1_real": 15604.17,
+      "ms6_real": 23195.96
     }
   },
   {
@@ -17169,6 +18061,12 @@
       "real_com_aux": 29192.62,
       "sm_sem_aux": 19.65,
       "sm_com_aux": 20.08
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 11069.17,
+      "ms6": 16454.57,
+      "ms3_1_real": 15396.32,
+      "ms6_real": 22886.97
     }
   },
   {
@@ -17223,6 +18121,12 @@
       "real_com_aux": 29119.83,
       "sm_sem_aux": 18.66,
       "sm_com_aux": 19.08
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 11069.17,
+      "ms6": 16454.57,
+      "ms3_1_real": 15357.93,
+      "ms6_real": 22829.9
     }
   },
   {
@@ -17277,6 +18181,12 @@
       "real_com_aux": 28871.54,
       "sm_sem_aux": 18.66,
       "sm_com_aux": 19.08
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 11069.17,
+      "ms6": 16454.57,
+      "ms3_1_real": 15226.98,
+      "ms6_real": 22635.24
     }
   },
   {
@@ -17331,6 +18241,12 @@
       "real_com_aux": 28605.5,
       "sm_sem_aux": 18.66,
       "sm_com_aux": 19.08
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 11069.17,
+      "ms6": 16454.57,
+      "ms3_1_real": 15086.67,
+      "ms6_real": 22426.67
     }
   },
   {
@@ -17385,6 +18301,12 @@
       "real_com_aux": 28517.1,
       "sm_sem_aux": 18.66,
       "sm_com_aux": 19.08
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 11069.17,
+      "ms6": 16454.57,
+      "ms3_1_real": 15040.05,
+      "ms6_real": 22357.37
     }
   },
   {
@@ -17439,6 +18361,12 @@
       "real_com_aux": 28282.34,
       "sm_sem_aux": 18.66,
       "sm_com_aux": 19.08
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 11069.17,
+      "ms6": 16454.57,
+      "ms3_1_real": 14916.23,
+      "ms6_real": 22173.32
     }
   },
   {
@@ -17493,6 +18421,12 @@
       "real_com_aux": 28133.23,
       "sm_sem_aux": 18.66,
       "sm_com_aux": 19.08
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 11069.17,
+      "ms6": 16454.57,
+      "ms3_1_real": 14837.59,
+      "ms6_real": 22056.42
     }
   },
   {
@@ -17547,6 +18481,12 @@
       "real_com_aux": 27865.73,
       "sm_sem_aux": 18.66,
       "sm_com_aux": 19.08
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 11069.17,
+      "ms6": 16454.57,
+      "ms3_1_real": 14696.51,
+      "ms6_real": 21846.69
     }
   },
   {
@@ -17601,6 +18541,12 @@
       "real_com_aux": 27625.39,
       "sm_sem_aux": 18.66,
       "sm_com_aux": 19.08
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 11069.17,
+      "ms6": 16454.57,
+      "ms3_1_real": 14569.76,
+      "ms6_real": 21658.27
     }
   },
   {
@@ -17655,6 +18601,12 @@
       "real_com_aux": 27308.62,
       "sm_sem_aux": 18.66,
       "sm_com_aux": 19.08
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 11069.17,
+      "ms6": 16454.57,
+      "ms3_1_real": 14402.69,
+      "ms6_real": 21409.92
     }
   },
   {
@@ -17709,6 +18661,12 @@
       "real_com_aux": 26971.49,
       "sm_sem_aux": 18.66,
       "sm_com_aux": 19.08
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 11069.17,
+      "ms6": 16454.57,
+      "ms3_1_real": 14224.89,
+      "ms6_real": 21145.61
     }
   },
   {
@@ -17763,6 +18721,12 @@
       "real_com_aux": 26717.66,
       "sm_sem_aux": 18.66,
       "sm_com_aux": 19.08
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 11069.17,
+      "ms6": 16454.57,
+      "ms3_1_real": 14091.01,
+      "ms6_real": 20946.6
     }
   },
   {
@@ -17817,6 +18781,12 @@
       "real_com_aux": 26524.04,
       "sm_sem_aux": 18.66,
       "sm_com_aux": 19.08
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 11069.17,
+      "ms6": 16454.57,
+      "ms3_1_real": 13988.9,
+      "ms6_real": 20794.81
     }
   },
   {
@@ -17871,6 +18841,12 @@
       "real_com_aux": 26381.57,
       "sm_sem_aux": 16.94,
       "sm_com_aux": 17.32
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 11069.17,
+      "ms6": 16454.57,
+      "ms3_1_real": 13913.76,
+      "ms6_real": 20683.12
     }
   },
   {
@@ -17925,6 +18901,12 @@
       "real_com_aux": 26117.77,
       "sm_sem_aux": 16.94,
       "sm_com_aux": 17.32
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 11069.17,
+      "ms6": 16454.57,
+      "ms3_1_real": 13774.63,
+      "ms6_real": 20476.29
     }
   },
   {
@@ -17979,6 +18961,12 @@
       "real_com_aux": 25701.39,
       "sm_sem_aux": 16.94,
       "sm_com_aux": 17.32
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 13357.25,
+      "ms6": 19855.85,
+      "ms3_1_real": 16356.95,
+      "ms6_real": 24314.98
     }
   },
   {
@@ -18033,6 +19021,12 @@
       "real_com_aux": 25431.81,
       "sm_sem_aux": 16.94,
       "sm_com_aux": 17.32
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 13357.25,
+      "ms6": 19855.85,
+      "ms3_1_real": 16185.39,
+      "ms6_real": 24059.94
     }
   },
   {
@@ -18087,6 +19081,12 @@
       "real_com_aux": 25312.84,
       "sm_sem_aux": 16.94,
       "sm_com_aux": 17.32
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 13357.25,
+      "ms6": 19855.85,
+      "ms3_1_real": 16109.67,
+      "ms6_real": 23947.38
     }
   },
   {
@@ -18141,6 +19141,12 @@
       "real_com_aux": 25144.36,
       "sm_sem_aux": 16.94,
       "sm_com_aux": 17.32
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 13357.25,
+      "ms6": 19855.85,
+      "ms3_1_real": 16002.44,
+      "ms6_real": 23787.99
     }
   },
   {
@@ -18195,6 +19201,12 @@
       "real_com_aux": 25316.51,
       "sm_sem_aux": 16.94,
       "sm_com_aux": 17.32
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 13357.25,
+      "ms6": 19855.85,
+      "ms3_1_real": 16112.01,
+      "ms6_real": 23950.86
     }
   },
   {
@@ -18249,6 +19261,12 @@
       "real_com_aux": 25407.97,
       "sm_sem_aux": 16.94,
       "sm_com_aux": 17.32
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 13357.25,
+      "ms6": 19855.85,
+      "ms3_1_real": 16170.21,
+      "ms6_real": 24037.38
     }
   },
   {
@@ -18303,6 +19321,12 @@
       "real_com_aux": 25481.87,
       "sm_sem_aux": 16.94,
       "sm_com_aux": 17.32
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 13357.25,
+      "ms6": 19855.85,
+      "ms3_1_real": 16217.25,
+      "ms6_real": 24107.3
     }
   },
   {
@@ -18357,6 +19381,12 @@
       "real_com_aux": 25332.39,
       "sm_sem_aux": 16.94,
       "sm_com_aux": 17.32
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 13357.25,
+      "ms6": 19855.85,
+      "ms3_1_real": 16122.11,
+      "ms6_real": 23965.88
     }
   },
   {
@@ -18411,6 +19441,12 @@
       "real_com_aux": 25228.96,
       "sm_sem_aux": 16.94,
       "sm_com_aux": 17.32
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 13357.25,
+      "ms6": 19855.85,
+      "ms3_1_real": 16056.29,
+      "ms6_real": 23868.03
     }
   },
   {
@@ -18465,6 +19501,12 @@
       "real_com_aux": 25073.52,
       "sm_sem_aux": 16.94,
       "sm_com_aux": 17.32
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 13357.25,
+      "ms6": 19855.85,
+      "ms3_1_real": 15957.36,
+      "ms6_real": 23720.97
     }
   },
   {
@@ -18519,6 +19561,12 @@
       "real_com_aux": 24941.34,
       "sm_sem_aux": 15.77,
       "sm_com_aux": 16.12
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 13357.25,
+      "ms6": 19855.85,
+      "ms3_1_real": 15873.24,
+      "ms6_real": 23595.92
     }
   },
   {
@@ -18573,6 +19621,12 @@
       "real_com_aux": 24733.58,
       "sm_sem_aux": 15.77,
       "sm_com_aux": 16.12
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 13357.25,
+      "ms6": 19855.85,
+      "ms3_1_real": 15741.01,
+      "ms6_real": 23399.37
     }
   },
   {
@@ -18627,6 +19681,12 @@
       "real_com_aux": 24559.2,
       "sm_sem_aux": 15.77,
       "sm_com_aux": 16.12
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 13357.25,
+      "ms6": 19855.85,
+      "ms3_1_real": 15630.04,
+      "ms6_real": 23234.4
     }
   },
   {
@@ -18681,6 +19741,12 @@
       "real_com_aux": 24410.29,
       "sm_sem_aux": 15.77,
       "sm_com_aux": 16.12
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 13357.25,
+      "ms6": 19855.85,
+      "ms3_1_real": 15535.27,
+      "ms6_real": 23093.52
     }
   },
   {
@@ -18735,6 +19801,12 @@
       "real_com_aux": 26730.44,
       "sm_sem_aux": 16.95,
       "sm_com_aux": 17.45
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 14761.02,
+      "ms6": 21942.59,
+      "ms3_1_real": 17128.55,
+      "ms6_real": 25461.98
     }
   },
   {
@@ -18789,6 +19861,12 @@
       "real_com_aux": 26751.83,
       "sm_sem_aux": 16.95,
       "sm_com_aux": 17.45
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 14761.02,
+      "ms6": 21942.59,
+      "ms3_1_real": 17142.26,
+      "ms6_real": 25482.36
     }
   },
   {
@@ -18843,6 +19921,12 @@
       "real_com_aux": 26719.78,
       "sm_sem_aux": 16.95,
       "sm_com_aux": 17.45
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 14761.02,
+      "ms6": 21942.59,
+      "ms3_1_real": 17121.72,
+      "ms6_real": 25451.82
     }
   },
   {
@@ -18897,6 +19981,12 @@
       "real_com_aux": 26658.45,
       "sm_sem_aux": 16.95,
       "sm_com_aux": 17.45
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 14761.02,
+      "ms6": 21942.59,
+      "ms3_1_real": 17082.42,
+      "ms6_real": 25393.4
     }
   },
   {
@@ -18951,6 +20041,12 @@
       "real_com_aux": 26589.3,
       "sm_sem_aux": 16.95,
       "sm_com_aux": 17.45
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 14761.02,
+      "ms6": 21942.59,
+      "ms3_1_real": 17038.11,
+      "ms6_real": 25327.54
     }
   },
   {
@@ -19005,6 +20101,12 @@
       "real_com_aux": 26525.64,
       "sm_sem_aux": 16.95,
       "sm_com_aux": 17.45
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 14761.02,
+      "ms6": 21942.59,
+      "ms3_1_real": 16997.32,
+      "ms6_real": 25266.91
     }
   },
   {
@@ -19059,6 +20161,12 @@
       "real_com_aux": 26451.57,
       "sm_sem_aux": 16.95,
       "sm_com_aux": 17.45
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 14761.02,
+      "ms6": 21942.59,
+      "ms3_1_real": 16949.86,
+      "ms6_real": 25196.34
     }
   },
   {
@@ -19113,6 +20221,12 @@
       "real_com_aux": 26304.26,
       "sm_sem_aux": 16.95,
       "sm_com_aux": 17.45
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 14761.02,
+      "ms6": 21942.59,
+      "ms3_1_real": 16855.46,
+      "ms6_real": 25056.03
     }
   },
   {
@@ -19167,6 +20281,12 @@
       "real_com_aux": 26194.24,
       "sm_sem_aux": 15.85,
       "sm_com_aux": 16.31
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 14761.02,
+      "ms6": 21942.59,
+      "ms3_1_real": 16784.96,
+      "ms6_real": 24951.22
     }
   },
   {
@@ -19221,6 +20341,12 @@
       "real_com_aux": 25978.63,
       "sm_sem_aux": 15.85,
       "sm_com_aux": 16.31
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 14761.02,
+      "ms6": 21942.59,
+      "ms3_1_real": 16646.8,
+      "ms6_real": 24745.85
     }
   },
   {
@@ -19275,6 +20401,12 @@
       "real_com_aux": 25937.14,
       "sm_sem_aux": 15.85,
       "sm_com_aux": 16.31
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 14761.02,
+      "ms6": 21942.59,
+      "ms3_1_real": 16620.22,
+      "ms6_real": 24706.33
     }
   },
   {
@@ -19329,6 +20461,12 @@
       "real_com_aux": 25838.96,
       "sm_sem_aux": 15.85,
       "sm_com_aux": 16.31
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 14761.02,
+      "ms6": 21942.59,
+      "ms3_1_real": 16557.31,
+      "ms6_real": 24612.81
     }
   },
   {
@@ -19383,6 +20521,12 @@
       "real_com_aux": 26102.5,
       "sm_sem_aux": 15.85,
       "sm_com_aux": 16.56
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 15498.97,
+      "ms6": 23039.56,
+      "ms3_1_real": 17305.45,
+      "ms6_real": 25724.93
     }
   },
   {
@@ -19437,6 +20581,12 @@
       "real_com_aux": 26047.79,
       "sm_sem_aux": 15.85,
       "sm_com_aux": 16.56
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 15498.97,
+      "ms6": 23039.56,
+      "ms3_1_real": 17269.17,
+      "ms6_real": 25671.01
     }
   },
   {
@@ -19491,6 +20641,12 @@
       "real_com_aux": 25949.18,
       "sm_sem_aux": 15.85,
       "sm_com_aux": 16.56
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 15498.97,
+      "ms6": 23039.56,
+      "ms3_1_real": 17203.79,
+      "ms6_real": 25573.82
     }
   },
   {
@@ -19545,6 +20701,12 @@
       "real_com_aux": 25954.35,
       "sm_sem_aux": 15.85,
       "sm_com_aux": 16.56
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 15498.97,
+      "ms6": 23039.56,
+      "ms3_1_real": 17207.23,
+      "ms6_real": 25578.92
     }
   },
   {
@@ -19599,6 +20761,12 @@
       "real_com_aux": 25840.66,
       "sm_sem_aux": 15.85,
       "sm_com_aux": 16.56
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 15498.97,
+      "ms6": 23039.56,
+      "ms3_1_real": 17131.85,
+      "ms6_real": 25466.88
     }
   },
   {
@@ -19653,6 +20821,12 @@
       "real_com_aux": 25696.78,
       "sm_sem_aux": 15.85,
       "sm_com_aux": 16.56
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 15498.97,
+      "ms6": 23039.56,
+      "ms3_1_real": 17036.46,
+      "ms6_real": 25325.07
     }
   },
   {
@@ -19707,6 +20881,12 @@
       "real_com_aux": 25596.95,
       "sm_sem_aux": 15.85,
       "sm_com_aux": 16.56
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 15498.97,
+      "ms6": 23039.56,
+      "ms3_1_real": 16970.28,
+      "ms6_real": 25226.69
     }
   },
   {
@@ -19761,6 +20941,12 @@
       "real_com_aux": 25464.54,
       "sm_sem_aux": 15.85,
       "sm_com_aux": 16.56
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 15498.97,
+      "ms6": 23039.56,
+      "ms3_1_real": 16882.49,
+      "ms6_real": 25096.2
     }
   },
   {
@@ -19815,6 +21001,12 @@
       "real_com_aux": 28061.01,
       "sm_sem_aux": 16.34,
       "sm_com_aux": 17.0
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 15498.97,
+      "ms6": 23039.56,
+      "ms3_1_real": 16855.53,
+      "ms6_real": 25056.11
     }
   },
   {
@@ -19869,6 +21061,12 @@
       "real_com_aux": 27698.15,
       "sm_sem_aux": 16.34,
       "sm_com_aux": 17.0
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 15498.97,
+      "ms6": 23039.56,
+      "ms3_1_real": 16637.56,
+      "ms6_real": 24732.11
     }
   },
   {
@@ -19923,6 +21121,12 @@
       "real_com_aux": 27543.89,
       "sm_sem_aux": 16.34,
       "sm_com_aux": 17.0
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 15498.97,
+      "ms6": 23039.56,
+      "ms3_1_real": 16544.91,
+      "ms6_real": 24594.37
     }
   },
   {
@@ -19977,6 +21181,12 @@
       "real_com_aux": 27425.94,
       "sm_sem_aux": 16.34,
       "sm_com_aux": 17.0
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 15498.97,
+      "ms6": 23039.56,
+      "ms3_1_real": 16474.06,
+      "ms6_real": 24489.05
     }
   },
   {
@@ -20031,6 +21241,12 @@
       "real_com_aux": 27354.82,
       "sm_sem_aux": 16.34,
       "sm_com_aux": 17.0
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 16353.01,
+      "ms6": 24309.11,
+      "ms3_1_real": 17336.75,
+      "ms6_real": 25771.46
     }
   },
   {
@@ -20085,6 +21301,12 @@
       "real_com_aux": 27289.32,
       "sm_sem_aux": 16.34,
       "sm_com_aux": 17.0
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 16353.01,
+      "ms6": 24309.11,
+      "ms3_1_real": 17295.24,
+      "ms6_real": 25709.76
     }
   },
   {
@@ -20139,6 +21361,12 @@
       "real_com_aux": 27218.57,
       "sm_sem_aux": 16.34,
       "sm_com_aux": 17.0
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 16353.01,
+      "ms6": 24309.11,
+      "ms3_1_real": 17250.4,
+      "ms6_real": 25643.1
     }
   },
   {
@@ -20193,6 +21421,12 @@
       "real_com_aux": 27248.56,
       "sm_sem_aux": 16.34,
       "sm_com_aux": 17.0
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 16353.01,
+      "ms6": 24309.11,
+      "ms3_1_real": 17269.41,
+      "ms6_real": 25671.35
     }
   },
   {
@@ -20247,6 +21481,12 @@
       "real_com_aux": 27118.41,
       "sm_sem_aux": 16.34,
       "sm_com_aux": 17.0
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 16353.01,
+      "ms6": 24309.11,
+      "ms3_1_real": 17186.92,
+      "ms6_real": 25548.74
     }
   },
   {
@@ -20301,6 +21541,12 @@
       "real_com_aux": 27094.03,
       "sm_sem_aux": 16.34,
       "sm_com_aux": 17.0
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 16353.01,
+      "ms6": 24309.11,
+      "ms3_1_real": 17171.47,
+      "ms6_real": 25525.77
     }
   },
   {
@@ -20355,6 +21601,12 @@
       "real_com_aux": 27045.34,
       "sm_sem_aux": 16.34,
       "sm_com_aux": 17.0
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 16353.01,
+      "ms6": 24309.11,
+      "ms3_1_real": 17140.62,
+      "ms6_real": 25479.9
     }
   },
   {
@@ -20409,6 +21661,12 @@
       "real_com_aux": 27139.22,
       "sm_sem_aux": 16.34,
       "sm_com_aux": 17.11
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 16353.01,
+      "ms6": 24309.11,
+      "ms3_1_real": 17084.24,
+      "ms6_real": 25396.1
     }
   },
   {
@@ -20463,6 +21721,12 @@
       "real_com_aux": 27049.95,
       "sm_sem_aux": 15.3,
       "sm_com_aux": 16.03
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 16353.01,
+      "ms6": 24309.11,
+      "ms3_1_real": 17028.05,
+      "ms6_real": 25312.57
     }
   },
   {
@@ -20517,6 +21781,12 @@
       "real_com_aux": 26861.94,
       "sm_sem_aux": 15.3,
       "sm_com_aux": 16.03
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 16353.01,
+      "ms6": 24309.11,
+      "ms3_1_real": 16909.69,
+      "ms6_real": 25136.63
     }
   },
   {
@@ -20571,6 +21841,12 @@
       "real_com_aux": 26627.62,
       "sm_sem_aux": 15.3,
       "sm_com_aux": 16.03
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 16353.01,
+      "ms6": 24309.11,
+      "ms3_1_real": 16762.19,
+      "ms6_real": 24917.36
     }
   },
   {
@@ -20625,6 +21901,12 @@
       "real_com_aux": 28019.62,
       "sm_sem_aux": 16.24,
       "sm_com_aux": 16.98
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 16353.01,
+      "ms6": 24309.11,
+      "ms3_1_real": 16650.62,
+      "ms6_real": 24751.51
     }
   },
   {
@@ -20679,6 +21961,12 @@
       "real_com_aux": 27858.03,
       "sm_sem_aux": 16.24,
       "sm_com_aux": 16.98
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 16994.01,
+      "ms6": 25261.98,
+      "ms3_1_real": 17203.49,
+      "ms6_real": 25573.38
     }
   },
   {
@@ -20733,6 +22021,12 @@
       "real_com_aux": 27813.55,
       "sm_sem_aux": 16.24,
       "sm_com_aux": 16.98
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 16994.01,
+      "ms6": 25261.98,
+      "ms3_1_real": 17176.02,
+      "ms6_real": 25532.55
     }
   },
   {
@@ -20787,6 +22081,12 @@
       "real_com_aux": 27794.08,
       "sm_sem_aux": 16.24,
       "sm_com_aux": 16.98
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 16994.01,
+      "ms6": 25261.98,
+      "ms3_1_real": 17164.0,
+      "ms6_real": 25514.67
     }
   },
   {
@@ -20841,6 +22141,12 @@
       "real_com_aux": 27883.29,
       "sm_sem_aux": 16.24,
       "sm_com_aux": 16.98
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 16994.01,
+      "ms6": 25261.98,
+      "ms3_1_real": 17219.09,
+      "ms6_real": 25596.57
     }
   },
   {
@@ -20895,6 +22201,12 @@
       "real_com_aux": 27656.51,
       "sm_sem_aux": 16.24,
       "sm_com_aux": 16.98
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 16994.01,
+      "ms6": 25261.98,
+      "ms3_1_real": 17079.05,
+      "ms6_real": 25388.39
     }
   },
   {
@@ -20949,6 +22261,12 @@
       "real_com_aux": 27617.86,
       "sm_sem_aux": 16.24,
       "sm_com_aux": 16.98
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 16994.01,
+      "ms6": 25261.98,
+      "ms3_1_real": 17055.18,
+      "ms6_real": 25352.91
     }
   },
   {
@@ -21003,6 +22321,12 @@
       "real_com_aux": 27518.81,
       "sm_sem_aux": 16.24,
       "sm_com_aux": 16.98
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 16994.01,
+      "ms6": 25261.98,
+      "ms3_1_real": 16994.01,
+      "ms6_real": 25261.98
     }
   },
   {
@@ -21057,6 +22381,12 @@
       "real_com_aux": 27518.81,
       "sm_sem_aux": 16.24,
       "sm_com_aux": 16.98
+    },
+    "paulistas_rdidp": {
+      "ms3_1": 16994.01,
+      "ms6": 25261.98,
+      "ms3_1_real": 16994.01,
+      "ms6_real": 25261.98
     }
   }
 ]

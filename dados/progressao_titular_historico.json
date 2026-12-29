@@ -6,9 +6,9 @@
     "ingresso_doutor": "Adjunto 1 (após concurso)",
     "classes": "Auxiliar (1-4) -> Assistente (1-4) -> Adjunto (1-4) | Titular (concurso)",
     "promocao_para_titular": false,
-    "tempo_minimo_anos": null,
+    "tempo_minimo_anos": 8,
     "tempo_teto_carreira_anos": 6,
-    "detalhes": "Não havia promoção na carreira até Professor Titular; o acesso a Titular exigia novo concurso público específico (Art. 12, § 2º). Por progressão, o Doutor chegava apenas a Adjunto 4 em 6 anos (3 interstícios de 2 anos)."
+    "detalhes": "Não havia promoção na carreira até Titular (exigia concurso específico, Art. 12, § 2º). O Doutor chegava a Adjunto 4 em 6 anos (3x2 anos); considerando +2 anos após o nível máximo anterior, estima-se 8 anos até Titular."
   },
   {
     "periodo": "2006–2012",
@@ -17,9 +17,9 @@
     "ingresso_doutor": "Adjunto 1 (após concurso)",
     "classes": "Auxiliar -> Assistente -> Adjunto (1-4) -> Associado (1-4) | Titular (concurso)",
     "promocao_para_titular": false,
-    "tempo_minimo_anos": null,
+    "tempo_minimo_anos": 16,
     "tempo_teto_carreira_anos": 14,
-    "detalhes": "Criou a classe de Professor Associado (1-4), estendendo a progressão na carreira até Associado 4 em 14 anos (6 anos em Adjunto + 2 anos para Associado 1 + 6 anos até Associado 4). Titular continuava exigindo concurso público."
+    "detalhes": "Criou a classe Associado (1-4), estendendo a progressão até Associado 4 em 14 anos (6 anos em Adjunto + 2 anos para Associado 1 + 6 anos até Associado 4). Com +2 anos após o nível máximo anterior para concurso de Titular: 16 anos."
   },
   {
     "periodo": "2013–2024",

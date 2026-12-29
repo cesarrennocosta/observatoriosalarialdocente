@@ -334,5 +334,107 @@
     "categoria": "04_tabelas_e_indices_economicos",
     "caminho_relativo": "documentos/04_tabelas_e_indices_economicos/IBGE_SIDRA_IPCA_1994_2026.json",
     "tamanho_bytes": 118404
+  },
+  {
+    "arquivo": "USP_DRH_tabelas_docentes.html",
+    "categoria": "05_universidades_paulistas_cruesp",
+    "caminho_relativo": "documentos/05_universidades_paulistas_cruesp/USP_DRH_tabelas_docentes.html",
+    "tamanho_bytes": 81701
+  },
+  {
+    "arquivo": "USP_Tabela-Vencimentos-Docentes-03-2022.pdf",
+    "categoria": "05_universidades_paulistas_cruesp",
+    "caminho_relativo": "documentos/05_universidades_paulistas_cruesp/USP_Tabela-Vencimentos-Docentes-03-2022.pdf",
+    "tamanho_bytes": 110336
+  },
+  {
+    "arquivo": "USP_Tabela-Vencimentos-Docentes-05-2018.pdf",
+    "categoria": "05_universidades_paulistas_cruesp",
+    "caminho_relativo": "documentos/05_universidades_paulistas_cruesp/USP_Tabela-Vencimentos-Docentes-05-2018.pdf",
+    "tamanho_bytes": 109431
+  },
+  {
+    "arquivo": "USP_Tabela-Vencimentos-Docentes-05-2019.pdf",
+    "categoria": "05_universidades_paulistas_cruesp",
+    "caminho_relativo": "documentos/05_universidades_paulistas_cruesp/USP_Tabela-Vencimentos-Docentes-05-2019.pdf",
+    "tamanho_bytes": 109299
+  },
+  {
+    "arquivo": "USP_Tabela-Vencimentos-Docentes-05-2023.pdf",
+    "categoria": "05_universidades_paulistas_cruesp",
+    "caminho_relativo": "documentos/05_universidades_paulistas_cruesp/USP_Tabela-Vencimentos-Docentes-05-2023.pdf",
+    "tamanho_bytes": 55176
+  },
+  {
+    "arquivo": "USP_Tabela-Vencimentos-Docentes-05-2024.pdf",
+    "categoria": "05_universidades_paulistas_cruesp",
+    "caminho_relativo": "documentos/05_universidades_paulistas_cruesp/USP_Tabela-Vencimentos-Docentes-05-2024.pdf",
+    "tamanho_bytes": 54993
+  },
+  {
+    "arquivo": "USP_Tabela-Vencimentos-Docentes-05-2025.pdf",
+    "categoria": "05_universidades_paulistas_cruesp",
+    "caminho_relativo": "documentos/05_universidades_paulistas_cruesp/USP_Tabela-Vencimentos-Docentes-05-2025.pdf",
+    "tamanho_bytes": 71607
+  },
+  {
+    "arquivo": "USP_Tabela-Vencimentos-Docentes-05-2026.pdf",
+    "categoria": "05_universidades_paulistas_cruesp",
+    "caminho_relativo": "documentos/05_universidades_paulistas_cruesp/USP_Tabela-Vencimentos-Docentes-05-2026.pdf",
+    "tamanho_bytes": 170203
+  },
+  {
+    "arquivo": "USP_tabsaldoc01_2013.pdf",
+    "categoria": "05_universidades_paulistas_cruesp",
+    "caminho_relativo": "documentos/05_universidades_paulistas_cruesp/USP_tabsaldoc01_2013.pdf",
+    "tamanho_bytes": 17853
+  },
+  {
+    "arquivo": "USP_tabsaldoc05_2011.pdf",
+    "categoria": "05_universidades_paulistas_cruesp",
+    "caminho_relativo": "documentos/05_universidades_paulistas_cruesp/USP_tabsaldoc05_2011.pdf",
+    "tamanho_bytes": 15759
+  },
+  {
+    "arquivo": "USP_tabsaldoc05_2012.pdf",
+    "categoria": "05_universidades_paulistas_cruesp",
+    "caminho_relativo": "documentos/05_universidades_paulistas_cruesp/USP_tabsaldoc05_2012.pdf",
+    "tamanho_bytes": 17911
+  },
+  {
+    "arquivo": "USP_tabsaldoc05_2013.pdf",
+    "categoria": "05_universidades_paulistas_cruesp",
+    "caminho_relativo": "documentos/05_universidades_paulistas_cruesp/USP_tabsaldoc05_2013.pdf",
+    "tamanho_bytes": 17831
+  },
+  {
+    "arquivo": "USP_tabsaldoc05_2015.pdf",
+    "categoria": "05_universidades_paulistas_cruesp",
+    "caminho_relativo": "documentos/05_universidades_paulistas_cruesp/USP_tabsaldoc05_2015.pdf",
+    "tamanho_bytes": 17930
+  },
+  {
+    "arquivo": "USP_tabsaldoc05_2016.pdf",
+    "categoria": "05_universidades_paulistas_cruesp",
+    "caminho_relativo": "documentos/05_universidades_paulistas_cruesp/USP_tabsaldoc05_2016.pdf",
+    "tamanho_bytes": 162348
+  },
+  {
+    "arquivo": "USP_tabsaldoc09_2014.pdf",
+    "categoria": "05_universidades_paulistas_cruesp",
+    "caminho_relativo": "documentos/05_universidades_paulistas_cruesp/USP_tabsaldoc09_2014.pdf",
+    "tamanho_bytes": 17790
+  },
+  {
+    "arquivo": "USP_tabsaldoc10_2015.pdf",
+    "categoria": "05_universidades_paulistas_cruesp",
+    "caminho_relativo": "documentos/05_universidades_paulistas_cruesp/USP_tabsaldoc10_2015.pdf",
+    "tamanho_bytes": 17884
+  },
+  {
+    "arquivo": "USP_tabsaldoc12_2014.pdf",
+    "categoria": "05_universidades_paulistas_cruesp",
+    "caminho_relativo": "documentos/05_universidades_paulistas_cruesp/USP_tabsaldoc12_2014.pdf",
+    "tamanho_bytes": 17892
   }
 ]

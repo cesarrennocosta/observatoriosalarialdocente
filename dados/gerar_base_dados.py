@@ -293,6 +293,7 @@ MARCOS_MAGISTERIO_DE = [
 
 
 # Marcos de Progressão na Carreira e Tempo Mínimo até Professor Titular (Doutor)
+# Regra: quando Titular exigia concurso público (1994-2012), considera-se o teto por progressão + 2 anos.
 MARCOS_PROGRESSAO_TITULAR = [
     {
         "periodo": "1994–2006",
@@ -301,9 +302,9 @@ MARCOS_PROGRESSAO_TITULAR = [
         "ingresso_doutor": "Adjunto 1 (após concurso)",
         "classes": "Auxiliar (1-4) -> Assistente (1-4) -> Adjunto (1-4) | Titular (concurso)",
         "promocao_para_titular": False,
-        "tempo_minimo_anos": None,
+        "tempo_minimo_anos": 8,
         "tempo_teto_carreira_anos": 6,
-        "detalhes": "Não havia promoção na carreira até Professor Titular; o acesso a Titular exigia novo concurso público específico (Art. 12, § 2º). Por progressão, o Doutor chegava apenas a Adjunto 4 em 6 anos (3 interstícios de 2 anos).",
+        "detalhes": "Não havia promoção na carreira até Titular (exigia concurso específico, Art. 12, § 2º). O Doutor chegava a Adjunto 4 em 6 anos (3x2 anos); considerando +2 anos após o nível máximo anterior, estima-se 8 anos até Titular.",
     },
     {
         "periodo": "2006–2012",
@@ -312,9 +313,9 @@ MARCOS_PROGRESSAO_TITULAR = [
         "ingresso_doutor": "Adjunto 1 (após concurso)",
         "classes": "Auxiliar -> Assistente -> Adjunto (1-4) -> Associado (1-4) | Titular (concurso)",
         "promocao_para_titular": False,
-        "tempo_minimo_anos": None,
+        "tempo_minimo_anos": 16,
         "tempo_teto_carreira_anos": 14,
-        "detalhes": "Criou a classe de Professor Associado (1-4), estendendo a progressão na carreira até Associado 4 em 14 anos (6 anos em Adjunto + 2 anos para Associado 1 + 6 anos até Associado 4). Titular continuava exigindo concurso público.",
+        "detalhes": "Criou a classe Associado (1-4), estendendo a progressão até Associado 4 em 14 anos (6 anos em Adjunto + 2 anos para Associado 1 + 6 anos até Associado 4). Com +2 anos após o nível máximo anterior para concurso de Titular: 16 anos.",
     },
     {
         "periodo": "2013–2024",
@@ -338,6 +339,28 @@ MARCOS_PROGRESSAO_TITULAR = [
         "tempo_teto_carreira_anos": 19,
         "detalhes": "Unificou as 5 classes em 4 (A, B, C, D) e revogou a aceleração do Art. 13. O Doutor ingressa na Classe A (estágio probatório de 36 meses = 3 anos), promove-se a Adjunto B1 (8 anos nos 4 níveis) e Associado C1 (8 anos nos 4 níveis) até Titular D = 19 anos de forma linear.",
     },
+]
+
+
+# Marcos Salariais das Universidades Estaduais Paulistas (USP / CRUESP - Regime RDIDP)
+# Extraídos diretamente dos PDFs oficiais de Tabelas de Vencimentos Docentes da DRH/USP (2011-2026).
+MARCOS_PAULISTAS_CRUESP = [
+    {"vigencia": "2011-05", "ms3_1": 7940.16,  "ms6": 11802.81, "fonte": "USP_tabsaldoc05_2011.pdf (MS-6 oficial; MS-3.1 proporcional)"},
+    {"vigencia": "2012-05", "ms3_1": 8715.12,  "ms6": 12527.42, "fonte": "USP_tabsaldoc05_2012.pdf"},
+    {"vigencia": "2013-01", "ms3_1": 8715.12,  "ms6": 12955.23, "fonte": "USP_tabsaldoc01_2013.pdf"},
+    {"vigencia": "2013-05", "ms3_1": 9184.94,  "ms6": 13653.62, "fonte": "USP_tabsaldoc05_2013.pdf"},
+    {"vigencia": "2014-09", "ms3_1": 9420.91,  "ms6": 14004.40, "fonte": "USP_tabsaldoc09_2014.pdf"},
+    {"vigencia": "2014-12", "ms3_1": 9663.03,  "ms6": 14364.32, "fonte": "USP_tabsaldoc12_2014.pdf"},
+    {"vigencia": "2015-05", "ms3_1": 10049.62, "ms6": 14938.99, "fonte": "USP_tabsaldoc05_2015.pdf"},
+    {"vigencia": "2015-10", "ms3_1": 10360.07, "ms6": 15400.48, "fonte": "USP_tabsaldoc10_2015.pdf"},
+    {"vigencia": "2016-05", "ms3_1": 10670.76, "ms6": 15862.33, "fonte": "USP_tabsaldoc05_2016.pdf"},
+    {"vigencia": "2018-05", "ms3_1": 10830.94, "ms6": 16100.43, "fonte": "USP_Tabela-Vencimentos-Docentes-05-2018.pdf"},
+    {"vigencia": "2019-05", "ms3_1": 11069.17, "ms6": 16454.57, "fonte": "USP_Tabela-Vencimentos-Docentes-05-2019.pdf"},
+    {"vigencia": "2022-03", "ms3_1": 13357.25, "ms6": 19855.85, "fonte": "USP_Tabela-Vencimentos-Docentes-03-2022.pdf"},
+    {"vigencia": "2023-05", "ms3_1": 14761.02, "ms6": 21942.59, "fonte": "USP_Tabela-Vencimentos-Docentes-05-2023.pdf"},
+    {"vigencia": "2024-05", "ms3_1": 15498.97, "ms6": 23039.56, "fonte": "USP_Tabela-Vencimentos-Docentes-05-2024.pdf"},
+    {"vigencia": "2025-05", "ms3_1": 16353.01, "ms6": 24309.11, "fonte": "USP_Tabela-Vencimentos-Docentes-05-2025.pdf"},
+    {"vigencia": "2026-05", "ms3_1": 16994.01, "ms6": 25261.98, "fonte": "USP_Tabela-Vencimentos-Docentes-05-2026.pdf"},
 ]
 
 
@@ -400,6 +423,14 @@ def main():
         for p in MARCOS_PROGRESSAO_TITULAR:
             w.writerow([p["periodo"], p["vigencia_inicio"], p["norma"], p["ingresso_doutor"], p["promocao_para_titular"], p["tempo_minimo_anos"] or "", p["tempo_teto_carreira_anos"], p["detalhes"]])
 
+    with open(DADOS_DIR / "paulistas_cruesp_marcos.json", "w", encoding="utf-8") as f:
+        json.dump(MARCOS_PAULISTAS_CRUESP, f, ensure_ascii=False, indent=2)
+    with open(DADOS_DIR / "paulistas_cruesp_marcos.csv", "w", newline="", encoding="utf-8") as f:
+        w = csv.writer(f)
+        w.writerow(["vigencia", "ms3_1_rdidp_brl", "ms6_rdidp_brl", "fonte"])
+        for p in MARCOS_PAULISTAS_CRUESP:
+            w.writerow([p["vigencia"], f"{p['ms3_1']:.2f}", f"{p['ms6']:.2f}", p["fonte"]])
+
     # 5. Gerar Série Mensal Unificada (390 meses)
     serie_mensal = []
     for mes in meses:
@@ -448,6 +479,16 @@ def main():
             "iniciante_grad": calc("iniciante_grad"),
             "iniciante_doutor": calc("iniciante_doutor"),
             "titular_doutor": calc("titular_doutor"),
+            "paulistas_rdidp": (
+                {
+                    "ms3_1": lookup_marco(MARCOS_PAULISTAS_CRUESP, mes)["ms3_1"],
+                    "ms6": lookup_marco(MARCOS_PAULISTAS_CRUESP, mes)["ms6"],
+                    "ms3_1_real": round(lookup_marco(MARCOS_PAULISTAS_CRUESP, mes)["ms3_1"] * fator, 2),
+                    "ms6_real": round(lookup_marco(MARCOS_PAULISTAS_CRUESP, mes)["ms6"] * fator, 2),
+                }
+                if mes >= "2011-05"
+                else None
+            ),
         }
         serie_mensal.append(row)
 

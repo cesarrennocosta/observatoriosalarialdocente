@@ -23,6 +23,8 @@ def main():
         mag_marcos = json.load(f)
     with open(DADOS_DIR / "progressao_titular_historico.json", encoding="utf-8") as f:
         prog_titular = json.load(f)
+    with open(DADOS_DIR / "paulistas_cruesp_marcos.json", encoding="utf-8") as f:
+        paulistas_marcos = json.load(f)
     with open(DADOS_DIR / "catalogo_documentos.json", encoding="utf-8") as f:
         catalogo = json.load(f)
 
@@ -33,6 +35,7 @@ def main():
         "bolsas_marcos": bolsas_marcos,
         "mag_marcos": mag_marcos,
         "prog_titular": prog_titular,
+        "paulistas_marcos": paulistas_marcos,
         "total_docs": len(catalogo),
     }
     data_json = json.dumps(payload, ensure_ascii=False)
@@ -169,17 +172,23 @@ def main():
         <h2>Tempo Mínimo na Carreira (Doutor): Teto por Progressão vs. Acesso a Titular (Anos)</h2>
         <div class="chart-box"><canvas id="chartTitular"></canvas></div>
       </div>
+      <div class="card">
+        <h2>Federal (DE) vs. Estaduais Paulistas (USP/CRUESP - RDIDP) em R$ Reais (2011–2026)</h2>
+        <div class="chart-box"><canvas id="chartPaulistas"></canvas></div>
+      </div>
     </section>
 
     <section class="card">
       <h2>Marcos Normativos e Séries Históricas</h2>
       <div class="tabs">
         <button class="tab active" onclick="showTab('tabMag', this)">Magistério Superior (1994–2026)</button>
+        <button class="tab" onclick="showTab('tabPaul', this)">Estaduais Paulistas (USP/CRUESP)</button>
         <button class="tab" onclick="showTab('tabTit', this)">Tempo até Titular</button>
         <button class="tab" onclick="showTab('tabAux', this)">Auxílio-Alimentação Federal</button>
         <button class="tab" onclick="showTab('tabBol', this)">Bolsas CAPES &amp; CNPq</button>
       </div>
       <div id="tabMag"></div>
+      <div id="tabPaul" class="hidden"></div>
       <div id="tabTit" class="hidden"></div>
       <div id="tabAux" class="hidden"></div>
       <div id="tabBol" class="hidden"></div>
@@ -205,7 +214,7 @@ def main():
     }}
 
     function showTab(id, btn) {{
-      ['tabMag', 'tabTit', 'tabAux', 'tabBol'].forEach(t => document.getElementById(t).classList.add('hidden'));
+      ['tabMag', 'tabPaul', 'tabTit', 'tabAux', 'tabBol'].forEach(t => document.getElementById(t).classList.add('hidden'));
       document.getElementById(id).classList.remove('hidden');
       document.querySelectorAll('.tab').forEach(b => b.classList.remove('active'));
       btn.classList.add('active');
@@ -223,11 +232,19 @@ def main():
       h1 += '</tbody></table>';
       document.getElementById('tabMag').innerHTML = h1;
 
+      // Estaduais Paulistas
+      let hp = '<table><thead><tr><th>Vigência</th><th>MS-3.1 (Doutor I - RDIDP)</th><th>MS-6 (Titular - RDIDP)</th><th>Documento Oficial (DRH/USP)</th></tr></thead><tbody>';
+      DATA.paulistas_marcos.forEach(p => {{
+        hp += `<tr><td>${{p.vigencia}}</td><td>${{fmtBRL(p.ms3_1)}}</td><td>${{fmtBRL(p.ms6)}}</td><td>${{p.fonte}}</td></tr>`;
+      }});
+      hp += '</tbody></table>';
+      document.getElementById('tabPaul').innerHTML = hp;
+
       // Tempo até Titular
-      let ht = '<table><thead><tr><th>Período</th><th>Norma</th><th>Ingresso (Doutor)</th><th>Promoção a Titular</th><th>Tempo Mínimo</th><th>Detalhamento</th></tr></thead><tbody>';
+      let ht = '<table><thead><tr><th>Período</th><th>Norma</th><th>Ingresso (Doutor)</th><th>Promoção a Titular</th><th>Tempo até Titular</th><th>Detalhamento</th></tr></thead><tbody>';
       DATA.prog_titular.forEach(p => {{
-        const tempo = p.promocao_para_titular ? `${{p.tempo_minimo_anos}} anos` : `Só via concurso (teto ${'{'}p.tempo_teto_carreira_anos{'}'} anos)`;
-        ht += `<tr><td>${{p.periodo}}</td><td>${{p.norma}}</td><td>${{p.ingresso_doutor}}</td><td>${{p.promocao_para_titular ? 'Sim' : 'Não'}}</td><td>${{tempo}}</td><td>${{p.detalhes}}</td></tr>`;
+        const tempo = p.promocao_para_titular ? `${{p.tempo_minimo_anos}} anos` : `${{p.tempo_minimo_anos}} anos (teto ${{p.tempo_teto_carreira_anos}} + 2 anos concurso)`;
+        ht += `<tr><td>${{p.periodo}}</td><td>${{p.norma}}</td><td>${{p.ingresso_doutor}}</td><td>${{p.promocao_para_titular ? 'Sim' : 'Não (concurso)'}}</td><td>${{tempo}}</td><td>${{p.detalhes}}</td></tr>`;
       }});
       ht += '</tbody></table>';
       document.getElementById('tabTit').innerHTML = ht;
@@ -378,10 +395,25 @@ def main():
               backgroundColor: '#38bdf8'
             }},
             {{
-              label: 'Tempo Mínimo até Titular por Promoção (anos)',
-              data: DATA.prog_titular.map(p => p.tempo_minimo_anos || 0),
+              label: 'Tempo até Titular (anos, incl. +2 anos p/ concurso quando aplicável)',
+              data: DATA.prog_titular.map(p => p.tempo_minimo_anos),
               backgroundColor: '#34d399'
             }}
+          ]
+        }},
+        options: commonOpts
+      }});
+
+      const rowsSP = DATA.serie.filter(r => r.paulistas_rdidp !== null);
+      charts.paulistas = new Chart(document.getElementById('chartPaulistas'), {{
+        type: 'line',
+        data: {{
+          labels: rowsSP.map(r => r.mes),
+          datasets: [
+            {{ label: 'Federal Titular DE (Real)', data: rowsSP.map(r => r.titular_doutor.real_sem_aux), borderColor: '#38bdf8', borderWidth: 2, pointRadius: 0 }},
+            {{ label: 'USP/CRUESP MS-6 Titular (Real)', data: rowsSP.map(r => r.paulistas_rdidp.ms6_real), borderColor: '#a78bfa', borderWidth: 2, pointRadius: 0 }},
+            {{ label: 'Federal Iniciante Doutor DE (Real)', data: rowsSP.map(r => r.iniciante_doutor.real_sem_aux), borderColor: '#fbbf24', borderWidth: 2, pointRadius: 0 }},
+            {{ label: 'USP/CRUESP MS-3.1 Doutor I (Real)', data: rowsSP.map(r => r.paulistas_rdidp.ms3_1_real), borderColor: '#34d399', borderWidth: 2, pointRadius: 0 }}
           ]
         }},
         options: commonOpts

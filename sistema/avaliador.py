@@ -127,8 +127,20 @@ def imprimir_relatorio(res: dict) -> None:
     print("-" * 78)
     print("TRAJETÓRIA E TEMPO MÍNIMO ATÉ PROFESSOR TITULAR (DOUTOR):")
     for p in res.get("progressao_ate_titular", []):
-        tempo = f"{p['tempo_minimo_anos']} anos (promoção na carreira)" if p["promocao_para_titular"] else f"Sem promoção (teto por progressão: {p['tempo_teto_carreira_anos']} anos; Titular só via concurso)"
+        if p["promocao_para_titular"]:
+            tempo = f"{p['tempo_minimo_anos']} anos (promoção na carreira)"
+        else:
+            tempo = f"{p['tempo_minimo_anos']} anos (teto {p['tempo_teto_carreira_anos']} anos + 2 anos p/ concurso de Titular)"
         print(f"  {p['periodo']} | {p['norma']} -> {tempo}")
+    sp = [r for r in carregar_serie() if r.get("paulistas_rdidp") is not None]
+    if sp:
+        s0, s1 = sp[0], sp[-1]
+        v_ms3 = (s1["paulistas_rdidp"]["ms3_1_real"] / s0["paulistas_rdidp"]["ms3_1_real"] - 1) * 100
+        v_ms6 = (s1["paulistas_rdidp"]["ms6_real"] / s0["paulistas_rdidp"]["ms6_real"] - 1) * 100
+        print("-" * 78)
+        print(f"ESTADUAIS PAULISTAS (USP/CRUESP - RDIDP, {s0['mes']} a {s1['mes']}):")
+        print(f"  MS-3.1 (Doutor I) : {fmt_brl(s0['paulistas_rdidp']['ms3_1'])} -> {fmt_brl(s1['paulistas_rdidp']['ms3_1'])} | Real: {fmt_brl(s0['paulistas_rdidp']['ms3_1_real'])} -> {fmt_brl(s1['paulistas_rdidp']['ms3_1_real'])} ({v_ms3:+.2f}%)")
+        print(f"  MS-6   (Titular)  : {fmt_brl(s0['paulistas_rdidp']['ms6'])} -> {fmt_brl(s1['paulistas_rdidp']['ms6'])} | Real: {fmt_brl(s0['paulistas_rdidp']['ms6_real'])} -> {fmt_brl(s1['paulistas_rdidp']['ms6_real'])} ({v_ms6:+.2f}%)")
     print("=" * 78)
 
 
