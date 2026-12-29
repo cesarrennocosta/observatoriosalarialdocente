@@ -215,6 +215,18 @@ def main():
           <input type="checkbox" id="incluirAux" checked />
           Incluir Auxílio-Alimentação (Docentes Federais)
         </label>
+        <label>
+          Quinquênios Juiz Titular (5% / 5 anos, máx. 35%)
+          <select id="quinquenioJuiz" style="background:#0f172a;color:#f1f5f9;border:1px solid #334155;border-radius:6px;padding:6px 10px;font-size:0.88rem;">
+            <option value="0">0% (sem ATS)</option>
+            <option value="0.10">10% (10 anos)</option>
+            <option value="0.15">15% (15 anos)</option>
+            <option value="0.20">20% (20 anos)</option>
+            <option value="0.25">25% (25 anos)</option>
+            <option value="0.30">30% (30 anos)</option>
+            <option value="0.35" selected>35% (máx. 35+ anos, até teto STF)</option>
+          </select>
+        </label>
       </div>
     </section>
 
@@ -336,6 +348,7 @@ def main():
       const ini = document.getElementById('mesInicio').value;
       const fim = document.getElementById('mesFim').value;
       const incAux = document.getElementById('incluirAux').checked;
+      const pctQuinq = parseFloat(document.getElementById('quinquenioJuiz').value);
       const rows = DATA.serie.filter(r => r.mes >= ini && r.mes <= fim);
       if (rows.length < 2) return;
 
@@ -402,7 +415,13 @@ def main():
           datasets: [
             {{ label: 'Teto Constitucional (STF)', data: rows.map(r => modoReal ? r.outras.teto_stf_real : r.outras.teto_stf_nom), borderColor: '#f87171', borderDash: [6, 4], borderWidth: 2, pointRadius: 0 }},
             {{ label: 'Deputados Fed. / Senadores', data: rows.map(r => modoReal ? r.outras.parlamentares_real : r.outras.parlamentares_nom), borderColor: '#fb923c', borderDash: [3, 3], borderWidth: 1.8, pointRadius: 0 }},
-            {{ label: 'Juiz Fed. Titular / Procurador MPF', data: rows.map(r => modoReal ? r.outras.juiz_proc_real : r.outras.juiz_proc_nom), borderColor: '#ec4899', borderWidth: 2.2, pointRadius: 0 }},
+            {{ label: `Juiz Fed. Titular (+${{Math.round(pctQuinq*100)}}% ATS, até teto) / Proc. MPF`, data: rows.map(r => {{
+              const base = modoReal ? r.outras.juiz_proc_real : r.outras.juiz_proc_nom;
+              const teto = modoReal ? r.outras.teto_stf_real : r.outras.teto_stf_nom;
+              if (base == null) return null;
+              const comAts = base * (1 + pctQuinq);
+              return teto ? Math.min(comAts, teto) : comAts;
+            }}), borderColor: '#ec4899', borderWidth: 2.2, pointRadius: 0 }},
             {{ label: 'Juiz Fed. Substituto (Ingresso)', data: rows.map(r => modoReal ? r.outras.juiz_subst_real : r.outras.juiz_subst_nom), borderColor: '#14b8a6', borderDash: [5, 3], borderWidth: 2, pointRadius: 0 }},
             {{ label: 'Auditor-Fiscal RFB (Inicial)', data: rows.map(r => modoReal ? r.outras.auditor_inic_real : r.outras.auditor_inic_nom), borderColor: '#c084fc', borderWidth: 1.8, pointRadius: 0 }},
             {{ label: 'Docente Federal Titular (DE)', data: rows.map(r => r.titular_doutor[k]), borderColor: '#38bdf8', borderWidth: 3, pointRadius: 0 }},
@@ -444,7 +463,7 @@ def main():
       }});
     }}
 
-    ['mesInicio', 'mesFim', 'incluirAux'].forEach(id => document.getElementById(id).addEventListener('change', update));
+    ['mesInicio', 'mesFim', 'incluirAux', 'quinquenioJuiz'].forEach(id => document.getElementById(id).addEventListener('change', update));
     renderTables();
     update();
   </script>
