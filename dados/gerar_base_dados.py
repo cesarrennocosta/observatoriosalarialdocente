@@ -364,6 +364,92 @@ MARCOS_PAULISTAS_CRUESP = [
 ]
 
 
+# Teto do RGPS (INSS) de 2013 a 2026 (Portarias Interministeriais MPS/MF)
+TETO_RGPS_ANUAL = {
+    2013: 4159.00,
+    2014: 4390.24,
+    2015: 4663.75,
+    2016: 5189.82,
+    2017: 5531.31,
+    2018: 5645.80,
+    2019: 5839.45,
+    2020: 6101.06,
+    2021: 6433.57,
+    2022: 7087.22,
+    2023: 7507.49,
+    2024: 7786.02,
+    2025: 8157.41,
+    2026: 8475.55,
+}
+
+# Faixas oficiais de 2026 da Portaria Interministerial MPS/MF nº 13/2026 (Anexo III - RPPS União)
+FAIXAS_RPPS_2026 = [
+    (1621.00, 0.075),
+    (2902.84, 0.090),
+    (4354.27, 0.120),
+    (8475.55, 0.140),
+    (14514.30, 0.145),
+    (29028.57, 0.165),
+    (56605.73, 0.190),
+]
+
+
+def calcular_rpps_progressivo(base: float, ano: int) -> float:
+    """Calcula desconto progressivo do RPPS (EC 103/2019, vigência mar/2020+), escalando faixas pelo Teto RGPS do ano."""
+    teto_ano = TETO_RGPS_ANUAL.get(ano, 8475.55)
+    fator = teto_ano / 8475.55
+    desconto = 0.0
+    anterior = 0.0
+    for limite_2026, aliq in FAIXAS_RPPS_2026:
+        limite = round(limite_2026 * fator, 2)
+        if base <= anterior:
+            break
+        parcela = min(base, limite) - anterior
+        if parcela > 0:
+            desconto += parcela * aliq
+        anterior = limite
+    return round(desconto, 2)
+
+
+def calcular_previdencia_mes(base_contributiva: float, mes: str, aliq_funpresp: float = 0.085) -> dict:
+    """Calcula descontos previdenciários (Pré-2013 sem teto vs. Pós-2013 com teto + Funpresp-Exe)."""
+    ano = int(mes.split("-")[0])
+    teto = TETO_RGPS_ANUAL.get(ano)
+
+    # 1. Regime Integral / Pré-2013 (sem teto do INSS)
+    if mes < "2020-03":
+        desc_rpps_sem_teto = round(base_contributiva * 0.11, 2)
+    else:
+        desc_rpps_sem_teto = calcular_rpps_progressivo(base_contributiva, ano)
+
+    # 2. Regime RPC / Pós-2013 (com teto RGPS + Funpresp-Exe a partir de 2013-02)
+    if mes < "2013-02" or teto is None:
+        desc_rpps_com_teto = desc_rpps_sem_teto
+        desc_funpresp = 0.0
+        aporte_uniao_funpresp = 0.0
+    else:
+        base_teto = min(base_contributiva, teto)
+        if mes < "2020-03":
+            desc_rpps_com_teto = round(base_teto * 0.11, 2)
+        else:
+            desc_rpps_com_teto = calcular_rpps_progressivo(base_teto, ano)
+        excedente = max(0.0, base_contributiva - teto)
+        desc_funpresp = round(excedente * aliq_funpresp, 2)
+        aporte_uniao_funpresp = desc_funpresp  # Contrapartida paritária da União (até 8,5%)
+
+    total_desc_rpc = round(desc_rpps_com_teto + desc_funpresp, 2)
+    return {
+        "teto_rgps": teto,
+        "rpps_sem_teto": desc_rpps_sem_teto,
+        "aliq_efetiva_sem_teto_pct": round(desc_rpps_sem_teto / base_contributiva * 100.0, 2) if base_contributiva else 0.0,
+        "rpps_com_teto": desc_rpps_com_teto,
+        "funpresp_servidor": desc_funpresp,
+        "funpresp_uniao_patronal": aporte_uniao_funpresp,
+        "total_desconto_rpc": total_desc_rpc,
+        "aliq_efetiva_rpc_pct": round(total_desc_rpc / base_contributiva * 100.0, 2) if base_contributiva else 0.0,
+    }
+
+
 def lookup_marco(marcos: list[dict], ym: str) -> dict:
     """Retorna o marco vigente para o mês YYYY-MM."""
     atual = marcos[0]
@@ -479,6 +565,10 @@ def main():
             "iniciante_grad": calc("iniciante_grad"),
             "iniciante_doutor": calc("iniciante_doutor"),
             "titular_doutor": calc("titular_doutor"),
+            "previdencia": {
+                "iniciante_doutor": calcular_previdencia_mes(calc("iniciante_doutor")["bruto_sem_aux"], mes),
+                "titular_doutor": calcular_previdencia_mes(calc("titular_doutor")["bruto_sem_aux"], mes),
+            },
             "paulistas_rdidp": (
                 {
                     "ms3_1": lookup_marco(MARCOS_PAULISTAS_CRUESP, mes)["ms3_1"],

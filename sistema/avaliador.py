@@ -141,6 +141,18 @@ def imprimir_relatorio(res: dict) -> None:
         print(f"ESTADUAIS PAULISTAS (USP/CRUESP - RDIDP, {s0['mes']} a {s1['mes']}):")
         print(f"  MS-3.1 (Doutor I) : {fmt_brl(s0['paulistas_rdidp']['ms3_1'])} -> {fmt_brl(s1['paulistas_rdidp']['ms3_1'])} | Real: {fmt_brl(s0['paulistas_rdidp']['ms3_1_real'])} -> {fmt_brl(s1['paulistas_rdidp']['ms3_1_real'])} ({v_ms3:+.2f}%)")
         print(f"  MS-6   (Titular)  : {fmt_brl(s0['paulistas_rdidp']['ms6'])} -> {fmt_brl(s1['paulistas_rdidp']['ms6'])} | Real: {fmt_brl(s0['paulistas_rdidp']['ms6_real'])} -> {fmt_brl(s1['paulistas_rdidp']['ms6_real'])} ({v_ms6:+.2f}%)")
+    serie = carregar_serie()
+    ult = serie[-1]
+    perf_prev = res["perfil"] if res["perfil"] in ("iniciante_doutor", "titular_doutor") else "titular_doutor"
+    pv = ult["previdencia"][perf_prev]
+    print("-" * 78)
+    print(f"PREVIDÊNCIA FEDERAL EM {ult['mes']} ({perf_prev} | Base: {fmt_brl(ult[perf_prev]['bruto_sem_aux'])} | Teto RGPS: {fmt_brl(pv['teto_rgps'])}):")
+    print(f"  Regime Pré-2013 (EC 103/19 sem teto): Desconto RPPS = {fmt_brl(pv['rpps_sem_teto'])} ({pv['aliq_efetiva_sem_teto_pct']:.2f}% efetivo)")
+    print(f"  Regime Pós-2013 (RPPS até Teto + Funpresp-Exe 8,5%):")
+    print(f"    RPPS (PSS) até Teto   : {fmt_brl(pv['rpps_com_teto'])}")
+    print(f"    Funpresp-Exe Servidor : {fmt_brl(pv['funpresp_servidor'])}")
+    print(f"    Total Descontado      : {fmt_brl(pv['total_desconto_rpc'])} ({pv['aliq_efetiva_rpc_pct']:.2f}% efetivo)")
+    print(f"    Adicional Patronal União (+8,5%): +{fmt_brl(pv['funpresp_uniao_patronal'])} (poupança total Funpresp = {fmt_brl(pv['funpresp_servidor'] + pv['funpresp_uniao_patronal'])}/mês)")
     print("=" * 78)
 
 

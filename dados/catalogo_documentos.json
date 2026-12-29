@@ -436,5 +436,29 @@
     "categoria": "05_universidades_paulistas_cruesp",
     "caminho_relativo": "documentos/05_universidades_paulistas_cruesp/USP_tabsaldoc12_2014.pdf",
     "tamanho_bytes": 17892
+  },
+  {
+    "arquivo": "EC_103_2019_ReformaPrevidencia.html",
+    "categoria": "06_previdencia_rpps_funpresp",
+    "caminho_relativo": "documentos/06_previdencia_rpps_funpresp/EC_103_2019_ReformaPrevidencia.html",
+    "tamanho_bytes": 171194
+  },
+  {
+    "arquivo": "Lei_09783_1999_PSS.html",
+    "categoria": "06_previdencia_rpps_funpresp",
+    "caminho_relativo": "documentos/06_previdencia_rpps_funpresp/Lei_09783_1999_PSS.html",
+    "tamanho_bytes": 14893
+  },
+  {
+    "arquivo": "Lei_10887_2004_RPPS.html",
+    "categoria": "06_previdencia_rpps_funpresp",
+    "caminho_relativo": "documentos/06_previdencia_rpps_funpresp/Lei_10887_2004_RPPS.html",
+    "tamanho_bytes": 117962
+  },
+  {
+    "arquivo": "Lei_12618_2012_Funpresp.html",
+    "categoria": "06_previdencia_rpps_funpresp",
+    "caminho_relativo": "documentos/06_previdencia_rpps_funpresp/Lei_12618_2012_Funpresp.html",
+    "tamanho_bytes": 119737
   }
 ]

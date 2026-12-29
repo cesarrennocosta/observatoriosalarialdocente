@@ -176,6 +176,10 @@ def main():
         <h2>Federal (DE) vs. Estaduais Paulistas (USP/CRUESP - RDIDP) em R$ Reais (2011–2026)</h2>
         <div class="chart-box"><canvas id="chartPaulistas"></canvas></div>
       </div>
+      <div class="card">
+        <h2>Descontos Previdenciários (RPPS Pré-2013 vs. RPC + Funpresp-Exe + Aporte União)</h2>
+        <div class="chart-box"><canvas id="chartPrevidencia"></canvas></div>
+      </div>
     </section>
 
     <section class="card">
@@ -414,6 +418,21 @@ def main():
             {{ label: 'USP/CRUESP MS-6 Titular (Real)', data: rowsSP.map(r => r.paulistas_rdidp.ms6_real), borderColor: '#a78bfa', borderWidth: 2, pointRadius: 0 }},
             {{ label: 'Federal Iniciante Doutor DE (Real)', data: rowsSP.map(r => r.iniciante_doutor.real_sem_aux), borderColor: '#fbbf24', borderWidth: 2, pointRadius: 0 }},
             {{ label: 'USP/CRUESP MS-3.1 Doutor I (Real)', data: rowsSP.map(r => r.paulistas_rdidp.ms3_1_real), borderColor: '#34d399', borderWidth: 2, pointRadius: 0 }}
+          ]
+        }},
+        options: commonOpts
+      }});
+
+      const pKey = (perfil === 'iniciante_grad') ? 'iniciante_doutor' : perfil;
+      const rowsPrev = rows.filter(r => r.mes >= '2013-02');
+      charts.previdencia = new Chart(document.getElementById('chartPrevidencia'), {{
+        type: 'line',
+        data: {{
+          labels: rowsPrev.map(r => r.mes),
+          datasets: [
+            {{ label: 'RPPS Sem Teto (Pré-2013 / EC 103)', data: rowsPrev.map(r => r.previdencia[pKey].rpps_sem_teto), borderColor: '#fb7185', borderWidth: 2, pointRadius: 0 }},
+            {{ label: 'RPPS + Funpresp 8,5% (Desconto Servidor)', data: rowsPrev.map(r => r.previdencia[pKey].total_desconto_rpc), borderColor: '#38bdf8', borderWidth: 2, pointRadius: 0 }},
+            {{ label: 'Adicional Patronal União (+8,5% Funpresp)', data: rowsPrev.map(r => r.previdencia[pKey].funpresp_uniao_patronal), borderColor: '#34d399', borderWidth: 2, pointRadius: 0 }}
           ]
         }},
         options: commonOpts
