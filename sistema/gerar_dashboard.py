@@ -67,6 +67,12 @@ def main():
         ("2019-01", 33689.11), ("2023-04", 35710.42), ("2024-02", 37731.80),
         ("2025-02", 39753.21),
     ])
+    juiz_substituto = build_step_series(meses, [
+        ("2005-01", 17511.94), ("2006-01", 19955.40), ("2010-02", 21766.15),
+        ("2013-01", 22854.47), ("2014-01", 23997.19), ("2015-01", 27500.17),
+        ("2019-01", 32004.65), ("2023-04", 33924.90), ("2024-02", 35845.21),
+        ("2025-02", 37765.55),
+    ])
     auditor_inic = build_step_series(meses, [
         ("2008-07", 12535.36), ("2010-07", 13600.00), ("2015-01", 15743.64),
         ("2017-01", 16220.30), ("2019-01", 21029.09), ("2023-05", 22921.71),
@@ -82,6 +88,8 @@ def main():
             "parlamentares_real": round(parlamentares[i] * f, 2) if parlamentares[i] else None,
             "juiz_proc_nom": juiz_procurador[i],
             "juiz_proc_real": round(juiz_procurador[i] * f, 2) if juiz_procurador[i] else None,
+            "juiz_subst_nom": juiz_substituto[i],
+            "juiz_subst_real": round(juiz_substituto[i] * f, 2) if juiz_substituto[i] else None,
             "auditor_inic_nom": auditor_inic[i],
             "auditor_inic_real": round(auditor_inic[i] * f, 2) if auditor_inic[i] else None,
             "sm_real": round(r["salario_minimo"] * f, 2),
@@ -395,6 +403,7 @@ def main():
             {{ label: 'Teto Constitucional (STF)', data: rows.map(r => modoReal ? r.outras.teto_stf_real : r.outras.teto_stf_nom), borderColor: '#f87171', borderDash: [6, 4], borderWidth: 2, pointRadius: 0 }},
             {{ label: 'Deputados Fed. / Senadores', data: rows.map(r => modoReal ? r.outras.parlamentares_real : r.outras.parlamentares_nom), borderColor: '#fb923c', borderDash: [3, 3], borderWidth: 1.8, pointRadius: 0 }},
             {{ label: 'Juiz Fed. Titular / Procurador MPF', data: rows.map(r => modoReal ? r.outras.juiz_proc_real : r.outras.juiz_proc_nom), borderColor: '#f472b6', borderWidth: 1.8, pointRadius: 0 }},
+            {{ label: 'Juiz Fed. Substituto (Ingresso)', data: rows.map(r => modoReal ? r.outras.juiz_subst_real : r.outras.juiz_subst_nom), borderColor: '#fda4af', borderDash: [4, 2], borderWidth: 1.8, pointRadius: 0 }},
             {{ label: 'Auditor-Fiscal RFB (Inicial)', data: rows.map(r => modoReal ? r.outras.auditor_inic_real : r.outras.auditor_inic_nom), borderColor: '#c084fc', borderWidth: 1.8, pointRadius: 0 }},
             {{ label: 'Docente Federal Titular (DE)', data: rows.map(r => r.titular_doutor[k]), borderColor: '#38bdf8', borderWidth: 3, pointRadius: 0 }},
             {{ label: 'USP/CRUESP MS-6 Titular (RDIDP)', data: rows.map(r => r.paulistas_rdidp ? (modoReal ? r.paulistas_rdidp.ms6_real : r.paulistas_rdidp.ms6) : null), borderColor: '#818cf8', borderWidth: 2, pointRadius: 0 }},
