@@ -27,6 +27,8 @@ def main():
         paulistas_marcos = json.load(f)
     with open(DADOS_DIR / "privadas_referencia_marcos.json", encoding="utf-8") as f:
         privadas_marcos = json.load(f)
+    with open(DADOS_DIR / "outras_carreiras_federais.json", encoding="utf-8") as f:
+        outras_carreiras = json.load(f)
     with open(DADOS_DIR / "catalogo_documentos.json", encoding="utf-8") as f:
         catalogo = json.load(f)
 
@@ -39,6 +41,7 @@ def main():
         "prog_titular": prog_titular,
         "paulistas_marcos": paulistas_marcos,
         "privadas_marcos": privadas_marcos,
+        "outras_carreiras": outras_carreiras,
         "total_docs": len(catalogo),
     }
     data_json = json.dumps(payload, ensure_ascii=False)
@@ -183,12 +186,17 @@ def main():
         <h2>Descontos Previdenciários (RPPS Pré-2013 vs. RPC + Funpresp-Exe + Aporte União)</h2>
         <div class="chart-box"><canvas id="chartPrevidencia"></canvas></div>
       </div>
+      <div class="card">
+        <h2>Comparativo 2026: Docentes vs. Outras Carreiras Públicas Federais (R$)</h2>
+        <div class="chart-box"><canvas id="chartCarreiras"></canvas></div>
+      </div>
     </section>
 
     <section class="card">
       <h2>Marcos Normativos e Séries Históricas</h2>
       <div class="tabs">
         <button class="tab active" onclick="showTab('tabMag', this)">Magistério Superior (1994–2026)</button>
+        <button class="tab" onclick="showTab('tabOutras', this)">Outras Carreiras Federais</button>
         <button class="tab" onclick="showTab('tabPaul', this)">Estaduais Paulistas (USP/CRUESP)</button>
         <button class="tab" onclick="showTab('tabPriv', this)">Privadas de Referência (FGV, PUCs, Mackenzie)</button>
         <button class="tab" onclick="showTab('tabTit', this)">Tempo até Titular</button>
@@ -196,6 +204,7 @@ def main():
         <button class="tab" onclick="showTab('tabBol', this)">Bolsas CAPES &amp; CNPq</button>
       </div>
       <div id="tabMag"></div>
+      <div id="tabOutras" class="hidden"></div>
       <div id="tabPaul" class="hidden"></div>
       <div id="tabPriv" class="hidden"></div>
       <div id="tabTit" class="hidden"></div>
@@ -223,7 +232,7 @@ def main():
     }}
 
     function showTab(id, btn) {{
-      ['tabMag', 'tabPaul', 'tabPriv', 'tabTit', 'tabAux', 'tabBol'].forEach(t => document.getElementById(t).classList.add('hidden'));
+      ['tabMag', 'tabOutras', 'tabPaul', 'tabPriv', 'tabTit', 'tabAux', 'tabBol'].forEach(t => document.getElementById(t).classList.add('hidden'));
       document.getElementById(id).classList.remove('hidden');
       document.querySelectorAll('.tab').forEach(b => b.classList.remove('active'));
       btn.classList.add('active');
@@ -240,6 +249,14 @@ def main():
       }});
       h1 += '</tbody></table>';
       document.getElementById('tabMag').innerHTML = h1;
+
+      // Outras Carreiras Federais
+      let ho = '<table><thead><tr><th>Carreira</th><th>Poder</th><th>2015</th><th>2019</th><th>2023</th><th>2025</th><th>2026</th><th>Base Normativa</th></tr></thead><tbody>';
+      DATA.outras_carreiras.forEach(c => {{
+        ho += `<tr><td>${{c.carreira}}</td><td>${{c.poder}}</td><td>${{fmtBRL(c.ano_2015)}}</td><td>${{fmtBRL(c.ano_2019)}}</td><td>${{fmtBRL(c.ano_2023)}}</td><td>${{fmtBRL(c.ano_2025)}}</td><td>${{fmtBRL(c.ano_2026)}}</td><td>${{c.norma}}</td></tr>`;
+      }});
+      ho += '</tbody></table>';
+      document.getElementById('tabOutras').innerHTML = ho;
 
       // Estaduais Paulistas
       let hp = '<table><thead><tr><th>Vigência</th><th>MS-3.1 (Doutor I - RDIDP)</th><th>MS-6 (Titular - RDIDP)</th><th>Documento Oficial (DRH/USP)</th></tr></thead><tbody>';
@@ -451,6 +468,27 @@ def main():
           ]
         }},
         options: commonOpts
+      }});
+
+      const ult = DATA.serie[DATA.serie.length - 1];
+      const labelsCar = ['Docente Inic. Doutor DE', 'USP MS-3.1', 'USP MS-6 Titular', 'Docente Titular DE', 'Auditor RFB (Inic.)', 'Juiz Fed. Subst.', 'Juiz Tit. / Procurador', 'Teto STF / Parl.'];
+      const valsCar = [
+        ult.iniciante_doutor.bruto_sem_aux,
+        ult.paulistas_rdidp.ms3_1,
+        ult.paulistas_rdidp.ms6,
+        ult.titular_doutor.bruto_sem_aux,
+        27283.25,
+        37765.55,
+        39753.21,
+        46366.19
+      ];
+      charts.carreiras = new Chart(document.getElementById('chartCarreiras'), {{
+        type: 'bar',
+        data: {{
+          labels: labelsCar,
+          datasets: [{{ label: 'Remuneração Bruta Base 2026 (R$)', data: valsCar, backgroundColor: ['#fbbf24', '#34d399', '#a78bfa', '#38bdf8', '#fb7185', '#f472b6', '#818cf8', '#f87171'] }}]
+        }},
+        options: {{ ...commonOpts, indexAxis: 'y' }}
       }});
     }}
 

@@ -460,5 +460,35 @@
     "categoria": "06_previdencia_rpps_funpresp",
     "caminho_relativo": "documentos/06_previdencia_rpps_funpresp/Lei_12618_2012_Funpresp.html",
     "tamanho_bytes": 119737
+  },
+  {
+    "arquivo": "Lei_11143_2005_Teto_STF.html",
+    "categoria": "07_outras_carreiras_federais",
+    "caminho_relativo": "documentos/07_outras_carreiras_federais/Lei_11143_2005_Teto_STF.html",
+    "tamanho_bytes": 5618
+  },
+  {
+    "arquivo": "Lei_13464_2017_Auditores_Receita.html",
+    "categoria": "07_outras_carreiras_federais",
+    "caminho_relativo": "documentos/07_outras_carreiras_federais/Lei_13464_2017_Auditores_Receita.html",
+    "tamanho_bytes": 1931404
+  },
+  {
+    "arquivo": "Lei_13752_2018_Teto_STF.html",
+    "categoria": "07_outras_carreiras_federais",
+    "caminho_relativo": "documentos/07_outras_carreiras_federais/Lei_13752_2018_Teto_STF.html",
+    "tamanho_bytes": 10612
+  },
+  {
+    "arquivo": "Lei_14520_2023_Teto_STF.html",
+    "categoria": "07_outras_carreiras_federais",
+    "caminho_relativo": "documentos/07_outras_carreiras_federais/Lei_14520_2023_Teto_STF.html",
+    "tamanho_bytes": 12950
+  },
+  {
+    "arquivo": "Lei_14521_2023_PGR_MPF.html",
+    "categoria": "07_outras_carreiras_federais",
+    "caminho_relativo": "documentos/07_outras_carreiras_federais/Lei_14521_2023_PGR_MPF.html",
+    "tamanho_bytes": 13114
   }
 ]

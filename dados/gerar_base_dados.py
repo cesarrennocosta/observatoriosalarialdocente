@@ -382,6 +382,18 @@ MARCOS_PRIVADAS_REFERENCIA = [
 ]
 
 
+# Marcos de Referência de Outras Carreiras Públicas Federais e Teto Constitucional (2005-2026)
+MARCOS_OUTRAS_CARREIRAS = [
+    {"carreira": "Teto Constitucional (Ministro do STF)", "poder": "Judiciário", "ano_2015": 33763.00, "ano_2019": 39293.32, "ano_2023": 41650.92, "ano_2024": 44008.52, "ano_2025": 46366.19, "ano_2026": 46366.19, "norma": "Leis nº 11.143/2005, 13.752/2018 e 14.520/2023"},
+    {"carreira": "Deputados Federais e Senadores", "poder": "Legislativo", "ano_2015": 33763.00, "ano_2019": 33763.00, "ano_2023": 41650.92, "ano_2024": 44008.52, "ano_2025": 46366.19, "ano_2026": 46366.19, "norma": "DL nº 276/2014 e DL nº 172/2022 (parcela única, sem extras)"},
+    {"carreira": "Juiz Federal Titular (95% TRF / escalonamento STF)", "poder": "Judiciário", "ano_2015": 28947.55, "ano_2019": 33689.11, "ano_2023": 35710.42, "ano_2024": 37731.80, "ano_2025": 39753.21, "ano_2026": 39753.21, "norma": "Escalonamento constitucional 5% (art. 93, V, CF) + Lei 14.520/2023"},
+    {"carreira": "Juiz Federal Substituto (ingresso - 95% Titular)", "poder": "Judiciário", "ano_2015": 27500.17, "ano_2019": 32004.65, "ano_2023": 33924.90, "ano_2024": 35845.21, "ano_2025": 37765.55, "ano_2026": 37765.55, "norma": "Escalonamento constitucional 5% + Lei 14.520/2023"},
+    {"carreira": "Procurador da República (MPF) / Promotor MPDFT", "poder": "Ministério Público", "ano_2015": 28947.55, "ano_2019": 33689.11, "ano_2023": 35710.42, "ano_2024": 37731.80, "ano_2025": 39753.21, "ano_2026": 39753.21, "norma": "Lei nº 14.521/2023 (simetria 5% abaixo do PGR = STF)"},
+    {"carreira": "Auditor-Fiscal da Receita Federal (Inicial - VB)", "poder": "Executivo", "ano_2015": 15743.64, "ano_2019": 21029.09, "ano_2023": 22921.71, "ano_2024": 22921.71, "ano_2025": 24984.66, "ano_2026": 27283.25, "norma": "Lei nº 13.464/2017, Lei nº 14.673/2023 e Lei nº 15.141/2025 (+ Bônus de Eficiência)"},
+    {"carreira": "Auditor-Fiscal da Receita Federal (Topo - VB + Bônus até R$ 11,5k)", "poder": "Executivo", "ano_2015": 21487.09, "ano_2019": 27303.64, "ano_2023": 34260.95, "ano_2024": 36760.95, "ano_2025": 41139.44, "ano_2026": 46366.19, "norma": "VB Classe Especial III (R$ 35.423,86 em 2026) + Bônus de Eficiência (teto R$ 11.500, limitado ao teto STF)"},
+]
+
+
 # Teto do RGPS (INSS) de 2013 a 2026 (Portarias Interministeriais MPS/MF)
 TETO_RGPS_ANUAL = {
     2013: 4159.00,
@@ -547,6 +559,14 @@ def main():
                 f"{p['valor_hora_aula_brl']:.2f}" if p["valor_hora_aula_brl"] is not None else "",
                 p["fonte"],
             ])
+
+    with open(DADOS_DIR / "outras_carreiras_federais.json", "w", encoding="utf-8") as f:
+        json.dump(MARCOS_OUTRAS_CARREIRAS, f, ensure_ascii=False, indent=2)
+    with open(DADOS_DIR / "outras_carreiras_federais.csv", "w", newline="", encoding="utf-8") as f:
+        w = csv.writer(f)
+        w.writerow(["carreira", "poder", "ano_2015", "ano_2019", "ano_2023", "ano_2024", "ano_2025", "ano_2026", "norma"])
+        for c in MARCOS_OUTRAS_CARREIRAS:
+            w.writerow([c["carreira"], c["poder"], c["ano_2015"], c["ano_2019"], c["ano_2023"], c["ano_2024"], c["ano_2025"], c["ano_2026"], c["norma"]])
 
     # 5. Gerar Série Mensal Unificada (390 meses)
     serie_mensal = []
