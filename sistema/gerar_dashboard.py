@@ -46,7 +46,17 @@ def main():
     with open(DADOS_DIR / "outras_carreiras_federais.json", encoding="utf-8") as f:
         outras_carreiras = json.load(f)
     with open(DADOS_DIR / "dadosjusbr_trfs_mensal.json", encoding="utf-8") as f:
-        dadosjusbr_trfs = {r["mes"]: r for r in json.load(f)}
+        _dj_raw = json.load(f)
+    _dj_por_ano = {}
+    for _r in _dj_raw:
+        _dj_por_ano.setdefault(_r["mes"][:4], []).append(_r)
+    dadosjusbr_anual = {}
+    for _ano, _rows in _dj_por_ano.items():
+        _tot_m = sum(_r["membros_ativos"] for _r in _rows)
+        dadosjusbr_anual[_ano] = round(
+            sum(_r["total_media"] * _r["membros_ativos"] for _r in _rows) / _tot_m, 2
+        )
+    dadosjusbr_meses = {_r["mes"] for _r in _dj_raw}
     with open(DADOS_DIR / "catalogo_documentos.json", encoding="utf-8") as f:
         catalogo = json.load(f)
 
@@ -91,10 +101,9 @@ def main():
         mes = r["mes"]
         # Curva auditável Juiz Federal (+Penduricalhos):
         #   2014-09 a 2017-12: Subsídio Titular + Auxílio-Moradia (R$ 4.377,73) + Auxílio-Alimentação PJU (R$ 799 / R$ 884)
-        #   2018-01 a 2026-09: Média real auditada pelos TRFs 1-6 no DadosJusBr / CNJ (Base + Outras Remunerações)
-        dj = dadosjusbr_trfs.get(mes)
-        if dj:
-            juiz_pend_nom = dj["total_media"]
+        #   2018-01 a 2026-09: Média anual ponderada por membros ativos nos TRFs 1-6 (DadosJusBr / CNJ), suavizando picos sazonais
+        if mes in dadosjusbr_meses:
+            juiz_pend_nom = dadosjusbr_anual[mes[:4]]
         elif "2014-09" <= mes <= "2017-12" and juiz_procurador[i]:
             aux_moradia = 4377.73
             aux_alim_pju = 799.00 if mes < "2016-01" else 884.00
@@ -491,7 +500,7 @@ def main():
         data: {{
           labels,
           datasets: [
-            {{ label: 'Juiz Fed. (+Penduricalhos Auditáveis: PJU 2014–17 / DadosJusBr 2018–26)', data: rows.map(r => modoReal ? r.outras.juiz_pend_real : r.outras.juiz_pend_nom), borderColor: '#f43f5e', borderDash: [8, 4], borderWidth: 2.2, pointRadius: 0, order: 1 }},
+            {{ label: 'Juiz Fed. (+Penduricalhos Auditáveis: PJU 2014–17 / Média Anual DadosJusBr 2018–26)', data: rows.map(r => modoReal ? r.outras.juiz_pend_real : r.outras.juiz_pend_nom), borderColor: '#f43f5e', borderDash: [8, 4], borderWidth: 2.2, pointRadius: 0, order: 1 }},
             {{ label: 'Teto Constitucional (STF)', data: rows.map(r => modoReal ? r.outras.teto_stf_real : r.outras.teto_stf_nom), borderColor: 'rgba(248, 113, 113, 0.72)', borderDash: [6, 4], borderWidth: 1.5, pointRadius: 0, order: 2 }},
             {{ label: 'Deputados Fed. / Senadores', data: rows.map(r => modoReal ? r.outras.parlamentares_real : r.outras.parlamentares_nom), borderColor: 'rgba(251, 146, 60, 0.68)', borderDash: [3, 3], borderWidth: 1.4, pointRadius: 0, order: 2 }},
             {{ label: `Juiz Fed. Titular (+${{Math.round(pctQuinq*100)}}% ATS, até teto) / Proc. MPF`, data: rows.map(r => {{
