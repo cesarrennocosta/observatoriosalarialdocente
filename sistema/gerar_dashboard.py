@@ -59,6 +59,10 @@ def main():
     dadosjusbr_meses = {_r["mes"] for _r in _dj_raw}
     with open(DADOS_DIR / "catalogo_documentos.json", encoding="utf-8") as f:
         catalogo = json.load(f)
+    with open(DADOS_DIR / "parlamentares_cotas_anual.json", encoding="utf-8") as f:
+        _cotas_cong = json.load(f)
+    senado_ceaps = {ano: v["media_mensal_por_parlamentar"] for ano, v in _cotas_cong["senado_ceaps_anual"].items()}
+    camara_ceap = {ano: v["media_mensal_por_parlamentar"] for ano, v in _cotas_cong["camara_ceap_anual"].items()}
 
     meses = [r["mes"] for r in serie]
     fator_por_mes = {r["mes"]: r["fator_deflacao"] for r in serie}
@@ -110,11 +114,26 @@ def main():
             juiz_pend_nom = round(juiz_procurador[i] + aux_moradia + aux_alim_pju, 2)
         else:
             juiz_pend_nom = None
+        ano_str = mes[:4]
+        if ano_str in senado_ceaps and parlamentares[i]:
+            aux_mor_sen = 3800.00 if mes < "2015-01" else 5500.00
+            senador_pend_nom = round(parlamentares[i] + aux_mor_sen + senado_ceaps[ano_str], 2)
+        else:
+            senador_pend_nom = None
+        if ano_str in camara_ceap and parlamentares[i]:
+            aux_mor_dep = 3000.00 if mes < "2013-03" else (3800.00 if mes < "2015-02" else 4253.00)
+            deputado_pend_nom = round(parlamentares[i] + aux_mor_dep + camara_ceap[ano_str], 2)
+        else:
+            deputado_pend_nom = None
         r["outras"] = {
             "teto_stf_nom": teto_stf[i],
             "teto_stf_real": round(teto_stf[i] * f, 2) if teto_stf[i] else None,
             "parlamentares_nom": parlamentares[i],
             "parlamentares_real": round(parlamentares[i] * f, 2) if parlamentares[i] else None,
+            "senador_pend_nom": senador_pend_nom,
+            "senador_pend_real": round(senador_pend_nom * f, 2) if senador_pend_nom else None,
+            "deputado_pend_nom": deputado_pend_nom,
+            "deputado_pend_real": round(deputado_pend_nom * f, 2) if deputado_pend_nom else None,
             "juiz_proc_nom": juiz_procurador[i],
             "juiz_proc_real": round(juiz_procurador[i] * f, 2) if juiz_procurador[i] else None,
             "juiz_subst_nom": juiz_substituto[i],
@@ -501,6 +520,8 @@ def main():
           labels,
           datasets: [
             {{ label: 'Juiz Fed. (+Penduricalhos Auditáveis: PJU 2014–17 / Média Anual DadosJusBr 2018–26)', data: rows.map(r => modoReal ? r.outras.juiz_pend_real : r.outras.juiz_pend_nom), borderColor: '#f43f5e', borderDash: [8, 4], borderWidth: 2.2, pointRadius: 0, order: 1 }},
+            {{ label: 'Senador (+Aux. Moradia + CEAPS Média Anual 2008–26)', data: rows.map(r => modoReal ? r.outras.senador_pend_real : r.outras.senador_pend_nom), borderColor: '#ea580c', borderDash: [8, 4], borderWidth: 2.0, pointRadius: 0, order: 1 }},
+            {{ label: 'Deputado Fed. (+Aux. Moradia + CEAP Média Anual 2009–26)', data: rows.map(r => modoReal ? r.outras.deputado_pend_real : r.outras.deputado_pend_nom), borderColor: '#f59e0b', borderDash: [4, 4], borderWidth: 2.0, pointRadius: 0, order: 1 }},
             {{ label: 'Teto Constitucional (STF)', data: rows.map(r => modoReal ? r.outras.teto_stf_real : r.outras.teto_stf_nom), borderColor: 'rgba(248, 113, 113, 0.72)', borderDash: [6, 4], borderWidth: 1.5, pointRadius: 0, order: 2 }},
             {{ label: 'Deputados Fed. / Senadores', data: rows.map(r => modoReal ? r.outras.parlamentares_real : r.outras.parlamentares_nom), borderColor: 'rgba(251, 146, 60, 0.68)', borderDash: [3, 3], borderWidth: 1.4, pointRadius: 0, order: 2 }},
             {{ label: `Juiz Fed. Titular (+${{Math.round(pctQuinq*100)}}% ATS, até teto) / Proc. MPF`, data: rows.map(r => {{
