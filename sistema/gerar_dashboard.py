@@ -45,6 +45,8 @@ def main():
         paulistas_marcos = json.load(f)
     with open(DADOS_DIR / "outras_carreiras_federais.json", encoding="utf-8") as f:
         outras_carreiras = json.load(f)
+    with open(DADOS_DIR / "dadosjusbr_trfs_mensal.json", encoding="utf-8") as f:
+        dadosjusbr_trfs = {r["mes"]: r for r in json.load(f)}
     with open(DADOS_DIR / "catalogo_documentos.json", encoding="utf-8") as f:
         catalogo = json.load(f)
 
@@ -86,6 +88,19 @@ def main():
 
     for i, r in enumerate(serie):
         f = r["fator_deflacao"]
+        mes = r["mes"]
+        # Curva auditável Juiz Federal (+Penduricalhos):
+        #   2014-09 a 2017-12: Subsídio Titular + Auxílio-Moradia (R$ 4.377,73) + Auxílio-Alimentação PJU (R$ 799 / R$ 884)
+        #   2018-01 a 2026-09: Média real auditada pelos TRFs 1-6 no DadosJusBr / CNJ (Base + Outras Remunerações)
+        dj = dadosjusbr_trfs.get(mes)
+        if dj:
+            juiz_pend_nom = dj["total_media"]
+        elif "2014-09" <= mes <= "2017-12" and juiz_procurador[i]:
+            aux_moradia = 4377.73
+            aux_alim_pju = 799.00 if mes < "2016-01" else 884.00
+            juiz_pend_nom = round(juiz_procurador[i] + aux_moradia + aux_alim_pju, 2)
+        else:
+            juiz_pend_nom = None
         r["outras"] = {
             "teto_stf_nom": teto_stf[i],
             "teto_stf_real": round(teto_stf[i] * f, 2) if teto_stf[i] else None,
@@ -95,6 +110,8 @@ def main():
             "juiz_proc_real": round(juiz_procurador[i] * f, 2) if juiz_procurador[i] else None,
             "juiz_subst_nom": juiz_substituto[i],
             "juiz_subst_real": round(juiz_substituto[i] * f, 2) if juiz_substituto[i] else None,
+            "juiz_pend_nom": juiz_pend_nom,
+            "juiz_pend_real": round(juiz_pend_nom * f, 2) if juiz_pend_nom else None,
             "auditor_inic_nom": auditor_inic[i],
             "auditor_inic_real": round(auditor_inic[i] * f, 2) if auditor_inic[i] else None,
             "sm_real": round(r["salario_minimo"] * f, 2),
@@ -474,6 +491,7 @@ def main():
         data: {{
           labels,
           datasets: [
+            {{ label: 'Juiz Fed. (+Penduricalhos Auditáveis: PJU 2014–17 / DadosJusBr 2018–26)', data: rows.map(r => modoReal ? r.outras.juiz_pend_real : r.outras.juiz_pend_nom), borderColor: '#f43f5e', borderDash: [8, 4], borderWidth: 2.2, pointRadius: 0, order: 1 }},
             {{ label: 'Teto Constitucional (STF)', data: rows.map(r => modoReal ? r.outras.teto_stf_real : r.outras.teto_stf_nom), borderColor: 'rgba(248, 113, 113, 0.72)', borderDash: [6, 4], borderWidth: 1.5, pointRadius: 0, order: 2 }},
             {{ label: 'Deputados Fed. / Senadores', data: rows.map(r => modoReal ? r.outras.parlamentares_real : r.outras.parlamentares_nom), borderColor: 'rgba(251, 146, 60, 0.68)', borderDash: [3, 3], borderWidth: 1.4, pointRadius: 0, order: 2 }},
             {{ label: `Juiz Fed. Titular (+${{Math.round(pctQuinq*100)}}% ATS, até teto) / Proc. MPF`, data: rows.map(r => {{

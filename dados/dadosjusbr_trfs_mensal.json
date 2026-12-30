@@ -1,0 +1,842 @@
+[
+  {
+    "mes": "2018-01",
+    "membros_ativos": 2224,
+    "orgaos_count": 5,
+    "base_media": 28484.1,
+    "penduricalhos_media": 25031.56,
+    "total_media": 53515.66
+  },
+  {
+    "mes": "2018-02",
+    "membros_ativos": 2198,
+    "orgaos_count": 5,
+    "base_media": 28476.51,
+    "penduricalhos_media": 11034.37,
+    "total_media": 39510.88
+  },
+  {
+    "mes": "2018-03",
+    "membros_ativos": 2230,
+    "orgaos_count": 5,
+    "base_media": 28374.73,
+    "penduricalhos_media": 12940.19,
+    "total_media": 41314.92
+  },
+  {
+    "mes": "2018-04",
+    "membros_ativos": 2227,
+    "orgaos_count": 5,
+    "base_media": 29192.94,
+    "penduricalhos_media": 13638.44,
+    "total_media": 42831.38
+  },
+  {
+    "mes": "2018-05",
+    "membros_ativos": 2222,
+    "orgaos_count": 5,
+    "base_media": 28501.78,
+    "penduricalhos_media": 13644.33,
+    "total_media": 42146.11
+  },
+  {
+    "mes": "2018-06",
+    "membros_ativos": 2225,
+    "orgaos_count": 5,
+    "base_media": 28471.64,
+    "penduricalhos_media": 14657.28,
+    "total_media": 43128.92
+  },
+  {
+    "mes": "2018-07",
+    "membros_ativos": 2221,
+    "orgaos_count": 5,
+    "base_media": 28491.1,
+    "penduricalhos_media": 12626.52,
+    "total_media": 41117.62
+  },
+  {
+    "mes": "2018-08",
+    "membros_ativos": 2222,
+    "orgaos_count": 5,
+    "base_media": 28510.4,
+    "penduricalhos_media": 13384.39,
+    "total_media": 41894.79
+  },
+  {
+    "mes": "2018-09",
+    "membros_ativos": 2223,
+    "orgaos_count": 5,
+    "base_media": 28477.59,
+    "penduricalhos_media": 13548.74,
+    "total_media": 42026.33
+  },
+  {
+    "mes": "2018-10",
+    "membros_ativos": 2221,
+    "orgaos_count": 5,
+    "base_media": 28506.99,
+    "penduricalhos_media": 13450.89,
+    "total_media": 41957.88
+  },
+  {
+    "mes": "2018-11",
+    "membros_ativos": 2224,
+    "orgaos_count": 5,
+    "base_media": 28467.91,
+    "penduricalhos_media": 36076.14,
+    "total_media": 64544.05
+  },
+  {
+    "mes": "2018-12",
+    "membros_ativos": 2235,
+    "orgaos_count": 5,
+    "base_media": 28361.42,
+    "penduricalhos_media": 12330.96,
+    "total_media": 40692.38
+  },
+  {
+    "mes": "2019-01",
+    "membros_ativos": 2231,
+    "orgaos_count": 5,
+    "base_media": 33131.47,
+    "penduricalhos_media": 24615.28,
+    "total_media": 57746.75
+  },
+  {
+    "mes": "2019-02",
+    "membros_ativos": 2229,
+    "orgaos_count": 5,
+    "base_media": 33067.71,
+    "penduricalhos_media": 10248.42,
+    "total_media": 43316.13
+  },
+  {
+    "mes": "2019-03",
+    "membros_ativos": 2230,
+    "orgaos_count": 5,
+    "base_media": 33032.13,
+    "penduricalhos_media": 10848.96,
+    "total_media": 43881.09
+  },
+  {
+    "mes": "2019-04",
+    "membros_ativos": 2228,
+    "orgaos_count": 5,
+    "base_media": 33118.4,
+    "penduricalhos_media": 11059.64,
+    "total_media": 44178.04
+  },
+  {
+    "mes": "2019-05",
+    "membros_ativos": 2224,
+    "orgaos_count": 5,
+    "base_media": 33096.78,
+    "penduricalhos_media": 11903.04,
+    "total_media": 44999.82
+  },
+  {
+    "mes": "2019-06",
+    "membros_ativos": 2224,
+    "orgaos_count": 5,
+    "base_media": 33083.24,
+    "penduricalhos_media": 13462.39,
+    "total_media": 46545.63
+  },
+  {
+    "mes": "2019-07",
+    "membros_ativos": 2224,
+    "orgaos_count": 5,
+    "base_media": 33046.57,
+    "penduricalhos_media": 10198.18,
+    "total_media": 43244.75
+  },
+  {
+    "mes": "2019-08",
+    "membros_ativos": 2222,
+    "orgaos_count": 5,
+    "base_media": 33085.8,
+    "penduricalhos_media": 10675.66,
+    "total_media": 43761.46
+  },
+  {
+    "mes": "2019-09",
+    "membros_ativos": 2220,
+    "orgaos_count": 5,
+    "base_media": 33081.61,
+    "penduricalhos_media": 11562.77,
+    "total_media": 44644.38
+  },
+  {
+    "mes": "2019-10",
+    "membros_ativos": 2244,
+    "orgaos_count": 5,
+    "base_media": 33097.06,
+    "penduricalhos_media": 11104.77,
+    "total_media": 44201.83
+  },
+  {
+    "mes": "2019-11",
+    "membros_ativos": 2249,
+    "orgaos_count": 5,
+    "base_media": 32972.85,
+    "penduricalhos_media": 38565.81,
+    "total_media": 71538.66
+  },
+  {
+    "mes": "2019-12",
+    "membros_ativos": 2244,
+    "orgaos_count": 5,
+    "base_media": 33063.41,
+    "penduricalhos_media": 12754.08,
+    "total_media": 45817.49
+  },
+  {
+    "mes": "2020-01",
+    "membros_ativos": 2242,
+    "orgaos_count": 5,
+    "base_media": 33053.84,
+    "penduricalhos_media": 23833.1,
+    "total_media": 56886.94
+  },
+  {
+    "mes": "2020-02",
+    "membros_ativos": 2250,
+    "orgaos_count": 5,
+    "base_media": 32973.11,
+    "penduricalhos_media": 9923.99,
+    "total_media": 42897.1
+  },
+  {
+    "mes": "2020-03",
+    "membros_ativos": 2248,
+    "orgaos_count": 5,
+    "base_media": 33070.2,
+    "penduricalhos_media": 11183.53,
+    "total_media": 44253.73
+  },
+  {
+    "mes": "2020-04",
+    "membros_ativos": 2243,
+    "orgaos_count": 5,
+    "base_media": 33048.47,
+    "penduricalhos_media": 11549.24,
+    "total_media": 44597.71
+  },
+  {
+    "mes": "2020-05",
+    "membros_ativos": 2244,
+    "orgaos_count": 5,
+    "base_media": 33043.18,
+    "penduricalhos_media": 13198.15,
+    "total_media": 46241.33
+  },
+  {
+    "mes": "2020-06",
+    "membros_ativos": 2244,
+    "orgaos_count": 5,
+    "base_media": 33064.65,
+    "penduricalhos_media": 13925.87,
+    "total_media": 46990.52
+  },
+  {
+    "mes": "2020-07",
+    "membros_ativos": 2242,
+    "orgaos_count": 5,
+    "base_media": 33055.44,
+    "penduricalhos_media": 11294.37,
+    "total_media": 44349.81
+  },
+  {
+    "mes": "2020-08",
+    "membros_ativos": 2241,
+    "orgaos_count": 5,
+    "base_media": 33066.38,
+    "penduricalhos_media": 12423.66,
+    "total_media": 45490.04
+  },
+  {
+    "mes": "2020-09",
+    "membros_ativos": 2240,
+    "orgaos_count": 5,
+    "base_media": 33068.95,
+    "penduricalhos_media": 14342.85,
+    "total_media": 47411.8
+  },
+  {
+    "mes": "2020-10",
+    "membros_ativos": 2241,
+    "orgaos_count": 5,
+    "base_media": 32973.94,
+    "penduricalhos_media": 22508.57,
+    "total_media": 55482.51
+  },
+  {
+    "mes": "2020-11",
+    "membros_ativos": 2259,
+    "orgaos_count": 5,
+    "base_media": 32747.83,
+    "penduricalhos_media": 40513.01,
+    "total_media": 73260.84
+  },
+  {
+    "mes": "2020-12",
+    "membros_ativos": 2327,
+    "orgaos_count": 5,
+    "base_media": 31976.19,
+    "penduricalhos_media": 65334.25,
+    "total_media": 97310.44
+  },
+  {
+    "mes": "2021-01",
+    "membros_ativos": 2249,
+    "orgaos_count": 5,
+    "base_media": 32546.86,
+    "penduricalhos_media": 25856.46,
+    "total_media": 58403.32
+  },
+  {
+    "mes": "2021-02",
+    "membros_ativos": 2246,
+    "orgaos_count": 5,
+    "base_media": 32915.93,
+    "penduricalhos_media": 10557.48,
+    "total_media": 43473.41
+  },
+  {
+    "mes": "2021-03",
+    "membros_ativos": 2245,
+    "orgaos_count": 5,
+    "base_media": 32901.96,
+    "penduricalhos_media": 12828.98,
+    "total_media": 45730.94
+  },
+  {
+    "mes": "2021-04",
+    "membros_ativos": 2246,
+    "orgaos_count": 5,
+    "base_media": 32837.4,
+    "penduricalhos_media": 12680.46,
+    "total_media": 45517.86
+  },
+  {
+    "mes": "2021-05",
+    "membros_ativos": 2249,
+    "orgaos_count": 5,
+    "base_media": 32865.24,
+    "penduricalhos_media": 13967.86,
+    "total_media": 46833.1
+  },
+  {
+    "mes": "2021-06",
+    "membros_ativos": 2247,
+    "orgaos_count": 5,
+    "base_media": 32830.21,
+    "penduricalhos_media": 16697.5,
+    "total_media": 49527.71
+  },
+  {
+    "mes": "2021-07",
+    "membros_ativos": 2242,
+    "orgaos_count": 5,
+    "base_media": 32853.46,
+    "penduricalhos_media": 12826.64,
+    "total_media": 45680.1
+  },
+  {
+    "mes": "2021-08",
+    "membros_ativos": 2245,
+    "orgaos_count": 5,
+    "base_media": 32807.68,
+    "penduricalhos_media": 13651.75,
+    "total_media": 46459.43
+  },
+  {
+    "mes": "2021-09",
+    "membros_ativos": 2244,
+    "orgaos_count": 5,
+    "base_media": 32810.49,
+    "penduricalhos_media": 13764.43,
+    "total_media": 46574.92
+  },
+  {
+    "mes": "2021-10",
+    "membros_ativos": 2243,
+    "orgaos_count": 5,
+    "base_media": 32849.68,
+    "penduricalhos_media": 14809.71,
+    "total_media": 47659.39
+  },
+  {
+    "mes": "2021-11",
+    "membros_ativos": 2384,
+    "orgaos_count": 5,
+    "base_media": 31118.9,
+    "penduricalhos_media": 56970.93,
+    "total_media": 88089.83
+  },
+  {
+    "mes": "2021-12",
+    "membros_ativos": 2284,
+    "orgaos_count": 5,
+    "base_media": 32517.92,
+    "penduricalhos_media": 18990.91,
+    "total_media": 51508.83
+  },
+  {
+    "mes": "2022-01",
+    "membros_ativos": 1767,
+    "orgaos_count": 4,
+    "base_media": 32970.26,
+    "penduricalhos_media": 16830.27,
+    "total_media": 49800.53
+  },
+  {
+    "mes": "2022-02",
+    "membros_ativos": 2245,
+    "orgaos_count": 5,
+    "base_media": 33152.42,
+    "penduricalhos_media": 13542.16,
+    "total_media": 46694.58
+  },
+  {
+    "mes": "2022-03",
+    "membros_ativos": 2245,
+    "orgaos_count": 5,
+    "base_media": 33146.72,
+    "penduricalhos_media": 12343.77,
+    "total_media": 45490.49
+  },
+  {
+    "mes": "2022-04",
+    "membros_ativos": 2241,
+    "orgaos_count": 5,
+    "base_media": 33202.17,
+    "penduricalhos_media": 12836.71,
+    "total_media": 46038.88
+  },
+  {
+    "mes": "2022-05",
+    "membros_ativos": 2245,
+    "orgaos_count": 5,
+    "base_media": 33103.12,
+    "penduricalhos_media": 13576.31,
+    "total_media": 46679.43
+  },
+  {
+    "mes": "2022-06",
+    "membros_ativos": 2242,
+    "orgaos_count": 5,
+    "base_media": 33146.48,
+    "penduricalhos_media": 17831.72,
+    "total_media": 50978.2
+  },
+  {
+    "mes": "2022-07",
+    "membros_ativos": 1773,
+    "orgaos_count": 4,
+    "base_media": 33034.34,
+    "penduricalhos_media": 13216.73,
+    "total_media": 46251.07
+  },
+  {
+    "mes": "2022-08",
+    "membros_ativos": 2245,
+    "orgaos_count": 5,
+    "base_media": 33157.73,
+    "penduricalhos_media": 14225.63,
+    "total_media": 47383.36
+  },
+  {
+    "mes": "2022-09",
+    "membros_ativos": 1917,
+    "orgaos_count": 5,
+    "base_media": 33001.22,
+    "penduricalhos_media": 14411.19,
+    "total_media": 47412.41
+  },
+  {
+    "mes": "2022-10",
+    "membros_ativos": 2251,
+    "orgaos_count": 6,
+    "base_media": 33265.29,
+    "penduricalhos_media": 14688.02,
+    "total_media": 47953.31
+  },
+  {
+    "mes": "2022-11",
+    "membros_ativos": 1792,
+    "orgaos_count": 5,
+    "base_media": 32807.51,
+    "penduricalhos_media": 41987.47,
+    "total_media": 74794.98
+  },
+  {
+    "mes": "2022-12",
+    "membros_ativos": 2259,
+    "orgaos_count": 6,
+    "base_media": 33216.95,
+    "penduricalhos_media": 63110.83,
+    "total_media": 96327.78
+  },
+  {
+    "mes": "2023-01",
+    "membros_ativos": 2259,
+    "orgaos_count": 6,
+    "base_media": 33182.08,
+    "penduricalhos_media": 25543.54,
+    "total_media": 58725.62
+  },
+  {
+    "mes": "2023-02",
+    "membros_ativos": 2249,
+    "orgaos_count": 6,
+    "base_media": 33315.34,
+    "penduricalhos_media": 12917.17,
+    "total_media": 46232.51
+  },
+  {
+    "mes": "2023-03",
+    "membros_ativos": 2251,
+    "orgaos_count": 6,
+    "base_media": 33466.56,
+    "penduricalhos_media": 15674.54,
+    "total_media": 49141.1
+  },
+  {
+    "mes": "2023-04",
+    "membros_ativos": 2247,
+    "orgaos_count": 6,
+    "base_media": 35183.05,
+    "penduricalhos_media": 15090.41,
+    "total_media": 50273.46
+  },
+  {
+    "mes": "2023-05",
+    "membros_ativos": 2253,
+    "orgaos_count": 6,
+    "base_media": 35115.23,
+    "penduricalhos_media": 15898.3,
+    "total_media": 51013.53
+  },
+  {
+    "mes": "2023-06",
+    "membros_ativos": 1783,
+    "orgaos_count": 5,
+    "base_media": 35003.99,
+    "penduricalhos_media": 21427.77,
+    "total_media": 56431.76
+  },
+  {
+    "mes": "2023-07",
+    "membros_ativos": 2249,
+    "orgaos_count": 6,
+    "base_media": 35292.23,
+    "penduricalhos_media": 14944.43,
+    "total_media": 50236.66
+  },
+  {
+    "mes": "2023-08",
+    "membros_ativos": 2254,
+    "orgaos_count": 6,
+    "base_media": 35272.86,
+    "penduricalhos_media": 17007.02,
+    "total_media": 52279.88
+  },
+  {
+    "mes": "2023-09",
+    "membros_ativos": 2249,
+    "orgaos_count": 6,
+    "base_media": 35159.24,
+    "penduricalhos_media": 14622.68,
+    "total_media": 49781.92
+  },
+  {
+    "mes": "2023-10",
+    "membros_ativos": 2249,
+    "orgaos_count": 6,
+    "base_media": 35168.13,
+    "penduricalhos_media": 15726.66,
+    "total_media": 50894.79
+  },
+  {
+    "mes": "2023-11",
+    "membros_ativos": 1457,
+    "orgaos_count": 4,
+    "base_media": 34481.26,
+    "penduricalhos_media": 48248.3,
+    "total_media": 82729.56
+  },
+  {
+    "mes": "2023-12",
+    "membros_ativos": 2279,
+    "orgaos_count": 6,
+    "base_media": 35130.33,
+    "penduricalhos_media": 26448.53,
+    "total_media": 61578.86
+  },
+  {
+    "mes": "2024-01",
+    "membros_ativos": 2281,
+    "orgaos_count": 6,
+    "base_media": 35490.58,
+    "penduricalhos_media": 55595.64,
+    "total_media": 91086.22
+  },
+  {
+    "mes": "2024-02",
+    "membros_ativos": 1797,
+    "orgaos_count": 5,
+    "base_media": 37453.25,
+    "penduricalhos_media": 28369.13,
+    "total_media": 65822.38
+  },
+  {
+    "mes": "2024-03",
+    "membros_ativos": 2277,
+    "orgaos_count": 6,
+    "base_media": 37476.66,
+    "penduricalhos_media": 29468.45,
+    "total_media": 66945.11
+  },
+  {
+    "mes": "2024-04",
+    "membros_ativos": 1804,
+    "orgaos_count": 5,
+    "base_media": 37377.5,
+    "penduricalhos_media": 26850.76,
+    "total_media": 64228.26
+  },
+  {
+    "mes": "2024-05",
+    "membros_ativos": 2267,
+    "orgaos_count": 6,
+    "base_media": 37619.67,
+    "penduricalhos_media": 29177.7,
+    "total_media": 66797.37
+  },
+  {
+    "mes": "2024-06",
+    "membros_ativos": 2268,
+    "orgaos_count": 6,
+    "base_media": 37632.15,
+    "penduricalhos_media": 34440.65,
+    "total_media": 72072.8
+  },
+  {
+    "mes": "2024-07",
+    "membros_ativos": 2371,
+    "orgaos_count": 6,
+    "base_media": 38029.13,
+    "penduricalhos_media": 26783.59,
+    "total_media": 64812.72
+  },
+  {
+    "mes": "2024-08",
+    "membros_ativos": 2368,
+    "orgaos_count": 6,
+    "base_media": 37473.95,
+    "penduricalhos_media": 28718.91,
+    "total_media": 66192.86
+  },
+  {
+    "mes": "2024-09",
+    "membros_ativos": 1792,
+    "orgaos_count": 5,
+    "base_media": 37391.59,
+    "penduricalhos_media": 28548.75,
+    "total_media": 65940.34
+  },
+  {
+    "mes": "2024-10",
+    "membros_ativos": 2379,
+    "orgaos_count": 6,
+    "base_media": 37510.49,
+    "penduricalhos_media": 27251.82,
+    "total_media": 64762.31
+  },
+  {
+    "mes": "2024-11",
+    "membros_ativos": 2384,
+    "orgaos_count": 6,
+    "base_media": 37443.94,
+    "penduricalhos_media": 59013.27,
+    "total_media": 96457.21
+  },
+  {
+    "mes": "2024-12",
+    "membros_ativos": 2513,
+    "orgaos_count": 6,
+    "base_media": 35712.43,
+    "penduricalhos_media": 43111.43,
+    "total_media": 78823.86
+  },
+  {
+    "mes": "2025-01",
+    "membros_ativos": 2397,
+    "orgaos_count": 6,
+    "base_media": 37942.4,
+    "penduricalhos_media": 51319.55,
+    "total_media": 89261.95
+  },
+  {
+    "mes": "2025-02",
+    "membros_ativos": 1838,
+    "orgaos_count": 5,
+    "base_media": 39335.56,
+    "penduricalhos_media": 33055.41,
+    "total_media": 72390.97
+  },
+  {
+    "mes": "2025-03",
+    "membros_ativos": 2417,
+    "orgaos_count": 6,
+    "base_media": 39479.02,
+    "penduricalhos_media": 30566.04,
+    "total_media": 70045.06
+  },
+  {
+    "mes": "2025-04",
+    "membros_ativos": 2415,
+    "orgaos_count": 6,
+    "base_media": 39241.94,
+    "penduricalhos_media": 30117.34,
+    "total_media": 69359.28
+  },
+  {
+    "mes": "2025-05",
+    "membros_ativos": 2446,
+    "orgaos_count": 6,
+    "base_media": 39699.07,
+    "penduricalhos_media": 32433.05,
+    "total_media": 72132.12
+  },
+  {
+    "mes": "2025-06",
+    "membros_ativos": 1945,
+    "orgaos_count": 5,
+    "base_media": 39299.77,
+    "penduricalhos_media": 38300.99,
+    "total_media": 77600.76
+  },
+  {
+    "mes": "2025-07",
+    "membros_ativos": 1881,
+    "orgaos_count": 5,
+    "base_media": 39382.08,
+    "penduricalhos_media": 36041.91,
+    "total_media": 75423.99
+  },
+  {
+    "mes": "2025-08",
+    "membros_ativos": 1323,
+    "orgaos_count": 4,
+    "base_media": 39398.87,
+    "penduricalhos_media": 37341.28,
+    "total_media": 76740.15
+  },
+  {
+    "mes": "2025-09",
+    "membros_ativos": 1880,
+    "orgaos_count": 5,
+    "base_media": 39583.35,
+    "penduricalhos_media": 35048.18,
+    "total_media": 74631.53
+  },
+  {
+    "mes": "2025-10",
+    "membros_ativos": 1388,
+    "orgaos_count": 4,
+    "base_media": 39078.7,
+    "penduricalhos_media": 75102.21,
+    "total_media": 114180.91
+  },
+  {
+    "mes": "2025-11",
+    "membros_ativos": 1620,
+    "orgaos_count": 4,
+    "base_media": 39375.08,
+    "penduricalhos_media": 70592.82,
+    "total_media": 109967.9
+  },
+  {
+    "mes": "2025-12",
+    "membros_ativos": 1898,
+    "orgaos_count": 5,
+    "base_media": 39226.41,
+    "penduricalhos_media": 51681.18,
+    "total_media": 90907.59
+  },
+  {
+    "mes": "2026-01",
+    "membros_ativos": 1890,
+    "orgaos_count": 5,
+    "base_media": 39634.6,
+    "penduricalhos_media": 66099.43,
+    "total_media": 105734.03
+  },
+  {
+    "mes": "2026-02",
+    "membros_ativos": 1698,
+    "orgaos_count": 4,
+    "base_media": 39748.45,
+    "penduricalhos_media": 47132.54,
+    "total_media": 86880.99
+  },
+  {
+    "mes": "2026-03",
+    "membros_ativos": 1320,
+    "orgaos_count": 3,
+    "base_media": 39731.1,
+    "penduricalhos_media": 70515.16,
+    "total_media": 110246.26
+  },
+  {
+    "mes": "2026-04",
+    "membros_ativos": 1523,
+    "orgaos_count": 4,
+    "base_media": 39623.27,
+    "penduricalhos_media": 58470.04,
+    "total_media": 98093.31
+  },
+  {
+    "mes": "2026-05",
+    "membros_ativos": 1893,
+    "orgaos_count": 5,
+    "base_media": 39857.12,
+    "penduricalhos_media": 38094.98,
+    "total_media": 77952.1
+  },
+  {
+    "mes": "2026-06",
+    "membros_ativos": 1895,
+    "orgaos_count": 5,
+    "base_media": 39736.38,
+    "penduricalhos_media": 41449.83,
+    "total_media": 81186.21
+  },
+  {
+    "mes": "2026-07",
+    "membros_ativos": 1891,
+    "orgaos_count": 5,
+    "base_media": 39885.5,
+    "penduricalhos_media": 38088.22,
+    "total_media": 77973.72
+  },
+  {
+    "mes": "2026-08",
+    "membros_ativos": 1601,
+    "orgaos_count": 4,
+    "base_media": 39979.51,
+    "penduricalhos_media": 38162.59,
+    "total_media": 78142.1
+  },
+  {
+    "mes": "2026-09",
+    "membros_ativos": 1392,
+    "orgaos_count": 3,
+    "base_media": 51248.56,
+    "penduricalhos_media": 56658.22,
+    "total_media": 107906.78
+  }
+]

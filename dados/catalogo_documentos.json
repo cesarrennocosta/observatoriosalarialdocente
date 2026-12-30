@@ -462,6 +462,12 @@
     "tamanho_bytes": 119737
   },
   {
+    "arquivo": "DadosJusBr_TRFs_2018_2026.json",
+    "categoria": "07_outras_carreiras_federais",
+    "caminho_relativo": "documentos/07_outras_carreiras_federais/DadosJusBr_TRFs_2018_2026.json",
+    "tamanho_bytes": 1071357
+  },
+  {
     "arquivo": "LC_0035_1979_LOMAN.html",
     "categoria": "07_outras_carreiras_federais",
     "caminho_relativo": "documentos/07_outras_carreiras_federais/LC_0035_1979_LOMAN.html",
